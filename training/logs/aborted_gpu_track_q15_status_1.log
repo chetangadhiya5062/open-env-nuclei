@@ -1,0 +1,12 @@
+2026-12-01 13:55:13 START 20_eval_zeroshot: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-zeroshot --set model.name=Qwen/Qwen2.5-1.5B-Instruct label=q15-zeroshot
+2026-12-01 14:34:27 END   20_eval_zeroshot rc=0
+2026-12-01 14:34:27 START 21_tune_sft: ./.venv/Scripts/python.exe -m training.tune_sft --run-name q15-search --set n_trials=16 base_overrides.model.name=Qwen/Qwen2.5-1.5B-Instruct
+2026-12-01 14:41:29 END   21_tune_sft rc=1
+SFT best args: 
+2026-12-01 14:41:29 START 22_train_sft: ./.venv/Scripts/python.exe -m training.train_sft --run-name q15-sft --set model.name=Qwen/Qwen2.5-1.5B-Instruct
+2026-12-01 14:41:39 END   22_train_sft rc=1
+2026-12-01 14:41:39 START 23_eval_sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-sft --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/sft/q15-sft/adapter label=q15-sft
+2026-12-01 14:41:47 END   23_eval_sft rc=1
+2026-12-01 14:41:47 SKIP  24_train_grpo
+2026-12-01 14:41:48 SKIP  25_eval_grpo
+2026-12-01 14:41:48 GPU TRACK q15 DONE

@@ -1,0 +1,76 @@
+{
+  "config": {
+    "seed": 42,
+    "report_to": "none",
+    "model": {
+      "name": "Qwen/Qwen2.5-1.5B-Instruct",
+      "load_in_4bit": false,
+      "attn_implementation": null
+    },
+    "data": {
+      "dir": null,
+      "limit_train": null,
+      "limit_val": 600
+    },
+    "lora": {
+      "enabled": true,
+      "r": 16,
+      "lora_alpha": 16,
+      "lora_dropout": 0.014335328740904641,
+      "target_modules": "all-linear"
+    },
+    "train": {
+      "num_train_epochs": 1,
+      "per_device_train_batch_size": 4,
+      "per_device_eval_batch_size": 4,
+      "gradient_accumulation_steps": 4,
+      "learning_rate": 0.00024481975040542315,
+      "lr_scheduler_type": "cosine",
+      "warmup_steps": 50,
+      "weight_decay": 0.0,
+      "max_length": 3072,
+      "gradient_checkpointing": true,
+      "logging_steps": 10,
+      "eval_strategy": "steps",
+      "eval_steps": 200,
+      "save_strategy": "steps",
+      "save_steps": 200,
+      "load_best_model_at_end": true,
+      "metric_for_best_model": "eval_loss"
+    }
+  },
+  "base_model": "Qwen/Qwen2.5-1.5B-Instruct",
+  "train_metrics": {
+    "train_runtime": 9423.0711,
+    "train_samples_per_second": 1.528,
+    "train_steps_per_second": 0.096,
+    "total_flos": 1.3425136511721062e+17,
+    "train_loss": 0.0072718034256346676,
+    "epoch": 1.0
+  },
+  "eval_metrics": {
+    "eval_loss": 8.681971667101607e-05,
+    "eval_runtime": 109.396,
+    "eval_samples_per_second": 5.485,
+    "eval_steps_per_second": 1.371,
+    "eval_entropy": 0.00034520359069574626,
+    "eval_mean_token_accuracy": 1.0,
+    "eval_num_tokens": 15851092.0,
+    "epoch": 1.0
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": [
+      "NVIDIA RTX 4000 Ada Generation"
+    ],
+    "transformers": "5.24.1",
+    "trl": "1.19.0",
+    "peft": "0.22.0",
+    "stable_baselines3": "2.9.0",
+    "optuna": "5.1.0",
+    "sklearn": "1.9.1"
+  }
+}
