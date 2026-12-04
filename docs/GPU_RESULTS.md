@@ -4,6 +4,7 @@ Every number in this file comes from a run on the college GPU workstation. The r
 named next to it, and its raw log is in `training/logs/`. Nothing is estimated or copied from elsewhere.
 
 **Machine:** HP Z2 G9, Intel i9-14900 (32 threads), 64 GB RAM, NVIDIA RTX 4000 Ada (20 GB), Windows 11.
+**Published adapters (Hugging Face):** [1.5B SFT](https://huggingface.co/chetangadhiya017/qwen2.5-1.5b-data-cleaning-sft), [7B QLoRA SFT](https://huggingface.co/chetangadhiya017/qwen2.5-7b-data-cleaning-qlora-sft), [1.5B GRPO from base](https://huggingface.co/chetangadhiya017/qwen2.5-1.5b-data-cleaning-grpo).
 **Software:** Python 3.12, torch 2.11.0+cu128, transformers 5.24.1, trl 1.19.0, peft 0.22.0, bitsandbytes 0.50.2,
 optuna 5.1.0, stable-baselines3 2.9.0.
 **Seed protocol:** unchanged from `training/GPU_RUNBOOK.md`. The test seeds 0-9 were used only for the final
