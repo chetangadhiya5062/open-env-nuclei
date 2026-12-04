@@ -1,0 +1,64 @@
+{
+  "config": {
+    "seed": 42,
+    "report_to": "none",
+    "model": {
+      "name": "Qwen/Qwen2.5-7B-Instruct",
+      "adapter": "training/runs/sft/q7b-sft/adapter",
+      "load_in_4bit": true
+    },
+    "data": {
+      "dir": null,
+      "limit_train": 400
+    },
+    "lora": {
+      "enabled": true,
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": "all-linear"
+    },
+    "train": {
+      "num_train_epochs": 1,
+      "per_device_train_batch_size": 8,
+      "gradient_accumulation_steps": 4,
+      "num_generations": 8,
+      "max_completion_length": 96,
+      "temperature": 0.9,
+      "beta": 0.02,
+      "learning_rate": 5e-06,
+      "lr_scheduler_type": "cosine",
+      "warmup_steps": 20,
+      "logging_steps": 5,
+      "save_strategy": "steps",
+      "save_steps": 100,
+      "gradient_checkpointing": true,
+      "log_completions": false,
+      "use_vllm": false
+    }
+  },
+  "base_model": "Qwen/Qwen2.5-7B-Instruct",
+  "train_metrics": {
+    "train_runtime": 8963.6808,
+    "train_samples_per_second": 0.045,
+    "train_steps_per_second": 0.011,
+    "total_flos": 0.0,
+    "train_loss": 0.00010179537855983633,
+    "epoch": 1.0
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": [
+      "NVIDIA RTX 4000 Ada Generation"
+    ],
+    "transformers": "5.24.1",
+    "trl": "1.19.0",
+    "peft": "0.22.0",
+    "stable_baselines3": "2.9.0",
+    "optuna": "5.1.0",
+    "sklearn": "1.9.1"
+  }
+}

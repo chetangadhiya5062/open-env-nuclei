@@ -1,0 +1,13 @@
+2026-12-02 16:54:28 START 20_eval_zeroshot: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q7b-zeroshot --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true label=q7b-zeroshot
+2026-12-02 17:12:08 END   20_eval_zeroshot rc=0
+2026-12-02 17:12:08 SKIP  21_tune_sft
+SFT best args: 
+2026-12-02 17:12:08 START 22_train_sft: ./.venv/Scripts/python.exe -m training.train_sft --run-name q7b-sft --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.max_steps=300 train.eval_steps=100 train.save_steps=100
+2026-12-02 19:35:03 END   22_train_sft rc=0
+2026-12-02 19:35:03 START 23_eval_sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q7b-sft --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true adapter=training/runs/sft/q7b-sft/adapter label=q7b-sft
+2026-12-02 19:44:11 END   23_eval_sft rc=0
+2026-12-02 19:44:11 START 24_train_grpo: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q7b-grpo --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true model.adapter=training/runs/sft/q7b-sft/adapter data.limit_train=400
+2026-12-02 22:14:05 END   24_train_grpo rc=0
+2026-12-02 22:14:05 START 25_eval_grpo: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q7b-grpo --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true adapter=training/runs/grpo/q7b-grpo/adapter label=q7b-grpo
+2026-12-02 22:23:07 END   25_eval_grpo rc=0
+2026-12-02 22:23:07 GPU TRACK q7b DONE

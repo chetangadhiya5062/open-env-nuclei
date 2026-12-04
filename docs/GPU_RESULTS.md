@@ -19,10 +19,13 @@ evaluations below, never for training or model selection.
 | PPO, default hyper-parameters (2M steps) | 0.967 ± 0.005 | 0.960 ± 0.004 | 0.968 ± 0.003 | 0% | `ppo/default/test_results.md` |
 | Qwen2.5-1.5B-Instruct, zero-shot | 0.876 ± 0.033 | 0.894 ± 0.048 | 0.669 ± 0.056 | 74.0% / 30.4% / 32.7% | `eval_llm/q15-zeroshot` |
 | Qwen2.5-1.5B + LoRA SFT | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q15-sft` |
-| Qwen2.5-1.5B + SFT + GRPO | _running_ | | | | `eval_llm/q15-grpo` |
-| Qwen2.5-7B-Instruct (4-bit), zero-shot | _queued_ | | | | `eval_llm/q7b-zeroshot` |
-| Qwen2.5-7B (4-bit) + QLoRA SFT | _queued_ | | | | `eval_llm/q7b-sft` |
-| Qwen2.5-7B (4-bit) + SFT + GRPO | _queued_ | | | | `eval_llm/q7b-grpo` |
+| Qwen2.5-1.5B + SFT + GRPO | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q15-grpo` |
+| Qwen2.5-1.5B + SFT + GRPO, temperature 1.3 | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q15-grpo-t13` |
+| **Qwen2.5-1.5B + GRPO from base (no SFT, 200 steps)** | **0.954 ± 0.018** | **0.939 ± 0.016** | **0.751 ± 0.027** | 0% / 0% / 8.9% | `eval_llm/q15-grpo-base` |
+| Qwen2.5-1.5B + GRPO from base (600 steps) | _running_ | | | | `eval_llm/q15-grpo-base-long` |
+| Qwen2.5-7B-Instruct (4-bit), zero-shot | 0.929 ± 0.066 | 0.923 ± 0.041 | 0.921 ± 0.038 | 9.6% / 25.8% / 26.5% | `eval_llm/q7b-zeroshot` |
+| Qwen2.5-7B (4-bit) + QLoRA SFT (300 steps) | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q7b-sft` |
+| Qwen2.5-7B (4-bit) + SFT + GRPO | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q7b-grpo` |
 
 "Improvement" (the share of the possible gain over do-nothing that an agent achieves) for the expert, PPO and the
 SFT model is +0.774 / +0.806 / +0.918. Zero-shot 1.5B reaches +0.149 / +0.483 / +0.156.
@@ -41,6 +44,25 @@ SFT model is +0.774 / +0.806 / +0.918. Zero-shot 1.5B reaches +0.149 / +0.483 / 
 3. **Hyper-parameter tuning did not matter for the final PPO score.** The tuned and default PPO runs end with the
    same test scores and almost the same validation improvement (0.820 vs 0.819 at 2M steps). The search mainly buys
    faster learning early on, not a better end point.
+4. **GRPO after SFT learned nothing, and the logs show why.** On 34 of the 36 logged steps, `frac_reward_zero_std`
+   was 1: all 8 replies sampled for a prompt were identical (policy entropy about 0.0007, KL to the reference model
+   about 3e-7). With identical replies the group-relative advantage is zero, so the gradient is zero. The SFT model is
+   so sure of the expert action that sampling at temperature 0.9 no longer explores. The GRPO adapter therefore
+   scores the same as the SFT adapter. The same happened for 7B (`frac_reward_zero_std` = 1 on 18 of 20 logged
+   steps). Raising the sampling temperature to 1.3 did not help: 19 of 39 logged steps were still at 1, and most
+   others at 0.9-0.95. The test scores are unchanged.
+5. **RL alone works, but needs more steps than imitation.** GRPO directly on the base 1.5B model, with a fresh LoRA
+   (r 16, learning rate 2e-5, temperature 1.0, 800 prompts = 200 steps, 1.9 h), never sees an expert action. It
+   learns only from the environment's step reward. The logged batch reward rose from -0.13 to 0.64. On the test
+   seeds it moves from the zero-shot model (0.876 / 0.894 / 0.669, 30-74% invalid) to 0.954 / 0.939 / 0.751 with
+   almost no invalid actions. It is still short of the expert, most clearly on hard-clean. Here the zero-shot
+   model's replies vary enough that most groups have a non-zero reward spread. The share of zero-spread groups was
+   0.8-0.95 on most steps instead of 1. A 3× longer run (600 steps) is in progress, to test whether RL alone closes
+   the gap.
+6. **Model size matters zero-shot, not after SFT.** The 7B model (4-bit) is much better than 1.5B zero-shot,
+   especially on hard-clean (0.921 vs 0.669). After SFT both sizes reach the expert. 7B needed only 300 SFT steps
+   (2.3 h, final validation loss 1.7e-4, with the 1.5B search's hyper-parameters reused). 1.5B was trained for 900
+   steps.
 
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 
@@ -83,13 +105,39 @@ Holdout results, HGB tuned:
 
 - **Transactions:** feature engineering clearly helps. The holdout ROC-AUC rises from 0.54 to 0.66.
 - **Churn:** feature engineering makes no difference (all variants are within 0.003).
-- **Housing: open problem.** The `minimal`, `standard` and `full` variants reach CV R² 0.84-0.90 but only 0.16-0.17
-  on the holdout file, while `clean` scores 0.50 in CV and generalizes to 0.44. A gap this large between CV and holdout
-  means one of these features does not carry over from the train file to the holdout file. Likely causes are a
-  leaking or ID-like column, or a distribution shift between the two generated files. The cause is not yet
-  identified. The next step is to compare per-feature importance and per-column distributions between
-  `housing_train` and `housing_holdout`.
+- **Housing:** the `minimal`, `standard` and `full` variants reach CV R² 0.84-0.90 but only 0.16-0.17 on the
+  holdout file. See section 4.1: the cause was a bug in the data generator, now fixed.
 - Tuning the HGB model changes the holdout scores by less than 0.01 everywhere.
+
+### 4.1 Bug found: train and holdout files came from different "worlds"
+
+In `featureforge/samples.py`, the housing neighbourhood price effects, the transactions merchant popularity and the
+set of risky merchants were all drawn from the row seed. The train file (seed 103 / 105) and the holdout file
+(seed 204 / 206) therefore had different rules. Measured on the v1 files, the per-neighbourhood mean log-price in
+train vs holdout has correlation **-0.10** across the 40 neighbourhoods. A model that learns the neighbourhood is
+right in CV and wrong on holdout by construction. Churn has no such per-seed effects, and it showed no gap.
+
+Fix (commit "fix(samples): share category effects…"): these effects are now drawn from a fixed `WORLD_SEED`, and
+`tests/test_samples_world.py` guards against a regression. With the fixed files the correlation is **0.99**. The
+v1 numbers above were measured on the old files. The re-run on the fixed files (`fe_benchmark/v2`, data in
+`training/runs/tabular_v2`, same seeds and settings, HGB):
+
+| dataset | metric | minimal | clean | standard | full |
+|---|---|---|---|---|---|
+| churn | holdout ROC-AUC | 0.730 | 0.732 | 0.734 | 0.732 |
+| housing | CV R² | 0.838 | 0.498 | 0.897 | 0.898 |
+| housing | holdout R² | 0.839 | 0.498 | **0.894** | 0.893 |
+| transactions | holdout ROC-AUC | 0.558 | 0.549 | **0.667** | 0.666 |
+
+- The housing CV vs holdout gap is gone: CV and holdout now agree to within 0.005 R².
+- With trustworthy holdout numbers, feature engineering clearly pays off on housing (R² 0.84 → 0.89) and on
+  transactions (ROC-AUC 0.56 → 0.67). It does not on churn.
+- `clean` loses most of the housing signal (R² 0.50). That variant ends up with only 7 features. The likely
+  reason, not yet checked, is that it drops or fails to encode `neighborhood`. This is worth a separate look in
+  FeatureForge's cleaning step.
+- With Optuna-tuned HGB (`fe_benchmark/v2-tuned`), the holdout numbers for minimal → full are: churn ROC-AUC
+  0.735 → 0.736, housing R² 0.840 → 0.894 (standard), and transactions ROC-AUC 0.573 → 0.681. Tuning adds at most
+  0.015 on top of the default model.
 
 ## 5. Engineering notes (Windows GPU box)
 
@@ -103,6 +151,6 @@ Holdout results, HGB tuned:
 
 ## 6. Reproduce
 
-The pipeline scripts used for these runs are in `training/gpu_pipeline/` (`cpu_track.sh`, `gpu_track.sh`, `chain_day2.sh`). Every
+The pipeline scripts used for these runs are in `training/gpu_pipeline/` (`cpu_track.sh`, `gpu_track.sh`, `chain_day2.sh`, `chain_day3.sh`, `chain_day4.sh`, `fe_v2.sh`). Every
 step writes `training/logs/<step>.log`, and every run folder has a `run.json` with the full config, library versions
 and GPU name.

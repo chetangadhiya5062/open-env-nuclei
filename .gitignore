@@ -19,3 +19,9 @@ training/runs/
 # local copies of reference papers/snapshots: kept on disk, not in the public repo (see docs/references/INDEX.md)
 docs/references/*.pdf
 docs/references/*.html
+# LoRA weights of the GPU runs are published on Hugging Face, not in git (the 1.5B SFT adapter is kept as a sample)
+results/gpu-2026-12/**/*.safetensors
+!results/gpu-2026-12/sft/q15-sft/adapter/adapter_model.safetensors
+results/gpu-2026-12/**/adapter/ref/
+results/gpu-2026-12/**/adapter/tokenizer.json
+!results/gpu-2026-12/sft/q15-sft/adapter/tokenizer.json
