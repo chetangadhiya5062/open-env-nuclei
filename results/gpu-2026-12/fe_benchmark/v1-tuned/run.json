@@ -1,0 +1,57 @@
+{
+  "config": {
+    "seed": 42,
+    "data_dir": null,
+    "datasets": [
+      "churn",
+      "housing",
+      "transactions"
+    ],
+    "tasks": {
+      "churn": "classification",
+      "housing": "regression",
+      "transactions": "classification"
+    },
+    "variants": [
+      "minimal",
+      "clean",
+      "standard",
+      "full"
+    ],
+    "models": [
+      "hgb",
+      "linear"
+    ],
+    "folds": 5,
+    "exclude_columns": {
+      "churn": [
+        "cancellation_reason"
+      ]
+    },
+    "max_rows": null,
+    "hgb_params": {
+      "max_iter": 300,
+      "learning_rate": 0.05
+    },
+    "tune": {
+      "enabled": true,
+      "n_trials": 30,
+      "inner_folds": 3
+    }
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": [
+      "NVIDIA RTX 4000 Ada Generation"
+    ],
+    "transformers": "5.24.1",
+    "trl": "1.19.0",
+    "peft": "0.22.0",
+    "stable_baselines3": "2.9.0",
+    "optuna": "5.1.0",
+    "sklearn": "1.9.1"
+  }
+}

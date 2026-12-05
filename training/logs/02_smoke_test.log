@@ -1,0 +1,147 @@
+2026-12-01 13:47:22,506 INFO training.build_datasets: sft/train: 50 examples
+2026-12-01 13:47:22,693 INFO training.build_datasets: sft/val: 25 examples
+2026-12-01 13:47:23,110 INFO training.build_datasets: grpo/train: 20 prompts
+2026-12-01 13:47:23,302 INFO training.build_datasets: grpo/val: 5 prompts
+2026-12-01 13:47:25,329 INFO training.build_datasets: wrote 11 files (2.1 MB) and manifest.json to D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\training\runs\smoke_datasets
+11/11 files OK in training\runs\smoke_datasets
+2026-12-01 13:47:33,642 INFO training.ppo: t=       2  mean val improvement 0.1250  (0s)
+2026-12-01 13:47:36,084 INFO training.ppo: t=     256  mean val improvement 0.1544  (3s)
+W1201 13:47:38.831000 22864 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+2026-12-01 13:47:44,246 INFO training.ppo: best mean validation improvement 0.1544 at t=256 -> D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\training\runs\ppo_smoke\smoke
+[I 2026-12-01 13:47:48,387] A new study created in RDB with name: ppo-data-cleaning
+2026-12-01 13:47:55,964 INFO training.ppo: t=       2  mean val improvement 0.0328  (1s)
+2026-12-01 13:47:57,481 INFO training.ppo: t=     128  mean val improvement 0.0000  (2s)
+W1201 13:47:58.817000 14148 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+[I 2026-12-01 13:47:59,803] Trial 0 finished with value: 0.032807333333333334 and parameters: {'learning_rate': 0.00035384535909065536, 'n_steps': 64, 'batch_size': 64, 'n_epochs': 2, 'gamma': 0.995, 'gae_lambda': 0.8831415701399116, 'clip_range': 0.2, 'ent_coef': 0.013703835270362645, 'net_width': 256}. Best is trial 0 with value: 0.032807333333333334.
+2026-12-01 13:48:00,819 INFO training.ppo: t=       2  mean val improvement -1.1240  (1s)
+2026-12-01 13:48:02,746 INFO training.ppo: t=     128  mean val improvement 0.0425  (2s)
+[I 2026-12-01 13:48:02,905] Trial 1 finished with value: 0.042528333333333335 and parameters: {'learning_rate': 0.0004907375185386224, 'n_steps': 64, 'batch_size': 64, 'n_epochs': 2, 'gamma': 0.98, 'gae_lambda': 0.9036551500572705, 'clip_range': 0.2, 'ent_coef': 0.009461201913605558, 'net_width': 256}. Best is trial 1 with value: 0.042528333333333335.
+2026-12-01 13:48:02,933 INFO training.tune_ppo: train the final model with: python -m training.train_ppo --set ppo.learning_rate=0.0004907375185386224 ppo.n_steps=64 ppo.batch_size=64 ppo.n_epochs=2 ppo.gamma=0.98 ppo.gae_lambda=0.9036551500572705 ppo.clip_range=0.2 ppo.ent_coef=0.009461201913605558 ppo.net_arch=[256,256]
+2026-12-01 13:48:02,933 INFO training.tune_ppo: best trial 1: 0.0425 {'learning_rate': 0.0004907375185386224, 'n_steps': 64, 'batch_size': 64, 'n_epochs': 2, 'gamma': 0.98, 'gae_lambda': 0.9036551500572705, 'clip_range': 0.2, 'ent_coef': 0.009461201913605558, 'net_width': 256}
+2026-12-01 13:48:02,933 INFO training.tune_ppo: 2 trials (2 complete) -> D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\training\runs\ppo_optuna_smoke\smoke
+# PPO test evaluation: `training\runs\ppo_smoke\smoke\ppo_policy.npz`
+
+Test seeds 0..0.
+
+| agent | task | score | improvement | invalid-action rate |
+|---|---|---|---|---|
+| do-nothing | easy-clean | 0.854 ± 0.000 | +0.000 | 0.0% |
+| rule-based | easy-clean | 0.960 ± 0.000 | +0.725 | 0.0% |
+| ppo | easy-clean | 0.891 ± 0.000 | +0.251 | 0.0% |
+W1201 13:48:09.696000 7664 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+
+
+
+Writing model shards:   0%|          | 0/1 [00:00<?, ?it/s]Writing model shards: 100%|██████████| 1/1 [00:00<00:00, 282.03it/s]
+Loading weights:   0%|          | 0/21 [00:00<?, ?it/s]Loading weights: 100%|██████████| 21/21 [00:00<?, ?it/s]
+2026-12-01 13:48:16,111 INFO httpx2: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/json/json.py "HTTP/1.1 200 OK"
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 50 examples [00:00, 8312.14 examples/s]
+Generating validation split: 0 examples [00:00, ? examples/s]Generating validation split: 25 examples [00:00, 4426.05 examples/s]
+D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\transformers\training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+W1201 13:48:16.711000 7664 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Tokenizing train dataset:   0%|          | 0/8 [00:00<?, ? examples/s]Tokenizing train dataset: 100%|██████████| 8/8 [00:00<00:00, 239.46 examples/s]
+Building labels for train dataset:   0%|          | 0/8 [00:00<?, ? examples/s]Building labels for train dataset: 100%|██████████| 8/8 [00:00<00:00, 279.03 examples/s]
+Truncating train dataset:   0%|          | 0/8 [00:00<?, ? examples/s]Truncating train dataset: 100%|██████████| 8/8 [00:00<00:00, 516.52 examples/s]
+Dropping fully masked examples from train dataset:   0%|          | 0/8 [00:00<?, ? examples/s]Dropping fully masked examples from train dataset: 100%|██████████| 8/8 [00:00<00:00, 447.20 examples/s]
+Tokenizing eval dataset:   0%|          | 0/4 [00:00<?, ? examples/s]Tokenizing eval dataset: 100%|██████████| 4/4 [00:00<00:00, 151.37 examples/s]
+Building labels for eval dataset:   0%|          | 0/4 [00:00<?, ? examples/s]Building labels for eval dataset: 100%|██████████| 4/4 [00:00<00:00, 317.04 examples/s]
+Truncating eval dataset:   0%|          | 0/4 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 4/4 [00:00<00:00, 306.33 examples/s]
+Dropping fully masked examples from eval dataset:   0%|          | 0/4 [00:00<?, ? examples/s]Dropping fully masked examples from eval dataset: 100%|██████████| 4/4 [00:00<?, ? examples/s]
+  0%|          | 0/2 [00:00<?, ?it/s]                                      50%|█████     | 1/2 [00:00<00:00, 11.65it/s]100%|██████████| 2/2 [00:00<00:00, 13.41it/s]                                             100%|██████████| 2/2 [00:00<00:00, 13.41it/s]{'loss': '7.134', 'grad_norm': '0.437', 'learning_rate': '0', 'entropy': '7.074', 'mean_token_accuracy': '0', 'num_tokens': '1991', 'epoch': '0.25'}
+{'loss': '7.082', 'grad_norm': '0.4767', 'learning_rate': '4e-06', 'entropy': '7.074', 'mean_token_accuracy': '0', 'num_tokens': '4167', 'epoch': '0.5'}
+
+  0%|          | 0/2 [00:00<?, ?it/s][A                                             
+                                     [A100%|██████████| 2/2 [00:00<00:00, 13.41it/s]
+100%|██████████| 2/2 [00:00<00:00, 112.56it/s][A
+                                              [A2026-12-01 13:48:18,300 INFO httpx2: HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+                                             100%|██████████| 2/2 [00:00<00:00, 13.41it/s]100%|██████████| 2/2 [00:00<00:00,  4.30it/s]
+{'eval_loss': '7.119', 'eval_runtime': '0.0419', 'eval_samples_per_second': '95.53', 'eval_steps_per_second': '47.76', 'eval_entropy': '7.074', 'eval_mean_token_accuracy': '0', 'eval_num_tokens': '4167', 'epoch': '0.5'}
+{'train_runtime': '0.3611', 'train_samples_per_second': '11.08', 'train_steps_per_second': '5.538', 'train_loss': '7.108', 'epoch': '0.5'}
+  0%|          | 0/2 [00:00<?, ?it/s]100%|██████████| 2/2 [00:00<00:00, 68.77it/s]
+2026-12-01 13:48:18,579 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/telemetry/trl/SFTTrainer "HTTP/1.1 200 OK"
+2026-12-01 13:48:19,149 INFO training.sft: train loss 7.1083, eval loss 7.1188 -> D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\training\runs\sft_smoke\smoke
+[I 2026-12-01 13:48:21,202] A new study created in RDB with name: sft-data-cleaning
+W1201 13:48:24.442000 25760 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/21 [00:00<?, ?it/s]Loading weights: 100%|██████████| 21/21 [00:00<?, ?it/s]
+2026-12-01 13:48:26,770 INFO httpx2: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/json/json.py "HTTP/1.1 200 OK"
+D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\transformers\training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+W1201 13:48:27.063000 25760 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Tokenizing eval dataset:   0%|          | 0/25 [00:00<?, ? examples/s]Tokenizing eval dataset:  88%|████████▊ | 22/25 [00:00<00:00, 210.26 examples/s]Tokenizing eval dataset: 100%|██████████| 25/25 [00:00<00:00, 177.97 examples/s]
+Building labels for eval dataset:   0%|          | 0/25 [00:00<?, ? examples/s]Building labels for eval dataset: 100%|██████████| 25/25 [00:00<00:00, 697.01 examples/s]
+Truncating eval dataset:   0%|          | 0/25 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 25/25 [00:00<00:00, 2002.63 examples/s]
+Dropping fully masked examples from eval dataset:   0%|          | 0/25 [00:00<?, ? examples/s]Dropping fully masked examples from eval dataset: 100%|██████████| 25/25 [00:00<00:00, 883.66 examples/s]
+  0%|          | 0/1 [00:00<?, ?it/s]                                     100%|██████████| 1/1 [00:00<00:00, 11.29it/s]                                             100%|██████████| 1/1 [00:00<00:00, 11.29it/s]100%|██████████| 1/1 [00:00<00:00, 11.16it/s]
+{'loss': '7.134', 'grad_norm': '1.542', 'learning_rate': '0', 'entropy': '7.074', 'mean_token_accuracy': '0', 'num_tokens': '1991', 'epoch': '0.25'}
+{'train_runtime': '0.0895', 'train_samples_per_second': '22.35', 'train_steps_per_second': '11.17', 'train_loss': '7.134', 'epoch': '0.25'}
+  0%|          | 0/13 [00:00<?, ?it/s] 46%|████▌     | 6/13 [00:00<00:00, 56.39it/s]100%|██████████| 13/13 [00:00<00:00, 60.10it/s]100%|██████████| 13/13 [00:00<00:00, 59.55it/s]
+[I 2026-12-01 13:48:28,599] Trial 0 finished with value: 7.100627422332764 and parameters: {'learning_rate': 0.00011701414134690261, 'lora_r': 8, 'lora_lora_alpha': 64, 'lora_lora_dropout': 0.09636627605010294}. Best is trial 0 with value: 7.100627422332764.
+2026-12-01 13:48:28,609 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/telemetry/trl/SFTTrainer "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/21 [00:00<?, ?it/s]Loading weights: 100%|██████████| 21/21 [00:00<00:00, 9726.19it/s]
+2026-12-01 13:48:29,054 INFO httpx2: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/json/json.py "HTTP/1.1 200 OK"
+  0%|          | 0/1 [00:00<?, ?it/s]                                     100%|██████████| 1/1 [00:00<00:00, 14.66it/s]                                             100%|██████████| 1/1 [00:00<00:00, 14.66it/s]100%|██████████| 1/1 [00:00<00:00, 14.66it/s]
+{'loss': '7.134', 'grad_norm': '0.2037', 'learning_rate': '0', 'entropy': '7.074', 'mean_token_accuracy': '0', 'num_tokens': '1991', 'epoch': '0.25'}
+{'train_runtime': '0.0682', 'train_samples_per_second': '29.31', 'train_steps_per_second': '14.66', 'train_loss': '7.134', 'epoch': '0.25'}
+  0%|          | 0/13 [00:00<?, ?it/s]2026-12-01 13:48:29,376 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/telemetry/trl/SFTTrainer "HTTP/1.1 200 OK"
+ 54%|█████▍    | 7/13 [00:00<00:00, 66.41it/s]100%|██████████| 13/13 [00:00<00:00, 69.46it/s]
+[I 2026-12-01 13:48:29,618] Trial 1 finished with value: 7.100627422332764 and parameters: {'learning_rate': 6.871605772069689e-05, 'lora_r': 64, 'lora_lora_alpha': 32, 'lora_lora_dropout': 0.0832619845547938}. Best is trial 0 with value: 7.100627422332764.
+2026-12-01 13:48:29,629 INFO training.tune_sft: best eval_loss 7.1006; train the final model with: --set train.learning_rate=0.00011701414134690261 lora.r=8 lora.lora_alpha=64 lora.lora_dropout=0.09636627605010294
+W1201 13:48:33.680000 13968 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1201 13:48:34.776000 13968 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading weights:   0%|          | 0/21 [00:00<?, ?it/s]Loading weights: 100%|██████████| 21/21 [00:00<?, ?it/s]
+2026-12-01 13:48:36,634 INFO httpx2: HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/json/json.py "HTTP/1.1 200 OK"
+Generating train split: 0 examples [00:00, ? examples/s]Generating train split: 20 examples [00:00, 3578.91 examples/s]
+D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\transformers\training_args.py:1541: FutureWarning: `gradient_checkpointing` is deprecated and will be removed in v6. Use `activation_checkpointing` instead.
+  warnings.warn(f"`{old}` is deprecated and will be removed in v6. Use `{new}` instead.", FutureWarning)
+  0%|          | 0/1 [00:00<?, ?it/s]2026-12-01 13:48:37,219 INFO httpx2: HTTP Request: HEAD https://huggingface.co/api/telemetry/trl/GRPOTrainer "HTTP/1.1 200 OK"
+100%|██████████| 1/1 [00:03<00:00,  3.11s/it]                                             100%|██████████| 1/1 [00:03<00:00,  3.11s/it]                                             100%|██████████| 1/1 [00:03<00:00,  3.11s/it]100%|██████████| 1/1 [00:03<00:00,  3.22s/it]
+2026-12-01 13:48:40,845 INFO training.grpo: done in 3s -> D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\training\runs\grpo_smoke\smoke
+{'loss': '0', 'grad_norm': '9.734e-10', 'learning_rate': '0', 'num_tokens': '2252', 'completions/mean_length': '16', 'completions/min_length': '16', 'completions/max_length': '16', 'completions/clipped_ratio': '1', 'completions/mean_terminated_length': '0', 'completions/min_terminated_length': '0', 'completions/max_terminated_length': '0', 'rewards/env_reward/mean': '-1', 'rewards/env_reward/std': '0', 'rewards/format_reward/mean': '0', 'rewards/format_reward/std': '0', 'reward': '-1', 'reward_std': '0', 'frac_reward_zero_std': '1', 'kl': '0', 'entropy': '7.071', 'clip_ratio/low_mean': '0', 'clip_ratio/high_mean': '0', 'clip_ratio/region_mean': '0', 'clip_ratio/low_min': '0', 'clip_ratio/high_max': '0', 'step_time': '3.108', 'epoch': '0.25'}
+{'train_runtime': '3.218', 'train_samples_per_second': '0.621', 'train_steps_per_second': '0.311', 'train_loss': '0', 'epoch': '0.25'}
+W1201 13:48:48.593000 23316 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/21 [00:00<?, ?it/s]Loading weights: 100%|██████████| 21/21 [00:00<00:00, 5241.63it/s]
+2026-12-01 13:48:49,128 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,128 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,180 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,180 WARNING agents.llm_agent: LLM fallback #2: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,233 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,234 WARNING agents.llm_agent: LLM fallback #3: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,280 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,280 WARNING agents.llm_agent: LLM fallback #4: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,328 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,328 WARNING agents.llm_agent: LLM fallback #5: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,376 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,376 WARNING agents.llm_agent: LLM fallback #6: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,426 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,426 WARNING agents.llm_agent: LLM fallback #7: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,472 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,472 WARNING agents.llm_agent: LLM fallback #8: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,524 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,525 WARNING agents.llm_agent: LLM fallback #9: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,564 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,564 WARNING agents.llm_agent: LLM fallback #10: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,624 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,624 WARNING agents.llm_agent: LLM fallback #11: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,669 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,669 WARNING agents.llm_agent: LLM fallback #12: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,717 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,717 WARNING agents.llm_agent: LLM fallback #13: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,760 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,760 WARNING agents.llm_agent: LLM fallback #14: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,805 WARNING agents.llm_agent: invalid LLM reply (attempt 1/1): could not parse JSON: no JSON object found in the reply
+2026-12-01 13:48:49,805 WARNING agents.llm_agent: LLM fallback #15: sending an invalid action (could not parse JSON: no JSON object found in the reply)
+2026-12-01 13:48:49,812 INFO training.eval_llm: easy-clean seed 0: score 0.854 improvement +0.000 invalid 15
+2026-12-01 13:48:50,993 INFO training.eval_llm: 
+# LLM agent evaluation: D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\training\runs\smoke_model
+
+Base `D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\training\runs\smoke_model` (no adapter); seeds [0]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks |
+|---|---|---|---|---|
+| easy-clean | 0.854 ± 0.000 | +0.000 | 100.0% | 15 |
+2026-12-01 13:48:56,664 INFO training.fe_benchmark: churn minimal hgb: {'cv_roc_auc': 0.5876, 'holdout_roc_auc': 0.6966, 'cv_log_loss': 0.6339, 'holdout_log_loss': 0.5802}
+2026-12-01 13:48:58,089 INFO training.fe_benchmark: churn standard hgb: {'cv_roc_auc': 0.5739, 'holdout_roc_auc': 0.7261, 'cv_log_loss': 0.6312, 'holdout_log_loss': 0.5768}
+W1201 13:49:00.675000 11184 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+2026-12-01 13:49:01,246 INFO training.fe_benchmark: results -> D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\training\runs\fe_benchmark_smoke\smoke
+all training smoke tests passed

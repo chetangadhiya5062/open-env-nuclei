@@ -1,0 +1,11 @@
+........................................................................ [ 37%]
+........................................................................ [ 75%]
+................................................                         [100%]
+============================== warnings summary ===============================
+tests/test_ff_core.py: 3100 warnings
+tests/test_ff_interfaces.py: 3590 warnings
+tests/test_ff_pipeline.py: 6400 warnings
+  D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\featureforge\samples.py:31: DeprecationWarning: The 'generic' unit for NumPy timedelta is deprecated, and will raise an error in the future. This includes implicit conversion of bare integers (e.g. `+ 1`). Please use a specific unit instead.
+    return pd.Series([base + pd.Timedelta(days=int(d)) for d in rng.integers(0, days, n)])
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html

@@ -1,0 +1,15 @@
+{
+  "value": 6.660148210357875e-05,
+  "params": {
+    "learning_rate": 0.00024481975040542315,
+    "lora_r": 16,
+    "lora_lora_alpha": 16,
+    "lora_lora_dropout": 0.014335328740904641
+  },
+  "set_args": [
+    "train.learning_rate=0.00024481975040542315",
+    "lora.r=16",
+    "lora.lora_alpha=16",
+    "lora.lora_dropout=0.014335328740904641"
+  ]
+}

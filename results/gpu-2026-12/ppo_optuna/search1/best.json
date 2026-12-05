@@ -1,0 +1,26 @@
+{
+  "value": 0.8320005666666667,
+  "params": {
+    "learning_rate": 0.0005903659988969448,
+    "n_steps": 128,
+    "batch_size": 64,
+    "n_epochs": 4,
+    "gamma": 0.995,
+    "gae_lambda": 0.9556137155919165,
+    "clip_range": 0.1,
+    "ent_coef": 0.0006136641041045249,
+    "net_width": 128
+  },
+  "trial": 25,
+  "set_args": [
+    "ppo.learning_rate=0.0005903659988969448",
+    "ppo.n_steps=128",
+    "ppo.batch_size=64",
+    "ppo.n_epochs=4",
+    "ppo.gamma=0.995",
+    "ppo.gae_lambda=0.9556137155919165",
+    "ppo.clip_range=0.1",
+    "ppo.ent_coef=0.0006136641041045249",
+    "ppo.net_arch=[128,128]"
+  ]
+}

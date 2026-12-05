@@ -1,0 +1,21 @@
+2026-12-01 14:53:04 SKIP  20_eval_zeroshot
+2026-12-01 14:53:04 START 21_tune_sft: ./.venv/Scripts/python.exe -m training.tune_sft --run-name q15-search --set n_trials=8 base_overrides.train.max_steps=100 base_overrides.data.limit_val=200 base_overrides.model.name=Qwen/Qwen2.5-1.5B-Instruct
+2026-12-01 17:11:17 END   21_tune_sft rc=0
+SFT best args: train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641
+2026-12-01 17:11:17 START 22_train_sft: ./.venv/Scripts/python.exe -m training.train_sft --run-name q15-sft --set model.name=Qwen/Qwen2.5-1.5B-Instruct train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.num_train_epochs=1
+2026-12-01 19:50:36 END   22_train_sft rc=0
+2026-12-01 19:50:36 START 23_eval_sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-sft --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/sft/q15-sft/adapter label=q15-sft
+2026-12-01 19:55:26 END   23_eval_sft rc=0
+2026-12-01 19:55:26 SKIP  24_train_grpo
+2026-12-01 19:55:26 SKIP  25_eval_grpo
+2026-12-01 19:55:26 GPU TRACK q15 DONE
+2026-12-02 14:52:01 SKIP  20_eval_zeroshot
+2026-12-02 14:52:01 SKIP  21_tune_sft
+SFT best args: train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641
+2026-12-02 14:52:04 SKIP  22_train_sft
+2026-12-02 14:52:04 SKIP  23_eval_sft
+2026-12-02 14:52:04 START 24_train_grpo: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=training/runs/sft/q15-sft/adapter data.limit_train=800
+2026-12-02 16:51:24 END   24_train_grpo rc=0
+2026-12-02 16:51:24 START 25_eval_grpo: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo/adapter label=q15-grpo
+2026-12-02 16:54:28 END   25_eval_grpo rc=0
+2026-12-02 16:54:28 GPU TRACK q15 DONE

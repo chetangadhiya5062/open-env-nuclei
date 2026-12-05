@@ -161,35 +161,36 @@
     },
     {
       "path": "tabular/housing_train.parquet",
-      "bytes": 495950,
-      "sha256": "edaee9461b0e2d67aef2442cd7d6a8c2d9afa506a36c89fa85fbe87851db7c7b",
+      "bytes": 495990,
+      "sha256": "ddcf2f520c8dd71a153527044164c8cc47f20b41ebdff17bce23f79058388b2d",
       "rows": 20400,
       "kind": "tabular",
       "description": "housing (train), target 'price', generator seed 103"
     },
     {
       "path": "tabular/housing_holdout.parquet",
-      "bytes": 141094,
-      "sha256": "ba7e5dc95e93a38edb188974a926e2985d34e9f4ab1ff27292a9d5ecafdf141a",
+      "bytes": 140977,
+      "sha256": "73650149e979261afdd681267a2a06a16523a9755c8ef5ad2cb3c44978d8116d",
       "rows": 5100,
       "kind": "tabular",
       "description": "housing (holdout), target 'price', generator seed 204"
     },
     {
       "path": "tabular/transactions_train.parquet",
-      "bytes": 1195329,
-      "sha256": "1515bc9b29a6954d02b48779cece0ecaefdac4a635aba5e264055bd5d365963e",
+      "bytes": 1195085,
+      "sha256": "ad736ed6bea2134784e4ab15ded88af4ef8314e5e094626acc2c4b483e8548ec",
       "rows": 50500,
       "kind": "tabular",
       "description": "transactions (train), target 'is_fraud', generator seed 105"
     },
     {
       "path": "tabular/transactions_holdout.parquet",
-      "bytes": 253035,
-      "sha256": "46999a3eebecd44a2b9ab0ffd72bd8fccf3a15eecca196441b2d9c82faf9d1d6",
+      "bytes": 252655,
+      "sha256": "ea2ca01c7490b059969987ef47e7bd57b5bc74736878d3647ab0485e48c34c1c",
       "rows": 10100,
       "kind": "tabular",
       "description": "transactions (holdout), target 'is_fraud', generator seed 206"
     }
-  ]
+  ],
+  "note": "tabular files regenerated 2026-12-02 after the WORLD_SEED fix in featureforge/samples.py (same seeds and row counts)"
 }
