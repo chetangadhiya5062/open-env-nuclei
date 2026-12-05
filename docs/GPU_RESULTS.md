@@ -23,7 +23,7 @@ evaluations below, never for training or model selection.
 | Qwen2.5-1.5B + SFT + GRPO | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q15-grpo` |
 | Qwen2.5-1.5B + SFT + GRPO, temperature 1.3 | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q15-grpo-t13` |
 | **Qwen2.5-1.5B + GRPO from base (no SFT, 200 steps)** | **0.954 ± 0.018** | **0.939 ± 0.016** | **0.751 ± 0.027** | 0% / 0% / 8.9% | `eval_llm/q15-grpo-base` |
-| Qwen2.5-1.5B + GRPO from base (600 steps) | _running_ | | | | `eval_llm/q15-grpo-base-long` |
+| Qwen2.5-1.5B + GRPO from base (600 steps) | 0.964 ± 0.006 | 0.958 ± 0.003 | 0.714 ± 0.004 | 0% / 0% / 2.9% | `eval_llm/q15-grpo-base-long` |
 | Qwen2.5-7B-Instruct (4-bit), zero-shot | 0.929 ± 0.066 | 0.923 ± 0.041 | 0.921 ± 0.038 | 9.6% / 25.8% / 26.5% | `eval_llm/q7b-zeroshot` |
 | Qwen2.5-7B (4-bit) + QLoRA SFT (300 steps) | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q7b-sft` |
 | Qwen2.5-7B (4-bit) + SFT + GRPO | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q7b-grpo` |
@@ -52,14 +52,20 @@ SFT model is +0.774 / +0.806 / +0.918. Zero-shot 1.5B reaches +0.149 / +0.483 / 
    scores the same as the SFT adapter. The same happened for 7B (`frac_reward_zero_std` = 1 on 18 of 20 logged
    steps). Raising the sampling temperature to 1.3 did not help: 19 of 39 logged steps were still at 1, and most
    others at 0.9-0.95. The test scores are unchanged.
-5. **RL alone works, but needs more steps than imitation.** GRPO directly on the base 1.5B model, with a fresh LoRA
+5. **RL alone gets close to the expert on easy and medium, but not on hard.** GRPO directly on the base 1.5B model, with a fresh LoRA
    (r 16, learning rate 2e-5, temperature 1.0, 800 prompts = 200 steps, 1.9 h), never sees an expert action. It
    learns only from the environment's step reward. The logged batch reward rose from -0.13 to 0.64. On the test
    seeds it moves from the zero-shot model (0.876 / 0.894 / 0.669, 30-74% invalid) to 0.954 / 0.939 / 0.751 with
    almost no invalid actions. It is still short of the expert, most clearly on hard-clean. Here the zero-shot
    model's replies vary enough that most groups have a non-zero reward spread. The share of zero-spread groups was
-   0.8-0.95 on most steps instead of 1. A 3× longer run (600 steps) is in progress, to test whether RL alone closes
-   the gap.
+   0.8-0.95 on most steps instead of 1.
+   A 3× longer run (600 steps, 2,400 prompts, 6.6 h, same settings) brings easy and medium to within 0.003 of the
+   expert (0.964 / 0.958). Hard-clean, however, drops from 0.751 to 0.714. The batch reward, averaged over blocks of
+   100 steps, goes 0.28 → 0.58 → 0.58 → 0.58 → 0.61 → 0.61, so it plateaus after about 200 steps. After that the
+   policy itself becomes near-deterministic: 76 of 120 logged steps have `frac_reward_zero_std` = 1. This is the same
+   failure that stopped GRPO after SFT. So more steps alone do not close the hard-task gap. Promising next steps are
+   an entropy bonus or a larger number of generations per prompt, a dynamic-sampling filter that drops zero-spread
+   groups, and per-task curricula that over-sample hard-clean states.
 6. **Model size matters zero-shot, not after SFT.** The 7B model (4-bit) is much better than 1.5B zero-shot,
    especially on hard-clean (0.921 vs 0.669). After SFT both sizes reach the expert. 7B needed only 300 SFT steps
    (2.3 h, final validation loss 1.7e-4, with the 1.5B search's hyper-parameters reused). 1.5B was trained for 900
