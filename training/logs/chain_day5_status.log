@@ -1,0 +1,2 @@
+2026-12-05 19:03:25 CHAIN DAY5 START
+2026-12-05 19:03:25 START q15_50_collect_g600_hard: ./.venv/Scripts/python.exe -m training.collect_onpolicy --adapter training/runs/grpo/q15-grpo-base-long/adapter --task hard-clean --seeds 1100 1125 --max-states 12 --out training/runs/onpolicy/g600_hard.jsonl.gz

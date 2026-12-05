@@ -1,0 +1,14 @@
+2026-12-05 19:03:31,976 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+W1205 19:03:32.970000 11396 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   3%|▎         | 11/338 [00:00<00:03, 95.94it/s]Loading weights:   6%|▌         | 21/338 [00:00<00:03, 92.42it/s]Loading weights:  11%|█         | 36/338 [00:00<00:02, 114.14it/s]Loading weights:  14%|█▍        | 48/338 [00:00<00:03, 85.52it/s] Loading weights:  17%|█▋        | 58/338 [00:00<00:03, 79.65it/s]Loading weights:  20%|█▉        | 67/338 [00:00<00:05, 52.38it/s]Loading weights:  24%|██▎       | 80/338 [00:01<00:04, 63.99it/s]Loading weights:  26%|██▌       | 88/338 [00:01<00:04, 61.86it/s]Loading weights:  30%|██▉       | 101/338 [00:01<00:03, 67.85it/s]Loading weights:  33%|███▎      | 111/338 [00:01<00:03, 70.64it/s]Loading weights:  36%|███▌      | 120/338 [00:01<00:03, 68.43it/s]Loading weights:  38%|███▊      | 128/338 [00:01<00:03, 66.89it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 182.89it/s]
+W1205 19:03:36.499000 11396 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-05 19:03:48,168 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-05 19:03:49,463 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-05 19:03:51,173 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-05 19:03:51,173 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (unexpected fields: Extra inputs are not permitted (('bad_values',)))
+2026-12-05 19:04:39,170 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1100 score=0.712295
+2026-12-05 19:04:39,344 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1100 score=0.712295
+2026-12-05 19:04:39,344 INFO training.collect_onpolicy: seed 1100: steps=45 score=0.712 states=12
+2026-12-05 19:05:33,462 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1101 score=0.711429
+2026-12-05 19:05:33,704 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1101 score=0.711429
+2026-12-05 19:05:33,704 INFO training.collect_onpolicy: seed 1101: steps=45 score=0.711 states=12

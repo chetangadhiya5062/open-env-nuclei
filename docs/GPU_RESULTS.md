@@ -71,6 +71,51 @@ SFT model is +0.774 / +0.806 / +0.918. Zero-shot 1.5B reaches +0.149 / +0.483 / 
    (2.3 h, final validation loss 1.7e-4, with the 1.5B search's hyper-parameters reused). 1.5B was trained for 900
    steps.
 
+### 1.1 Why GRPO-from-base fails on hard-clean
+
+Episode statistics on the hard-clean test seeds show the failure mode directly. The SFT agent finishes in 15 steps
+with an episode reward of 5.44. The 200-step GRPO agent needs 28 steps on average (2.5 invalid actions, reward
+1.16). The 600-step agent never calls `finish`: every episode runs into the 45-step budget, with reward -0.66.
+`python -m training.analysis.trace_episode` prints one such episode (600-step adapter, hard seed 0). After four
+sensible actions (`drop_duplicates`, `fix_dates`, `fill_missing age`, `cast_type age`) the policy alternates between
+`fill_missing name constant "Kiran Taylor"` and `fill_missing city constant "New York"` for the remaining 40
+steps. Both are no-ops after the first time. The fixes that are still needed (for example category standardisation)
+are never tried.
+
+Two properties of the training setup explain this.
+
+1. **The one-step reward makes stalling look better than finishing.** GRPO scores each sampled action by the
+   environment's reward for that single step. From a state whose observable quality is Q < 1, `finish` earns
+   -0.02 - 2(1 - Q), while a no-op earns -0.07. For any Q below 0.975, the no-op wins. The rule-based expert always
+   reaches Q = 1 before finishing (checked on 20 seeds per task: Q = 1.000 every time, finish reward +0.98), so the
+   prompts drawn from its trajectories never teach what to do in a state the expert would not be in.
+2. **The prompts never contain the policy's own mistakes.** All GRPO prompts are states on the expert's trajectory
+   (sometimes after a few random actions). Once the learned policy deviates, for example by filling a column with a
+   constant instead of the mode, it is in states it was never trained on, and the loop above is the result.
+
+### 1.2 Day-5 ablation (running)
+
+Two fixes, each tested alone and together (`pipeline/chain_day5.sh`; all GRPO from the base 1.5B model with
+β = 0, clip-higher ε_high = 0.28, learning rate 2e-5, temperature 1.0, about 300 steps):
+
+- **Lookahead reward** (`reward.kind=lookahead`, `training.rewards.lookahead_action`): the step reward of the
+  sampled action plus the return of the rule-based expert continuing from the resulting state. This is a Monte Carlo
+  estimate of Q^expert(s, a). It prices `finish`, wasted steps near the budget, and irreversible damage correctly,
+  and still uses only the environment's reward, not the hidden ground truth. Cost: about 0.14 s per completion on CPU.
+- **On-policy states** (`training.collect_onpolicy`, `data.extra_train`): the 200- and 600-step GRPO policies are
+  run greedily on GRPO-split seeds (hard 1100-1149, medium 1100-1109), and up to 12 visited states per episode are
+  added to the prompt set. This is the state-distribution correction of DAgger, applied to GRPO prompts.
+
+| run | reward | prompts | easy | medium | hard |
+|---|---|---|---|---|---|
+| q15-grpo-la-onpol | lookahead | 600 expert-trajectory + on-policy | pending | pending | pending |
+| q15-grpo-la | lookahead | 1,200 expert-trajectory | pending | pending | pending |
+| q15-grpo-onpol | step | 600 expert-trajectory + on-policy | pending | pending | pending |
+
+A caveat on the lookahead reward: because the expert repairs whatever the sampled action left undone, a correct fix
+and a harmless no-op differ only by the step cost and no-op penalty (0.07). Group normalisation keeps that ordering
+usable, but the ablation is needed to see whether it is strong enough.
+
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 
 - 40 trials × 300k environment steps, 16 CPU environments, TPE sampler, median pruning on validation seeds 50-59.
