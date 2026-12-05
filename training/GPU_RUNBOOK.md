@@ -123,6 +123,15 @@ python -m training.train_grpo --run-name grpo1 --set model.adapter=training/runs
 python -m training.evaluate_llm --run-name grpo1 --set adapter=training/runs/grpo/grpo1/adapter
 ```
 
+GRPO v2 options (see `docs/GPU_RESULTS.md` section 1.1): `reward.kind=lookahead` scores each sampled action by its
+step reward plus the return of the rule-based expert continuing from there, and `data.extra_train` adds prompts from
+the states a trained policy actually visits, collected with `training.collect_onpolicy`:
+
+```bash
+python -m training.collect_onpolicy --adapter training/runs/grpo/grpo1/adapter --task hard-clean --seeds 1100 1150 --out training/runs/onpolicy/hard.jsonl.gz
+python -m training.train_grpo --run-name grpo2 --set reward.kind=lookahead 'data.extra_train=["training/runs/onpolicy/hard.jsonl.gz"]'
+```
+
 Several GPUs: prefix the training command with `accelerate launch --num_processes <n>` (run `accelerate config`
 once). Monitor: `--set report_to=tensorboard`, then `tensorboard --logdir training/runs`.
 
