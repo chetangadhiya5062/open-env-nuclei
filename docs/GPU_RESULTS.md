@@ -225,6 +225,24 @@ v1 numbers above were measured on the old files. The re-run on the fixed files (
   0.735 → 0.736, housing R² 0.840 → 0.894 (standard), and transactions ROC-AUC 0.573 → 0.681. Tuning adds at most
   0.015 on top of the default model.
 
+### 4.2 Bug found: the `clean` variant silently dropped every categorical column
+
+In the v2 results, `clean` scored far below even `minimal` on housing (hold-out R² 0.50 vs 0.84 with gradient
+boosting). The cause was in the benchmark, not in FeatureForge. `auto_recipe(level="clean")` does no encoding, and
+the benchmark's `to_xy` keeps only numeric columns, so categorical features such as housing's neighbourhood were
+dropped without a warning. The benchmark now appends an `ordinal_encode` step to the `clean` recipe, the same
+encoding `minimal` uses (run `v3`, untuned, repo datasets, 19 min on CPU).
+
+| dataset | metric (hold-out, hgb) | `clean` v2 | `clean` v3 (fixed) | `minimal` v3 | `standard` v3 |
+|---|---|---|---|---|---|
+| churn | ROC-AUC | 0.732 | 0.733 | 0.730 | 0.734 |
+| housing | R² | 0.498 | 0.842 | 0.839 | 0.894 |
+| transactions | ROC-AUC | 0.549 | 0.565 | 0.558 | 0.667 |
+
+With the fix the ordering is what one would expect: cleaning alone is on par with or slightly above the minimal
+baseline, and the real gains come from feature engineering (`standard`: +0.05 R² on housing, +0.10 ROC-AUC on
+transactions).
+
 ## 5. Engineering notes (Windows GPU box)
 
 - Gradient checkpointing must stay on. Without it, the 1.5B model's memory use goes past 20 GB, Windows (WDDM)
