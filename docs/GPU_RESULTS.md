@@ -151,6 +151,27 @@ training runs. Every row is **one training run**.
 5. **Invalid actions are not a new cost.** The round-1 model has 10.0% on hard-clean, the 200-step baseline 8.9%. In
    the three episodes traced, most rejections were `fill_missing` on a numeric column before `cast_type`.
 
+### 1.3 Closing the loophole: the guarded reward
+
+`reward.kind=guarded` (`training/guarded_reward.py`) adds two guards to the step reward. Changing the meaning of a
+cell whose value is recoverable costs as much as fixing a cell earns. Repeating an action that already did nothing
+costs 0.5. Neither guard uses the expert or the hidden clean table. On the expert's own actions (one seed per task)
+the guarded reward equals the step reward exactly.
+
+`python -m training.analysis.reward_fidelity` checks each reward against the hidden grader on 150 GRPO states and a
+fixed, hand-written list of candidate actions, which deliberately includes corrupting ones:
+
+| reward | harmful actions scored above a no-op | helpful actions scored no better than a no-op | states whose top-scored action is harmful |
+|---|---|---|---|
+| step | 704 of 1,004 (70%) | 0 of 876 | 16 of 150 |
+| lookahead | 989 of 1,004 (99%) | 15 of 876 (2%) | 16 of 150 |
+| **guarded** | **2 of 1,004 (0.2%)** | 45 of 876 (5%) | **0 of 150** |
+
+So the lookahead reward made the loophole worse, not better. The price of the guards is that 5% of the helpful
+actions, those that repair some cells and damage others, no longer pay. Whether this gives better agents is tested in
+`pipeline/chain_day8.sh` (three training seeds). Because seeds 0-9 have now been looked at after many GRPO
+experiments, the main models are also scored on fresh seeds 900-919, which no LLM run has used.
+
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 
 - 40 trials × 300k environment steps, 16 CPU environments, TPE sampler, median pruning on validation seeds 50-59.

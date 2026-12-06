@@ -123,6 +123,9 @@ python -m training.train_grpo --run-name grpo1 --set model.adapter=training/runs
 python -m training.evaluate_llm --run-name grpo1 --set adapter=training/runs/grpo/grpo1/adapter
 ```
 
+`reward.kind=guarded` (`training.guarded_reward`) is the recommended reward: the step reward plus penalties for
+corrupting valid data and for repeating useless actions. It does not use the expert.
+
 GRPO v2 options (see `docs/GPU_RESULTS.md` section 1.1): `reward.kind=lookahead` scores each sampled action by its
 step reward plus the return of the rule-based expert continuing from there, and `data.extra_train` adds prompts from
 the states a trained policy actually visits, collected with `training.collect_onpolicy`:
