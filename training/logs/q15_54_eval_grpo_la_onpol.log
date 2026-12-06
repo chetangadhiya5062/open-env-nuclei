@@ -1,0 +1,63 @@
+2026-12-05 22:47:46,199 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+W1205 22:47:47.514000 9056 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   1%|▏         | 5/338 [00:00<00:10, 31.33it/s]Loading weights:   7%|▋         | 22/338 [00:00<00:04, 71.74it/s]Loading weights:   9%|▉         | 30/338 [00:00<00:04, 62.25it/s]Loading weights:  14%|█▍        | 49/338 [00:00<00:03, 87.88it/s]Loading weights:  17%|█▋        | 58/338 [00:00<00:04, 61.29it/s]Loading weights:  20%|██        | 69/338 [00:01<00:03, 69.19it/s]Loading weights:  23%|██▎       | 77/338 [00:01<00:04, 57.79it/s]Loading weights:  26%|██▌       | 87/338 [00:01<00:05, 48.11it/s]Loading weights:  28%|██▊       | 94/338 [00:01<00:05, 48.35it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 193.40it/s]
+W1205 22:47:52.288000 9056 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-05 22:47:58,222 INFO training.eval_llm: easy-clean seed 0: score 0.957 improvement +0.708 invalid 0
+2026-12-05 22:48:01,311 INFO training.eval_llm: easy-clean seed 1: score 0.969 improvement +0.789 invalid 0
+2026-12-05 22:48:04,927 INFO training.eval_llm: easy-clean seed 2: score 0.962 improvement +0.736 invalid 0
+2026-12-05 22:48:08,511 INFO training.eval_llm: easy-clean seed 3: score 0.970 improvement +0.793 invalid 0
+2026-12-05 22:48:12,147 INFO training.eval_llm: easy-clean seed 4: score 0.954 improvement +0.686 invalid 0
+2026-12-05 22:48:15,762 INFO training.eval_llm: easy-clean seed 5: score 0.969 improvement +0.786 invalid 0
+2026-12-05 22:48:19,161 INFO training.eval_llm: easy-clean seed 6: score 0.969 improvement +0.789 invalid 0
+2026-12-05 22:48:22,793 INFO training.eval_llm: easy-clean seed 7: score 0.957 improvement +0.703 invalid 0
+2026-12-05 22:48:26,065 INFO training.eval_llm: easy-clean seed 8: score 0.972 improvement +0.805 invalid 0
+2026-12-05 22:48:29,525 INFO training.eval_llm: easy-clean seed 9: score 0.964 improvement +0.752 invalid 0
+2026-12-05 22:48:34,052 INFO training.eval_llm: medium-clean seed 0: score 0.961 improvement +0.810 invalid 0
+2026-12-05 22:48:38,209 INFO training.eval_llm: medium-clean seed 1: score 0.956 improvement +0.785 invalid 0
+2026-12-05 22:48:42,639 INFO training.eval_llm: medium-clean seed 2: score 0.954 improvement +0.778 invalid 0
+2026-12-05 22:48:46,719 INFO training.eval_llm: medium-clean seed 3: score 0.966 improvement +0.835 invalid 0
+2026-12-05 22:48:50,925 INFO training.eval_llm: medium-clean seed 4: score 0.956 improvement +0.786 invalid 0
+2026-12-05 22:48:55,122 INFO training.eval_llm: medium-clean seed 5: score 0.959 improvement +0.798 invalid 0
+2026-12-05 22:48:58,952 INFO training.eval_llm: medium-clean seed 6: score 0.959 improvement +0.802 invalid 0
+2026-12-05 22:49:03,784 INFO training.eval_llm: medium-clean seed 7: score 0.954 improvement +0.777 invalid 0
+2026-12-05 22:49:08,999 INFO training.eval_llm: medium-clean seed 8: score 0.957 improvement +0.789 invalid 0
+2026-12-05 22:49:14,204 INFO training.eval_llm: medium-clean seed 9: score 0.957 improvement +0.791 invalid 0
+2026-12-05 22:49:32,632 INFO training.eval_llm: hard-clean seed 0: score 0.829 improvement +0.564 invalid 2
+2026-12-05 22:49:39,506 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'clean_text'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-05 22:49:42,601 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-05 22:49:43,549 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('columns',))
+2026-12-05 22:49:43,549 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (unexpected fields: Extra inputs are not permitted (('columns',)))
+2026-12-05 22:49:54,732 INFO training.eval_llm: hard-clean seed 1: score 0.824 improvement +0.551 invalid 3
+2026-12-05 22:50:12,428 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'clean_text'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-05 22:50:13,342 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('columns',))
+2026-12-05 22:50:15,683 INFO training.eval_llm: hard-clean seed 2: score 0.796 improvement +0.478 invalid 2
+2026-12-05 22:50:33,303 INFO training.eval_llm: hard-clean seed 3: score 0.796 improvement +0.478 invalid 2
+2026-12-05 22:50:44,128 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'clean_text'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-05 22:50:44,876 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('columns',))
+2026-12-05 22:50:46,942 INFO training.eval_llm: hard-clean seed 4: score 0.795 improvement +0.477 invalid 1
+2026-12-05 22:50:56,897 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 22:50:57,919 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 22:50:59,805 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 22:51:02,115 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 22:51:03,271 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 22:51:04,697 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 22:51:04,697 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 22:51:16,806 INFO training.eval_llm: hard-clean seed 5: score 0.830 improvement +0.567 invalid 3
+2026-12-05 22:51:42,053 INFO training.eval_llm: hard-clean seed 6: score 0.866 improvement +0.659 invalid 2
+2026-12-05 22:51:58,033 INFO training.eval_llm: hard-clean seed 7: score 0.826 improvement +0.555 invalid 2
+2026-12-05 22:52:11,797 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'clean_text'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-05 22:52:14,982 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_remove',))
+2026-12-05 22:52:17,220 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unknown action_type 'map_spelling'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-05 22:52:17,220 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (unknown action_type 'map_spelling'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip)
+2026-12-05 22:52:28,293 INFO training.eval_llm: hard-clean seed 8: score 0.846 improvement +0.607 invalid 3
+2026-12-05 22:52:46,795 INFO training.eval_llm: hard-clean seed 9: score 0.827 improvement +0.558 invalid 2
+2026-12-05 22:52:47,600 INFO training.eval_llm: 
+# LLM agent evaluation: q15-grpo-la-onpol
+
+Base `Qwen/Qwen2.5-1.5B-Instruct`, adapter `training/runs/grpo/q15-grpo-la-onpol/adapter`; seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks |
+|---|---|---|---|---|
+| easy-clean | 0.964 ± 0.006 | +0.755 | 0.0% | 0 |
+| medium-clean | 0.958 ± 0.003 | +0.795 | 0.0% | 0 |
+| hard-clean | 0.823 ± 0.022 | +0.550 | 10.0% | 3 |

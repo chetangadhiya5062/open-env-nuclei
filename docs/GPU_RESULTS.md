@@ -22,8 +22,9 @@ evaluations below, never for training or model selection.
 | Qwen2.5-1.5B + LoRA SFT | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q15-sft` |
 | Qwen2.5-1.5B + SFT + GRPO | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q15-grpo` |
 | Qwen2.5-1.5B + SFT + GRPO, temperature 1.3 | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q15-grpo-t13` |
-| **Qwen2.5-1.5B + GRPO from base (no SFT, 200 steps)** | **0.954 ± 0.018** | **0.939 ± 0.016** | **0.751 ± 0.027** | 0% / 0% / 8.9% | `eval_llm/q15-grpo-base` |
+| Qwen2.5-1.5B + GRPO from base (no SFT, 200 steps) | 0.954 ± 0.018 | 0.939 ± 0.016 | 0.751 ± 0.027 | 0% / 0% / 8.9% | `eval_llm/q15-grpo-base` |
 | Qwen2.5-1.5B + GRPO from base (600 steps) | 0.964 ± 0.006 | 0.958 ± 0.003 | 0.714 ± 0.004 | 0% / 0% / 2.9% | `eval_llm/q15-grpo-base-long` |
+| **Qwen2.5-1.5B + GRPO v2 from base: lookahead reward + on-policy states (322 steps, section 1.2)** | **0.964 ± 0.006** | **0.958 ± 0.003** | **0.823 ± 0.022** | 0% / 0% / 10.0% | `eval_llm/q15-grpo-la-onpol` |
 | Qwen2.5-7B-Instruct (4-bit), zero-shot | 0.929 ± 0.066 | 0.923 ± 0.041 | 0.921 ± 0.038 | 9.6% / 25.8% / 26.5% | `eval_llm/q7b-zeroshot` |
 | Qwen2.5-7B (4-bit) + QLoRA SFT (300 steps) | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q7b-sft` |
 | Qwen2.5-7B (4-bit) + SFT + GRPO | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q7b-grpo` |
@@ -93,7 +94,7 @@ Two properties of the training setup explain this.
    (sometimes after a few random actions). Once the learned policy deviates, for example by filling a column with a
    constant instead of the mode, it is in states it was never trained on, and the loop above is the result.
 
-### 1.2 Day-5 ablation (running)
+### 1.2 Day-5 ablation: fixing the hard-task failure
 
 Two fixes, each tested alone and together (`pipeline/chain_day5.sh`; all GRPO from the base 1.5B model with
 β = 0, clip-higher ε_high = 0.28, learning rate 2e-5, temperature 1.0, about 300 steps):
@@ -106,11 +107,44 @@ Two fixes, each tested alone and together (`pipeline/chain_day5.sh`; all GRPO fr
   run greedily on GRPO-split seeds (hard 1100-1149, medium 1100-1109), and up to 12 visited states per episode are
   added to the prompt set. This is the state-distribution correction of DAgger, applied to GRPO prompts.
 
-| run | reward | prompts | easy | medium | hard |
-|---|---|---|---|---|---|
-| q15-grpo-la-onpol | lookahead | 600 expert-trajectory + on-policy | pending | pending | pending |
-| q15-grpo-la | lookahead | 1,200 expert-trajectory | pending | pending | pending |
-| q15-grpo-onpol | step | 600 expert-trajectory + on-policy | pending | pending | pending |
+Test seeds 0-9, greedy decoding. Hard-clean episode statistics are means over the 10 hard seeds; "hit budget"
+counts episodes that ran into the 45-step limit instead of calling `finish`.
+
+| run | reward | prompts | easy | medium | hard | hard: steps / episode reward / hit budget |
+|---|---|---|---|---|---|---|
+| q15-grpo-base (earlier, 200 steps) | step | 800 expert-trajectory | 0.954 | 0.939 | 0.751 ± 0.027 | 28.0 / 1.16 / 3 of 10 |
+| q15-grpo-base-long (earlier, 600 steps) | step | 2,400 expert-trajectory | 0.964 | 0.958 | 0.714 ± 0.004 | 45.0 / -0.66 / 10 of 10 |
+| q15-grpo-onpol | step | 600 + 690 on-policy | 0.957 | 0.952 | 0.683 ± 0.052 | 44.1 / -3.70 / 9 of 10 |
+| q15-grpo-la | lookahead | 1,200 expert-trajectory | 0.961 | 0.949 | 0.728 ± 0.002 | 40.0 / 0.25 / 8 of 10 |
+| **q15-grpo-la-onpol** | **lookahead** | **600 + 690 on-policy** | **0.964** | **0.958** | **0.823 ± 0.022** | **22.0 / 2.52 / 0 of 10** |
+| SFT on expert demonstrations | - | - | 0.967 | 0.960 | 0.968 ± 0.003 | 15.0 / 5.44 / 0 of 10 |
+
+Each run took 2.8-3.0 h for about 300-320 steps on the RTX 4000 Ada, plus 5-10 min of evaluation.
+
+**Findings.**
+
+1. **The two fixes only work together.** Lookahead reward plus on-policy states raises hard-clean from 0.751 (best
+   earlier GRPO run) to 0.823, the best result from RL without demonstrations so far, and easy/medium match the
+   600-step run (0.964 / 0.958). Either change alone is *worse* on hard-clean than the earlier run (0.683 and 0.728).
+   This is an interaction, not two additive gains. On-policy states alone show the model its loop states, but the
+   one-step reward still prefers a no-op to `finish` there, so it learns to stall even harder (9 of 10 episodes hit
+   the budget, episode reward -3.70). The lookahead reward alone prices `finish` correctly, but the model rarely
+   reaches the states where that matters during training. With both, every hard episode ends with `finish` (22
+   steps on average, versus 45 for the 600-step run).
+2. **The lookahead reward keeps GRPO learning.** Share of zero-spread groups (`frac_reward_zero_std`) averaged over
+   logged steps: 0.74 with both fixes (8 of 65 logged steps at 1), 0.79 lookahead only (25 of 60), 0.81 on-policy
+   only (27 of 65), compared with 76 of 120 steps at 1 in the earlier 600-step run.
+3. **What the agent does now.** On hard seed 0 (`training.analysis.trace_episode`) the new agent runs
+   `drop_duplicates`, `fix_dates`, `strip_whitespace`, fills `age`, `monthly_spend`, `city` and `plan` with
+   mean/mode (no more invented constants), casts the numeric columns, clips outliers and finishes after 20 steps
+   (score 0.829). It still repeats a few actions and never tries `standardize_categories`, which is why the
+   observable quality stops at 0.89 and the score below the expert's 0.968.
+4. **Cost.** Invalid actions on hard-clean rose to 10% (3 fallbacks), compared with 2.5-2.9% for the earlier runs.
+   Most come from casting a column that still contains text before filling or cleaning it.
+
+**Next steps.** A second round of on-policy collection from this new policy (iterated DAgger), so its remaining
+mistakes enter the prompt set; several training seeds per configuration to put error bars on the ablation; and
+carrying the same recipe over to the 7B model.
 
 A caveat on the lookahead reward: because the expert repairs whatever the sampled action left undone, a correct fix
 and a harmless no-op differ only by the step cost and no-op penalty (0.07). Group normalisation keeps that ordering

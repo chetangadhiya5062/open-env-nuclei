@@ -1,0 +1,83 @@
+2026-12-05 19:27:39,792 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+W1205 19:27:40.845000 20908 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   2%|▏         | 7/338 [00:00<00:05, 55.24it/s]Loading weights:   7%|▋         | 25/338 [00:00<00:03, 98.77it/s]Loading weights:  10%|█         | 35/338 [00:00<00:04, 70.31it/s]Loading weights:  13%|█▎        | 43/338 [00:00<00:05, 54.31it/s]Loading weights:  16%|█▌        | 53/338 [00:00<00:05, 48.99it/s]Loading weights:  17%|█▋        | 59/338 [00:01<00:06, 43.15it/s]Loading weights:  21%|██        | 70/338 [00:01<00:05, 52.57it/s]Loading weights:  24%|██▍       | 82/338 [00:01<00:04, 62.87it/s]Loading weights:  26%|██▋       | 89/338 [00:01<00:04, 60.72it/s]Loading weights:  29%|██▊       | 97/338 [00:01<00:04, 59.36it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 200.71it/s]
+W1205 19:27:44.224000 20908 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-05 19:28:38,324 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1125 score=0.726951
+2026-12-05 19:28:38,532 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1125 score=0.726951
+2026-12-05 19:28:38,532 INFO training.collect_onpolicy: seed 1125: steps=45 score=0.727 states=12
+2026-12-05 19:29:24,250 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1126 score=0.726192
+2026-12-05 19:29:24,425 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1126 score=0.726192
+2026-12-05 19:29:24,425 INFO training.collect_onpolicy: seed 1126: steps=45 score=0.726 states=12
+2026-12-05 19:30:13,593 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1127 score=0.731952
+2026-12-05 19:30:13,815 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1127 score=0.731952
+2026-12-05 19:30:13,815 INFO training.collect_onpolicy: seed 1127: steps=45 score=0.732 states=12
+2026-12-05 19:30:41,187 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1128 score=0.780953
+2026-12-05 19:30:41,346 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1128 score=0.780953
+2026-12-05 19:30:41,346 INFO training.collect_onpolicy: seed 1128: steps=28 score=0.781 states=12
+2026-12-05 19:31:02,103 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1129 score=0.788521
+2026-12-05 19:31:02,214 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1129 score=0.788521
+2026-12-05 19:31:02,214 INFO training.collect_onpolicy: seed 1129: steps=24 score=0.789 states=12
+2026-12-05 19:31:53,720 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1130 score=0.728557
+2026-12-05 19:31:53,923 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1130 score=0.728557
+2026-12-05 19:31:53,926 INFO training.collect_onpolicy: seed 1130: steps=45 score=0.729 states=12
+2026-12-05 19:32:21,668 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1131 score=0.753907
+2026-12-05 19:32:21,821 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1131 score=0.753907
+2026-12-05 19:32:21,821 INFO training.collect_onpolicy: seed 1131: steps=27 score=0.754 states=12
+2026-12-05 19:33:13,698 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1132 score=0.731029
+2026-12-05 19:33:13,886 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1132 score=0.731029
+2026-12-05 19:33:13,886 INFO training.collect_onpolicy: seed 1132: steps=45 score=0.731 states=12
+2026-12-05 19:34:06,503 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1133 score=0.72656
+2026-12-05 19:34:06,742 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1133 score=0.72656
+2026-12-05 19:34:06,742 INFO training.collect_onpolicy: seed 1133: steps=45 score=0.727 states=12
+2026-12-05 19:35:01,000 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1134 score=0.737476
+2026-12-05 19:35:01,237 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1134 score=0.737476
+2026-12-05 19:35:01,237 INFO training.collect_onpolicy: seed 1134: steps=45 score=0.737 states=12
+2026-12-05 19:35:55,421 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1135 score=0.733161
+2026-12-05 19:35:55,581 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1135 score=0.733161
+2026-12-05 19:35:55,581 INFO training.collect_onpolicy: seed 1135: steps=45 score=0.733 states=12
+2026-12-05 19:36:49,081 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1136 score=0.735113
+2026-12-05 19:36:49,256 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1136 score=0.735113
+2026-12-05 19:36:49,272 INFO training.collect_onpolicy: seed 1136: steps=45 score=0.735 states=12
+2026-12-05 19:37:39,802 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1137 score=0.729976
+2026-12-05 19:37:40,009 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1137 score=0.729976
+2026-12-05 19:37:40,009 INFO training.collect_onpolicy: seed 1137: steps=45 score=0.730 states=12
+2026-12-05 19:37:54,468 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1138 score=0.732805
+2026-12-05 19:37:54,595 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1138 score=0.732805
+2026-12-05 19:37:54,595 INFO training.collect_onpolicy: seed 1138: steps=17 score=0.733 states=12
+2026-12-05 19:38:46,771 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1139 score=0.723611
+2026-12-05 19:38:47,019 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1139 score=0.723611
+2026-12-05 19:38:47,021 INFO training.collect_onpolicy: seed 1139: steps=45 score=0.724 states=12
+2026-12-05 19:39:44,309 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1140 score=0.729174
+2026-12-05 19:39:44,499 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1140 score=0.729174
+2026-12-05 19:39:44,499 INFO training.collect_onpolicy: seed 1140: steps=45 score=0.729 states=12
+2026-12-05 19:40:37,218 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1141 score=0.727897
+2026-12-05 19:40:37,377 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1141 score=0.727897
+2026-12-05 19:40:37,377 INFO training.collect_onpolicy: seed 1141: steps=45 score=0.728 states=12
+2026-12-05 19:40:42,879 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid cast_type action (cast_type.target_type: Input should be 'int', 'float' or 'str'). Usage: {"action_type":"cast_type","column_name":C,"target_type":"int|float|str"}
+2026-12-05 19:40:58,546 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1142 score=0.797133
+2026-12-05 19:40:58,655 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1142 score=0.797133
+2026-12-05 19:40:58,665 INFO training.collect_onpolicy: seed 1142: steps=23 score=0.797 states=12
+2026-12-05 19:41:12,890 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1143 score=0.732661
+2026-12-05 19:41:13,002 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1143 score=0.732661
+2026-12-05 19:41:13,002 INFO training.collect_onpolicy: seed 1143: steps=17 score=0.733 states=12
+2026-12-05 19:41:18,952 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid cast_type action (cast_type.target_type: Input should be 'int', 'float' or 'str'). Usage: {"action_type":"cast_type","column_name":C,"target_type":"int|float|str"}
+2026-12-05 19:41:24,395 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid cast_type action (cast_type.target_type: Input should be 'int', 'float' or 'str'). Usage: {"action_type":"cast_type","column_name":C,"target_type":"int|float|str"}
+2026-12-05 19:41:40,251 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1144 score=0.788035
+2026-12-05 19:41:40,374 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1144 score=0.788035
+2026-12-05 19:41:40,378 INFO training.collect_onpolicy: seed 1144: steps=25 score=0.788 states=12
+2026-12-05 19:42:33,948 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1145 score=0.73286
+2026-12-05 19:42:34,192 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1145 score=0.73286
+2026-12-05 19:42:34,192 INFO training.collect_onpolicy: seed 1145: steps=45 score=0.733 states=12
+2026-12-05 19:43:31,094 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1146 score=0.726134
+2026-12-05 19:43:31,285 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1146 score=0.726134
+2026-12-05 19:43:31,285 INFO training.collect_onpolicy: seed 1146: steps=45 score=0.726 states=12
+2026-12-05 19:44:25,748 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1147 score=0.735501
+2026-12-05 19:44:25,938 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1147 score=0.735501
+2026-12-05 19:44:25,942 INFO training.collect_onpolicy: seed 1147: steps=45 score=0.736 states=12
+2026-12-05 19:45:17,074 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1148 score=0.728985
+2026-12-05 19:45:17,312 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1148 score=0.728985
+2026-12-05 19:45:17,312 INFO training.collect_onpolicy: seed 1148: steps=45 score=0.729 states=12
+2026-12-05 19:46:07,745 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1149 score=0.728631
+2026-12-05 19:46:07,968 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1149 score=0.728631
+2026-12-05 19:46:07,968 INFO training.collect_onpolicy: seed 1149: steps=45 score=0.729 states=12
+2026-12-05 19:46:08,016 INFO training.collect_onpolicy: wrote 300 states from 25 episodes -> training\runs\onpolicy\g200_hard.jsonl.gz

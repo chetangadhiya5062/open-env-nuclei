@@ -12,3 +12,134 @@ W1205 19:03:36.499000 11396 .venv\Lib\site-packages\torch\utils\flop_counter.py:
 2026-12-05 19:05:33,462 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1101 score=0.711429
 2026-12-05 19:05:33,704 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1101 score=0.711429
 2026-12-05 19:05:33,704 INFO training.collect_onpolicy: seed 1101: steps=45 score=0.711 states=12
+2026-12-05 19:06:26,485 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1102 score=0.711429
+2026-12-05 19:06:26,677 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1102 score=0.711429
+2026-12-05 19:06:26,693 INFO training.collect_onpolicy: seed 1102: steps=45 score=0.711 states=12
+2026-12-05 19:06:32,387 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:06:33,489 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:06:34,371 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:06:34,371 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 19:06:41,888 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:06:42,868 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:07:21,511 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1103 score=0.711429
+2026-12-05 19:07:21,685 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1103 score=0.711429
+2026-12-05 19:07:21,685 INFO training.collect_onpolicy: seed 1103: steps=45 score=0.711 states=12
+2026-12-05 19:08:15,971 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1104 score=0.712286
+2026-12-05 19:08:16,145 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1104 score=0.712286
+2026-12-05 19:08:16,155 INFO training.collect_onpolicy: seed 1104: steps=45 score=0.712 states=12
+2026-12-05 19:08:39,120 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:08:40,722 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-05 19:08:42,136 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-05 19:08:42,136 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Invalid \escape: line 1 column 97 (char 96))
+2026-12-05 19:09:11,502 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1105 score=0.732644
+2026-12-05 19:09:11,676 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1105 score=0.732644
+2026-12-05 19:09:11,692 INFO training.collect_onpolicy: seed 1105: steps=45 score=0.733 states=12
+2026-12-05 19:10:10,566 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1106 score=0.719978
+2026-12-05 19:10:10,739 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1106 score=0.719978
+2026-12-05 19:10:10,739 INFO training.collect_onpolicy: seed 1106: steps=45 score=0.720 states=12
+2026-12-05 19:11:02,929 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1107 score=0.728978
+2026-12-05 19:11:03,153 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1107 score=0.728978
+2026-12-05 19:11:03,153 INFO training.collect_onpolicy: seed 1107: steps=45 score=0.729 states=12
+2026-12-05 19:12:00,689 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1108 score=0.724286
+2026-12-05 19:12:00,960 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1108 score=0.724286
+2026-12-05 19:12:00,960 INFO training.collect_onpolicy: seed 1108: steps=45 score=0.724 states=12
+2026-12-05 19:12:55,691 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1109 score=0.713143
+2026-12-05 19:12:55,882 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1109 score=0.713143
+2026-12-05 19:12:55,882 INFO training.collect_onpolicy: seed 1109: steps=45 score=0.713 states=12
+2026-12-05 19:13:50,039 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1110 score=0.712286
+2026-12-05 19:13:50,233 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1110 score=0.712286
+2026-12-05 19:13:50,233 INFO training.collect_onpolicy: seed 1110: steps=45 score=0.712 states=12
+2026-12-05 19:14:46,196 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1111 score=0.710571
+2026-12-05 19:14:46,470 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1111 score=0.710571
+2026-12-05 19:14:46,483 INFO training.collect_onpolicy: seed 1111: steps=45 score=0.711 states=12
+2026-12-05 19:15:05,808 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:15:07,047 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:15:08,266 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:15:08,266 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 19:15:18,000 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:15:19,270 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:15:20,527 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:15:20,527 WARNING agents.llm_agent: LLM fallback #2: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 19:15:46,346 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1112 score=0.714857
+2026-12-05 19:15:46,531 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1112 score=0.714857
+2026-12-05 19:15:46,531 INFO training.collect_onpolicy: seed 1112: steps=45 score=0.715 states=12
+2026-12-05 19:15:57,596 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:15:58,615 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:15:59,735 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:15:59,735 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 19:16:16,448 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:16:18,175 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:16:19,830 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-05 19:16:19,830 WARNING agents.llm_agent: LLM fallback #2: sending an invalid action (could not parse JSON: Invalid \escape: line 1 column 97 (char 96))
+2026-12-05 19:16:46,619 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1113 score=0.711429
+2026-12-05 19:16:46,814 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1113 score=0.711429
+2026-12-05 19:16:46,816 INFO training.collect_onpolicy: seed 1113: steps=45 score=0.711 states=12
+2026-12-05 19:17:04,738 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:17:06,097 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:17:07,307 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:17:07,307 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 19:17:45,321 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1114 score=0.712286
+2026-12-05 19:17:45,534 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1114 score=0.712286
+2026-12-05 19:17:45,534 INFO training.collect_onpolicy: seed 1114: steps=45 score=0.712 states=12
+2026-12-05 19:17:56,110 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:17:57,211 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:18:09,182 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:18:10,541 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:18:11,800 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:18:11,800 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 19:18:45,164 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1115 score=0.711429
+2026-12-05 19:18:45,387 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1115 score=0.711429
+2026-12-05 19:18:45,387 INFO training.collect_onpolicy: seed 1115: steps=45 score=0.711 states=12
+2026-12-05 19:19:43,457 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1116 score=0.711429
+2026-12-05 19:19:43,681 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1116 score=0.711429
+2026-12-05 19:19:43,681 INFO training.collect_onpolicy: seed 1116: steps=45 score=0.711 states=12
+2026-12-05 19:20:42,527 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1117 score=0.710571
+2026-12-05 19:20:42,745 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1117 score=0.710571
+2026-12-05 19:20:42,745 INFO training.collect_onpolicy: seed 1117: steps=45 score=0.711 states=12
+2026-12-05 19:21:40,406 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1118 score=0.711429
+2026-12-05 19:21:40,580 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1118 score=0.711429
+2026-12-05 19:21:40,580 INFO training.collect_onpolicy: seed 1118: steps=45 score=0.711 states=12
+2026-12-05 19:21:58,894 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:22:00,499 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-05 19:22:02,223 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-05 19:22:02,223 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Invalid \escape: line 1 column 97 (char 96))
+2026-12-05 19:22:40,825 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1119 score=0.753429
+2026-12-05 19:22:41,017 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1119 score=0.753429
+2026-12-05 19:22:41,017 INFO training.collect_onpolicy: seed 1119: steps=45 score=0.753 states=12
+2026-12-05 19:23:33,970 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1120 score=0.712286
+2026-12-05 19:23:34,145 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1120 score=0.712286
+2026-12-05 19:23:34,161 INFO training.collect_onpolicy: seed 1120: steps=45 score=0.712 states=12
+2026-12-05 19:24:29,119 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1121 score=0.712286
+2026-12-05 19:24:29,323 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1121 score=0.712286
+2026-12-05 19:24:29,326 INFO training.collect_onpolicy: seed 1121: steps=45 score=0.712 states=12
+2026-12-05 19:24:40,026 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:24:41,128 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:24:42,242 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:24:42,242 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 19:24:46,905 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:24:48,426 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:24:49,745 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:24:49,745 WARNING agents.llm_agent: LLM fallback #2: sending an invalid action (unexpected fields: Extra inputs are not permitted (('pattern',)))
+2026-12-05 19:25:27,940 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1122 score=0.745714
+2026-12-05 19:25:28,148 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1122 score=0.745714
+2026-12-05 19:25:28,148 INFO training.collect_onpolicy: seed 1122: steps=45 score=0.746 states=12
+2026-12-05 19:25:39,296 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:25:48,505 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:25:49,850 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:25:51,016 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:25:51,016 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 19:26:03,189 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:26:04,519 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:26:05,946 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-05 19:26:05,946 WARNING agents.llm_agent: LLM fallback #2: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-05 19:26:31,282 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1123 score=0.732
+2026-12-05 19:26:31,463 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1123 score=0.732
+2026-12-05 19:26:31,463 INFO training.collect_onpolicy: seed 1123: steps=45 score=0.732 states=12
+2026-12-05 19:27:15,640 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:27:17,540 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:27:19,473 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-05 19:27:19,473 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (unexpected fields: Extra inputs are not permitted (('pattern',)))
+2026-12-05 19:27:32,444 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1124 score=0.71522
+2026-12-05 19:27:32,634 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=hard-clean seed=1124 score=0.71522
+2026-12-05 19:27:32,634 INFO training.collect_onpolicy: seed 1124: steps=45 score=0.715 states=12
+2026-12-05 19:27:32,651 INFO training.collect_onpolicy: wrote 300 states from 25 episodes -> training\runs\onpolicy\g600_hard.jsonl.gz
