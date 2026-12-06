@@ -1,0 +1,2 @@
+2026-12-06 22:40:32 CHAIN DAY7 START
+2026-12-06 22:40:32 START q15_70_grpo_ctrl: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-ctrl --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 reward.kind=step data.limit_train=1200

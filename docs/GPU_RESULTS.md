@@ -24,7 +24,7 @@ evaluations below, never for training or model selection.
 | Qwen2.5-1.5B + SFT + GRPO, temperature 1.3 | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q15-grpo-t13` |
 | Qwen2.5-1.5B + GRPO from base (no SFT, 200 steps) | 0.954 ± 0.018 | 0.939 ± 0.016 | 0.751 ± 0.027 | 0% / 0% / 8.9% | `eval_llm/q15-grpo-base` |
 | Qwen2.5-1.5B + GRPO from base (600 steps) | 0.964 ± 0.006 | 0.958 ± 0.003 | 0.714 ± 0.004 | 0% / 0% / 2.9% | `eval_llm/q15-grpo-base-long` |
-| **Qwen2.5-1.5B + GRPO v2 from base: lookahead reward + on-policy states (322 steps, section 1.2)** | **0.964 ± 0.006** | **0.958 ± 0.003** | **0.823 ± 0.022** | 0% / 0% / 10.0% | `eval_llm/q15-grpo-la-onpol` |
+| **Qwen2.5-1.5B + GRPO v2 from base: lookahead reward (uses the expert) + on-policy states (322 steps, one run, section 1.2)** | **0.964 ± 0.006** | **0.958 ± 0.003** | **0.823 ± 0.022** | 0% / 0% / 10.0% | `eval_llm/q15-grpo-la-onpol` |
 | Qwen2.5-7B-Instruct (4-bit), zero-shot | 0.929 ± 0.066 | 0.923 ± 0.041 | 0.921 ± 0.038 | 9.6% / 25.8% / 26.5% | `eval_llm/q7b-zeroshot` |
 | Qwen2.5-7B (4-bit) + QLoRA SFT (300 steps) | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q7b-sft` |
 | Qwen2.5-7B (4-bit) + SFT + GRPO | 0.967 ± 0.005 | 0.960 ± 0.003 | 0.968 ± 0.003 | 0% | `eval_llm/q7b-grpo` |
@@ -83,7 +83,7 @@ sensible actions (`drop_duplicates`, `fix_dates`, `fill_missing age`, `cast_type
 steps. Both are no-ops after the first time. The fixes that are still needed (for example category standardisation)
 are never tried.
 
-Two properties of the training setup explain this.
+Two properties of the training setup are the likely causes.
 
 1. **The one-step reward makes stalling look better than finishing.** GRPO scores each sampled action by the
    environment's reward for that single step. From a state whose observable quality is Q < 1, `finish` earns
@@ -94,15 +94,15 @@ Two properties of the training setup explain this.
    (sometimes after a few random actions). Once the learned policy deviates, for example by filling a column with a
    constant instead of the mode, it is in states it was never trained on, and the loop above is the result.
 
-### 1.2 Day-5 ablation: fixing the hard-task failure
+### 1.2 GRPO v2 on hard-clean: ablation and second round
 
 Two fixes, each tested alone and together (`pipeline/chain_day5.sh`; all GRPO from the base 1.5B model with
 β = 0, clip-higher ε_high = 0.28, learning rate 2e-5, temperature 1.0, about 300 steps):
 
 - **Lookahead reward** (`reward.kind=lookahead`, `training.rewards.lookahead_action`): the step reward of the
   sampled action plus the return of the rule-based expert continuing from the resulting state. This is a Monte Carlo
-  estimate of Q^expert(s, a). It prices `finish`, wasted steps near the budget, and irreversible damage correctly,
-  and still uses only the environment's reward, not the hidden ground truth. Cost: about 0.14 s per completion on CPU.
+  estimate of Q^expert(s, a). **Runs with this reward are not expert-free:** the hand-written expert is part of the
+  training signal, although the model never sees its actions as targets. Cost: about 0.14 s per completion on CPU.
 - **On-policy states** (`training.collect_onpolicy`, `data.extra_train`): the 200- and 600-step GRPO policies are
   run greedily on GRPO-split seeds (hard 1100-1149, medium 1100-1109), and up to 12 visited states per episode are
   added to the prompt set. This is the state-distribution correction of DAgger, applied to GRPO prompts.
@@ -117,38 +117,39 @@ counts episodes that ran into the 45-step limit instead of calling `finish`.
 | q15-grpo-onpol | step | 600 + 690 on-policy | 0.957 | 0.952 | 0.683 ± 0.052 | 44.1 / -3.70 / 9 of 10 |
 | q15-grpo-la | lookahead | 1,200 expert-trajectory | 0.961 | 0.949 | 0.728 ± 0.002 | 40.0 / 0.25 / 8 of 10 |
 | **q15-grpo-la-onpol** | **lookahead** | **600 + 690 on-policy** | **0.964** | **0.958** | **0.823 ± 0.022** | **22.0 / 2.52 / 0 of 10** |
+| q15-grpo-r2-cont (round 2, continues the row above) | lookahead | 300 + 1,150 on-policy | 0.964 | 0.958 | 0.834 ± 0.033 | 45.0 / 0.88 / 10 of 10 |
+| q15-grpo-r2-base (round 2, from base) | lookahead | 300 + 1,150 on-policy | 0.793 | 0.723 | 0.785 ± 0.024 | 45.0 / 1.07 / 10 of 10 |
 | SFT on expert demonstrations | - | - | 0.967 | 0.960 | 0.968 ± 0.003 | 15.0 / 5.44 / 0 of 10 |
 
 Each run took 2.8-3.0 h for about 300-320 steps on the RTX 4000 Ada, plus 5-10 min of evaluation.
 
+Round 2 adds 460 states visited by `q15-grpo-la-onpol` (hard seeds 1150-1199, medium 1110-1119) to the 690
+round-1 states (`pipeline/chain_day6.sh`, 3.6-3.8 h per run). The ± values are the spread over test seeds, not over
+training runs. Every row is **one training run**.
+
 **Findings.**
 
-1. **The two fixes only work together.** Lookahead reward plus on-policy states raises hard-clean from 0.751 (best
-   earlier GRPO run) to 0.823, the best result from RL without demonstrations so far, and easy/medium match the
-   600-step run (0.964 / 0.958). Either change alone is *worse* on hard-clean than the earlier run (0.683 and 0.728).
-   This is an interaction, not two additive gains. On-policy states alone show the model its loop states, but the
-   one-step reward still prefers a no-op to `finish` there, so it learns to stall even harder (9 of 10 episodes hit
-   the budget, episode reward -3.70). The lookahead reward alone prices `finish` correctly, but the model rarely
-   reaches the states where that matters during training. With both, every hard episode ends with `finish` (22
-   steps on average, versus 45 for the 600-step run).
-2. **The lookahead reward keeps GRPO learning.** Share of zero-spread groups (`frac_reward_zero_std`) averaged over
-   logged steps: 0.74 with both fixes (8 of 65 logged steps at 1), 0.79 lookahead only (25 of 60), 0.81 on-policy
-   only (27 of 65), compared with 76 of 120 steps at 1 in the earlier 600-step run.
-3. **What the agent does now.** On hard seed 0 (`training.analysis.trace_episode`) the new agent runs
-   `drop_duplicates`, `fix_dates`, `strip_whitespace`, fills `age`, `monthly_spend`, `city` and `plan` with
-   mean/mode (no more invented constants), casts the numeric columns, clips outliers and finishes after 20 steps
-   (score 0.829). It still repeats a few actions and never tries `standardize_categories`, which is why the
-   observable quality stops at 0.89 and the score below the expert's 0.968.
-4. **Cost.** Invalid actions on hard-clean rose to 10% (3 fallbacks), compared with 2.5-2.9% for the earlier runs.
-   Most come from casting a column that still contains text before filling or cleaning it.
-
-**Next steps.** A second round of on-policy collection from this new policy (iterated DAgger), so its remaining
-mistakes enter the prompt set; several training seeds per configuration to put error bars on the ablation; and
-carrying the same recipe over to the 7B model.
-
-A caveat on the lookahead reward: because the expert repairs whatever the sampled action left undone, a correct fix
-and a harmless no-op differ only by the step cost and no-op penalty (0.07). Group normalisation keeps that ordering
-usable, but the ablation is needed to see whether it is strong enough.
+1. **Lookahead plus on-policy states gave the best round-1 score (0.823), but the cause is not established.** The
+   earlier 200-step baseline (0.751) used other settings (β = 0.02, no clip-higher, fewer prompts), so the 2×2
+   ablation lacks its matching control. With one run per cell, an interaction cannot be told from run-to-run noise.
+   `pipeline/chain_day7.sh` adds the control and two more training seeds.
+2. **A second round did not clearly help.** Continuing the round-1 model gives 0.834, a gain of 0.011 that is within
+   the spread over test seeds, and the looping is back: all 10 hard episodes hit the 45-step budget. Training from
+   the base model on the same states gives 0.785 on hard-clean and falls *below do-nothing* on easy (0.793 vs 0.854)
+   and medium (0.723 vs 0.795).
+3. **The lookahead reward does not teach `finish` on an unclean table.** The expert would repair whatever is left, so
+   nearly any valid action scores higher than finishing early. The round-1 model's `finish` calls at Q ≈ 0.9 were
+   premature (step reward -0.23 on hard seed 0). They shortened the episodes, but the reward did not ask for them,
+   and round 2 removed them. The reward also barely separates a useful fix from a no-op (a 0.07 gap), because the
+   expert makes the fix later anyway.
+4. **The environment reward has a loophole: corrupting valid data is cheaper than doing nothing.** A no-op costs
+   0.07. Overwriting correct values with other allowed values costs only 0.02, because the table changes and the
+   observable quality does not drop. The from-base round-2 model does this on easy seed 0: it maps plans `basic` and
+   `enterprise` to `pro`, and all cities to `New York`. The hidden grader punishes it, the reward does not. Closing
+   this loophole (for example a penalty for changing cells that had no issue) should come before more GRPO runs on
+   this reward.
+5. **Invalid actions are not a new cost.** The round-1 model has 10.0% on hard-clean, the 200-step baseline 8.9%. In
+   the three episodes traced, most rejections were `fill_missing` on a numeric column before `cast_type`.
 
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 

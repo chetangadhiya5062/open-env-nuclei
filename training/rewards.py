@@ -74,11 +74,10 @@ def format_reward(completions: Sequence[Any], **_) -> List[float]:
 def lookahead_action(task_id: str, seed: int, prefix: str, reply: str, horizon: int = 45) -> float:
     """Step reward of the generated action plus the return of the rule-based expert continuing from there.
 
-    The one-step reward cannot tell a harmless-looking no-op from progress, and it never prices in ``finish``
-    (the terminal bonus or premature penalty only arrives at the end). Rolling out a fixed continuation policy
-    turns the reward into a Monte Carlo estimate of Q^expert(s, a): actions that waste a step, repeat themselves,
-    destroy data or finish too early score lower than the action that leaves the best state for the rest of the
-    episode. No ground truth is used; only the environment's own reward.
+    This is a Monte Carlo estimate of Q^expert(s, a), so the hand-written expert is part of the training signal.
+    Known limits: the expert repairs whatever is left, so a useful fix beats a no-op only by about the step cost and
+    no-op penalty, and ``finish`` on an unclean table scores below almost any other valid action. Overwriting valid
+    values with other allowed values is not penalised (see docs/GPU_RESULTS.md section 1.2).
     """
     import copy
 

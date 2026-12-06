@@ -1,0 +1,35 @@
+2026-12-06 11:41:45,219 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+W1206 11:41:46.189000 3152 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   3%|▎         | 10/338 [00:00<00:04, 78.39it/s]Loading weights:   7%|▋         | 23/338 [00:00<00:03, 99.68it/s]Loading weights:  10%|█         | 34/338 [00:00<00:03, 99.37it/s]Loading weights:  13%|█▎        | 45/338 [00:00<00:03, 84.89it/s]Loading weights:  16%|█▌        | 54/338 [00:00<00:03, 73.50it/s]Loading weights:  19%|█▉        | 65/338 [00:00<00:03, 80.86it/s]Loading weights:  23%|██▎       | 79/338 [00:00<00:02, 93.98it/s]Loading weights:  26%|██▋       | 89/338 [00:01<00:03, 79.52it/s]Loading weights:  29%|██▉       | 99/338 [00:01<00:03, 79.32it/s]Loading weights:  32%|███▏      | 108/338 [00:01<00:03, 61.11it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 233.75it/s]
+W1206 11:41:48.971000 3152 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-06 11:41:56,717 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1110 score=0.959638
+2026-12-06 11:41:56,765 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1110 score=0.959638
+2026-12-06 11:41:56,765 INFO training.collect_onpolicy: seed 1110: steps=6 score=0.960 states=6
+2026-12-06 11:42:01,265 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1111 score=0.956749
+2026-12-06 11:42:01,317 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1111 score=0.956749
+2026-12-06 11:42:01,317 INFO training.collect_onpolicy: seed 1111: steps=6 score=0.957 states=6
+2026-12-06 11:42:06,060 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1112 score=0.953478
+2026-12-06 11:42:06,094 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1112 score=0.953478
+2026-12-06 11:42:06,094 INFO training.collect_onpolicy: seed 1112: steps=6 score=0.953 states=6
+2026-12-06 11:42:10,911 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1113 score=0.958247
+2026-12-06 11:42:10,943 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1113 score=0.958247
+2026-12-06 11:42:10,943 INFO training.collect_onpolicy: seed 1113: steps=6 score=0.958 states=6
+2026-12-06 11:42:15,448 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1114 score=0.95782
+2026-12-06 11:42:15,480 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1114 score=0.95782
+2026-12-06 11:42:15,480 INFO training.collect_onpolicy: seed 1114: steps=6 score=0.958 states=6
+2026-12-06 11:42:20,129 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1115 score=0.953268
+2026-12-06 11:42:20,161 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1115 score=0.953268
+2026-12-06 11:42:20,161 INFO training.collect_onpolicy: seed 1115: steps=6 score=0.953 states=6
+2026-12-06 11:42:24,698 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1116 score=0.956245
+2026-12-06 11:42:24,730 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1116 score=0.956245
+2026-12-06 11:42:24,730 INFO training.collect_onpolicy: seed 1116: steps=6 score=0.956 states=6
+2026-12-06 11:42:29,425 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1117 score=0.951607
+2026-12-06 11:42:29,457 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1117 score=0.951607
+2026-12-06 11:42:29,457 INFO training.collect_onpolicy: seed 1117: steps=6 score=0.952 states=6
+2026-12-06 11:42:34,406 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1118 score=0.956719
+2026-12-06 11:42:34,470 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1118 score=0.956719
+2026-12-06 11:42:34,470 INFO training.collect_onpolicy: seed 1118: steps=6 score=0.957 states=6
+2026-12-06 11:42:39,025 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1119 score=0.953653
+2026-12-06 11:42:39,056 INFO data_cleaning_env.server.data_cleaning_env_environment: episode over task=medium-clean seed=1119 score=0.953653
+2026-12-06 11:42:39,056 INFO training.collect_onpolicy: seed 1119: steps=6 score=0.954 states=6
+2026-12-06 11:42:39,056 INFO training.collect_onpolicy: wrote 60 states from 10 episodes -> training\runs\onpolicy\r1_med.jsonl.gz
