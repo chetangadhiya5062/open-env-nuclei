@@ -117,7 +117,10 @@ counts episodes that ran into the 45-step limit instead of calling `finish`.
 | q15-grpo-onpol | step | 600 + 690 on-policy | 0.957 | 0.952 | 0.683 ± 0.052 | 44.1 / -3.70 / 9 of 10 |
 | q15-grpo-la | lookahead | 1,200 expert-trajectory | 0.961 | 0.949 | 0.728 ± 0.002 | 40.0 / 0.25 / 8 of 10 |
 | **q15-grpo-la-onpol** | **lookahead** | **600 + 690 on-policy** | **0.964** | **0.958** | **0.823 ± 0.022** | **22.0 / 2.52 / 0 of 10** |
-| q15-grpo-r2-cont (round 2, continues the row above) | lookahead | 300 + 1,150 on-policy | 0.964 | 0.958 | 0.834 ± 0.033 | 45.0 / 0.88 / 10 of 10 |
+| q15-grpo-la-onpol-s43 (repeat, training seed 43) | lookahead | 600 + 690 on-policy | 0.957 | 0.952 | 0.890 ± 0.052 | 45.0 / - / 10 of 10 |
+| q15-grpo-la-onpol-s44 (repeat, training seed 44) | lookahead | 600 + 690 on-policy | 0.964 | 0.958 | 0.837 ± 0.032 | 43.3 / - / 7 of 10 |
+| q15-grpo-ctrl (matched control) | step | 1,200 expert-trajectory | 0.953 | 0.936 | 0.711 ± 0.002 | 45.0 / - / 10 of 10 |
+| q15-grpo-r2-cont (round 2, continues q15-grpo-la-onpol) | lookahead | 300 + 1,150 on-policy | 0.964 | 0.958 | 0.834 ± 0.033 | 45.0 / 0.88 / 10 of 10 |
 | q15-grpo-r2-base (round 2, from base) | lookahead | 300 + 1,150 on-policy | 0.793 | 0.723 | 0.785 ± 0.024 | 45.0 / 1.07 / 10 of 10 |
 | SFT on expert demonstrations | - | - | 0.967 | 0.960 | 0.968 ± 0.003 | 15.0 / 5.44 / 0 of 10 |
 
@@ -125,14 +128,14 @@ Each run took 2.8-3.0 h for about 300-320 steps on the RTX 4000 Ada, plus 5-10 m
 
 Round 2 adds 460 states visited by `q15-grpo-la-onpol` (hard seeds 1150-1199, medium 1110-1119) to the 690
 round-1 states (`pipeline/chain_day6.sh`, 3.6-3.8 h per run). The ± values are the spread over test seeds, not over
-training runs. Every row is **one training run**.
+training runs. Every row is **one training run**. Round 2 continues the seed-42 model.
 
 **Findings.**
 
-1. **Lookahead plus on-policy states gave the best round-1 score (0.823), but the cause is not established.** The
-   earlier 200-step baseline (0.751) used other settings (β = 0.02, no clip-higher, fewer prompts), so the 2×2
-   ablation lacks its matching control. With one run per cell, an interaction cannot be told from run-to-run noise.
-   `pipeline/chain_day7.sh` adds the control and two more training seeds.
+1. **Lookahead plus on-policy states helps on hard-clean, and the gain repeats.** Three training seeds give 0.823,
+   0.890 and 0.837 (mean 0.850), against 0.711 for the control with the same β, clip and learning rate. Each change
+   alone (0.728 and 0.683) is close to the control, which favours an interaction, but the control and the two
+   single-change cells are one run each. Finishing does not repeat: only seed 42 ended every hard episode itself.
 2. **A second round did not clearly help.** Continuing the round-1 model gives 0.834, a gain of 0.011 that is within
    the spread over test seeds, and the looping is back: all 10 hard episodes hit the 45-step budget. Training from
    the base model on the same states gives 0.785 on hard-clean and falls *below do-nothing* on easy (0.793 vs 0.854)
