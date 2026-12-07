@@ -175,6 +175,14 @@ actions, those that repair some cells and damage others, no longer pay. Whether 
 `pipeline/chain_day8.sh` (three training seeds). Because seeds 0-9 have now been looked at after many GRPO
 experiments, the main models are also scored on fresh seeds 900-919, which no LLM run has used.
 
+**First training result: worse on hard-clean.** Guarded reward plus on-policy states, training seed 42, scores 0.962 /
+0.955 / 0.643, below the matched control's 0.711 on hard. In one traced hard episode the agent cycles through no-ops
+and twice calls `drop_rows_with_missing`, although the reward charges more than 2 points for it. A possible cause is
+the stall guard: it makes any *untried* action the best choice in a stuck state, and dropping rows is a harmless
+no-op in many training states. Agreeing with the grader action by action is therefore not enough to train a better
+agent. `pipeline/chain_day9.sh` tests the preservation guard alone (`preserve`) and combined with the lookahead reward
+(`lookahead_preserve`, 0 of 1,004 harmful actions above a no-op, 60 of 876 helpful ones not paid).
+
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 
 - 40 trials × 300k environment steps, 16 CPU environments, TPE sampler, median pruning on validation seeds 50-59.

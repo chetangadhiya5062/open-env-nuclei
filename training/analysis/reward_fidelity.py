@@ -52,7 +52,7 @@ def main() -> int:
 
     from data_cleaning_env.models import DataCleaningAction
     from data_cleaning_env.server.grader import grade
-    from training.guarded_reward import guarded_action
+    from training.guarded_reward import guarded_action, lookahead_preserve_action, preserve_action
     from training.rewards import _replay, lookahead_action, score_action
 
     rng = random.Random(0)
@@ -61,8 +61,14 @@ def main() -> int:
         with gzip.open(f, "rt", encoding="utf-8") as fh:
             rows += [json.loads(line) for line in fh]
     rows = rng.sample(rows, min(a.states, len(rows)))
-    rewards = {"step": score_action, "lookahead": lookahead_action, "guarded": guarded_action}
-    noop_reward = {"step": -0.07, "guarded": -0.07}
+    rewards = {
+        "step": score_action,
+        "lookahead": lookahead_action,
+        "guarded": guarded_action,
+        "preserve": preserve_action,
+        "lookahead_preserve": lookahead_preserve_action,
+    }
+    noop_reward = {"step": -0.07, "guarded": -0.07, "preserve": -0.07}
     stat = {
         k: {"harmful": 0, "harmful_beats_noop": 0, "helpful": 0, "helpful_loses": 0, "top_harmful": 0} for k in rewards
     }

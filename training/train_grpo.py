@@ -44,7 +44,7 @@ def main() -> int:
     from transformers import AutoModelForCausalLM, AutoTokenizer
     from trl import GRPOConfig, GRPOTrainer
 
-    from training.guarded_reward import guarded_env_reward
+    from training.guarded_reward import guarded_env_reward, lookahead_preserve_env_reward, preserve_env_reward
     from training.rewards import env_reward, format_reward, lookahead_env_reward
     from training.train_sft import model_kwargs, resolve_model
 
@@ -80,7 +80,13 @@ def main() -> int:
         ds = concatenate_datasets([ds, more]).shuffle(seed=cfg["seed"])
         logger.info("added %d extra prompts -> %d", len(more), len(ds))
     reward_kind = cfg.get("reward", {}).get("kind", "step")
-    main_reward = {"step": env_reward, "lookahead": lookahead_env_reward, "guarded": guarded_env_reward}[reward_kind]
+    main_reward = {
+        "step": env_reward,
+        "lookahead": lookahead_env_reward,
+        "guarded": guarded_env_reward,
+        "preserve": preserve_env_reward,
+        "lookahead_preserve": lookahead_preserve_env_reward,
+    }[reward_kind]
     logger.info("reward: %s", reward_kind)
 
     gargs = GRPOConfig(

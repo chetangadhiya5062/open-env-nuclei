@@ -23,7 +23,7 @@ from data_cleaning_env.schema import SCHEMA, ColumnSpec
 from data_cleaning_env.server.data_cleaning_env_environment import NOOP_PENALTY, SHAPING_SCALE
 from data_cleaning_env.server.operations import _parse_date, _to_number
 from data_cleaning_env.server.quality import is_placeholder, normalize_ws
-from training.rewards import INVALID_REWARD, _replay, _text
+from training.rewards import INVALID_REWARD, _replay, _text, lookahead_action, score_action
 
 STALL_PENALTY = 0.5
 
@@ -60,7 +60,18 @@ def damaged_cells(before: pd.DataFrame, after: pd.DataFrame) -> int:
     return n
 
 
-def guarded_action(task_id: str, seed: int, prefix: str, reply: str) -> float:
+def preserve_action(task_id: str, seed: int, prefix: str, reply: str) -> float:
+    """Preservation guard only (``reward.kind=preserve``)."""
+    return guarded_action(task_id, seed, prefix, reply, stall=False)
+
+
+def lookahead_preserve_action(task_id: str, seed: int, prefix: str, reply: str) -> float:
+    """Lookahead reward plus the preservation guard (``reward.kind=lookahead_preserve``). Uses the expert."""
+    guard = preserve_action(task_id, seed, prefix, reply) - score_action(task_id, seed, prefix, reply)
+    return lookahead_action(task_id, seed, prefix, reply) + guard
+
+
+def guarded_action(task_id: str, seed: int, prefix: str, reply: str, stall: bool = True) -> float:
     from agents.llm_agent import validate_reply
 
     try:
@@ -76,7 +87,7 @@ def guarded_action(task_id: str, seed: int, prefix: str, reply: str) -> float:
     if action.action_type == "finish":
         return reward
     if env.df.equals(before):
-        return reward - (STALL_PENALTY if action.to_payload() in json.loads(prefix) else 0.0)
+        return reward - (STALL_PENALTY if stall and action.to_payload() in json.loads(prefix) else 0.0)
     if env.quality <= q:
         reward -= NOOP_PENALTY
     return reward - SHAPING_SCALE * damaged_cells(before, env.df) / env.initial_cells
@@ -86,3 +97,18 @@ def guarded_env_reward(
     completions: Sequence[Any], task_id: Sequence[str], seed: Sequence[int], prefix: Sequence[str], **_
 ) -> List[float]:
     return [guarded_action(t, s, p, _text(c)) for c, t, s, p in zip(completions, task_id, seed, prefix, strict=True)]
+
+
+def preserve_env_reward(
+    completions: Sequence[Any], task_id: Sequence[str], seed: Sequence[int], prefix: Sequence[str], **_
+) -> List[float]:
+    return [preserve_action(t, s, p, _text(c)) for c, t, s, p in zip(completions, task_id, seed, prefix, strict=True)]
+
+
+def lookahead_preserve_env_reward(
+    completions: Sequence[Any], task_id: Sequence[str], seed: Sequence[int], prefix: Sequence[str], **_
+) -> List[float]:
+    return [
+        lookahead_preserve_action(t, s, p, _text(c))
+        for c, t, s, p in zip(completions, task_id, seed, prefix, strict=True)
+    ]
