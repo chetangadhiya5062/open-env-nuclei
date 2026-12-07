@@ -183,6 +183,21 @@ no-op in many training states. Agreeing with the grader action by action is ther
 agent. `pipeline/chain_day9.sh` tests the preservation guard alone (`preserve`) and combined with the lookahead reward
 (`lookahead_preserve`, 0 of 1,004 harmful actions above a no-op, 60 of 876 helpful ones not paid).
 
+**All three training seeds** (guarded reward + on-policy states; test seeds 0-9). "Corrupted" and "lost" are the share
+of initially correct cells whose meaning changed or whose row was deleted (the rule-based expert: 0% for both).
+
+| training seed | easy | medium | hard | hard: corrupted | hard: lost |
+|---|---|---|---|---|---|
+| 42 | 0.962 | 0.955 | 0.643 ± 0.041 | not measured | not measured |
+| 43 | 0.842 | 0.770 | 0.722 ± 0.061 | 0.0% | 11.8% |
+| 44 | 0.957 | 0.952 | 0.839 ± 0.084 | 0.0% | 5.8% |
+
+The hard-clean mean is 0.735, below lookahead + on-policy states (0.850) and near the control (0.711), with a large
+spread between seeds. The guard does what it was built for, since almost no valid value is overwritten, but these
+agents delete rows instead. This is not a loophole: replaying every `drop_rows_with_missing` action of seeds 43 and 44
+gives no positive reward, and -2.5 to -4 when it costs rows on medium and hard. It happens only after five or more
+steps, so the policy fails in late states rather than exploiting the reward.
+
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 
 - 40 trials × 300k environment steps, 16 CPU environments, TPE sampler, median pruning on validation seeds 50-59.
