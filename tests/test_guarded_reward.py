@@ -53,3 +53,14 @@ def test_repeating_a_noop_costs_more_than_trying_it_once():
     again = guarded_action("easy-clean", 0, json.dumps([noop]), json.dumps(noop))
     assert first == pytest.approx(NOOP)
     assert again == pytest.approx(NOOP - 0.5)
+
+
+def test_damage_metric():
+    from data_cleaning_env.server.datagen import generate
+    from training.guarded_reward import damage
+
+    dirty, truth = generate("hard-clean", 0)
+    assert damage(dirty, dirty, truth) == {"corrupted_rate": 0.0, "lost_rate": 0.0}
+    assert damage(dirty, truth, truth) == {"corrupted_rate": 0.0, "lost_rate": 0.0}
+    assert damage(dirty, truth.assign(city="New York"), truth)["corrupted_rate"] > 0.05
+    assert damage(dirty, truth.iloc[: len(truth) // 2], truth)["lost_rate"] == pytest.approx(0.5, abs=0.05)

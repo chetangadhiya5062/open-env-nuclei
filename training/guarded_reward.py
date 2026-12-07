@@ -19,7 +19,7 @@ from typing import Any, List, Optional, Sequence
 
 import pandas as pd
 
-from data_cleaning_env.schema import SCHEMA, ColumnSpec
+from data_cleaning_env.schema import ID_COLUMN, SCHEMA, ColumnSpec
 from data_cleaning_env.server.data_cleaning_env_environment import NOOP_PENALTY, SHAPING_SCALE
 from data_cleaning_env.server.operations import _parse_date, _to_number
 from data_cleaning_env.server.quality import is_placeholder, normalize_ws
@@ -112,3 +112,33 @@ def lookahead_preserve_env_reward(
         lookahead_preserve_action(t, s, p, _text(c))
         for c, t, s, p in zip(completions, task_id, seed, prefix, strict=True)
     ]
+
+
+def damage(dirty: pd.DataFrame, final: pd.DataFrame, truth: pd.DataFrame) -> dict:
+    """Evaluation metric: what an agent did to cells that already carried the right value (uses ground truth).
+
+    A cell counts as correct if its meaning in the dirty table equals the true one, whatever its formatting.
+    ``corrupted_rate`` is the share of those whose meaning changed, ``lost_rate`` the share whose row disappeared.
+    """
+
+    def by_id(df: pd.DataFrame) -> dict:
+        out: dict = {}
+        for row in df.to_dict("records"):
+            key = _to_number(row[ID_COLUMN])
+            if not pd.isna(key):
+                out.setdefault(int(key), row)
+        return out
+
+    start, end = by_id(dirty), by_id(final)
+    correct = corrupted = lost = 0
+    for rid, true_row in by_id(truth).items():
+        for spec in SCHEMA:
+            meaning = recover(true_row[spec.name], spec)
+            if spec.name == ID_COLUMN or rid not in start or recover(start[rid][spec.name], spec) != meaning:
+                continue
+            correct += 1
+            if rid not in end:
+                lost += 1
+            elif recover(end[rid][spec.name], spec) != meaning:
+                corrupted += 1
+    return {"corrupted_rate": corrupted / max(1, correct), "lost_rate": lost / max(1, correct)}
