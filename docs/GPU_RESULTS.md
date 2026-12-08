@@ -198,6 +198,29 @@ agents delete rows instead. This is not a loophole: replaying every `drop_rows_w
 gives no positive reward, and -2.5 to -4 when it costs rows on medium and hard. It happens only after five or more
 steps, so the policy fails in late states rather than exploiting the reward.
 
+### 1.4 Fresh test seeds (900-919)
+
+Twenty environment seeds per task that no LLM run had used for training, selection or testing. Scores are means over
+the seeds; "corrupted / lost" is the share of initially correct cells on hard-clean.
+
+| model (1.5B) | training seed | easy | medium | hard | hard: corrupted / lost |
+|---|---|---|---|---|---|
+| SFT on expert demonstrations | 42 | 0.966 | 0.960 | 0.968 ± 0.002 | 0.0% / 0.0% |
+| **GRPO, lookahead + on-policy states** | 42 | 0.964 | 0.957 | 0.831 ± 0.016 | 0.0% / 0.3% |
+| | 43 | 0.957 | 0.950 | 0.859 ± 0.050 | 1.1% / 1.6% |
+| | 44 | 0.964 | 0.957 | 0.846 ± 0.031 | 0.0% / 0.0% |
+| GRPO, guarded + on-policy states | 42 | 0.962 | 0.952 | 0.662 ± 0.050 | 0.0% / 11.9% |
+| | 43 | 0.751 | 0.811 | 0.714 ± 0.056 | 0.7% / 11.6% |
+| | 44 | 0.957 | 0.951 | 0.822 ± 0.071 | 0.0% / 5.9% |
+| GRPO, guarded | 42 | 0.964 | 0.957 | 0.730 ± 0.005 | 0.0% / 0.0% |
+| GRPO, step reward (matched control) | 42 | 0.950 | 0.911 | 0.712 ± 0.002 | 0.0% / 0.0% |
+| GRPO, step reward (200 steps, β 0.02) | 42 | 0.954 | 0.944 | 0.753 ± 0.031 | 0.5% / 0.7% |
+
+The lookahead + on-policy result carries over: 0.845 on average over three training seeds, against 0.850 on seeds 0-9,
+and every one of its runs beats every single-run step-reward model. The guarded reward averages 0.733 with on-policy
+states and 0.730 without, about the same as the control. Rows are deleted in quantity only when it is combined with
+on-policy states.
+
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 
 - 40 trials × 300k environment steps, 16 CPU environments, TPE sampler, median pruning on validation seeds 50-59.
