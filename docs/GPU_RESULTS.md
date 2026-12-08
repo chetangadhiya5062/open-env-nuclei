@@ -198,6 +198,11 @@ agents delete rows instead. This is not a loophole: replaying every `drop_rows_w
 gives no positive reward, and -2.5 to -4 when it costs rows on medium and hard. It happens only after five or more
 steps, so the policy fails in late states rather than exploiting the reward.
 
+**Preservation guard + lookahead + on-policy states, first run** (training seed 42, test seeds 0-9): 0.962 / 0.957 /
+0.863 ± 0.040, against 0.823 for the same seed without the guard. On hard-clean 0.0% of correct cells were corrupted
+and 2.7% lost, and 8 of 10 episodes hit the step budget. One run, within the range of the three runs without the guard
+(0.823-0.890). The remaining runs are paused (`pipeline/chain_day9_resume.sh`).
+
 ### 1.4 Fresh test seeds (900-919)
 
 Twenty environment seeds per task that no LLM run had used for training, selection or testing. Scores are means over
