@@ -106,7 +106,12 @@ def main() -> int:
         processing_class=tok,
         peft_config=peft_config,
     )
-    result = trainer.train()
+    resume = None
+    if cfg.get("resume"):  # continue after a crash or power cut from the newest checkpoint of this run, if any
+        ckpts = sorted((out / "checkpoints").glob("checkpoint-*"), key=lambda p: int(p.name.split("-")[1]))
+        resume = str(ckpts[-1]) if ckpts else None
+        logger.info("resuming from %s", resume or "scratch (no checkpoint yet)")
+    result = trainer.train(resume_from_checkpoint=resume)
     trainer.save_model(str(out / "adapter"))
     tok.save_pretrained(str(out / "adapter"))
     save_json(
