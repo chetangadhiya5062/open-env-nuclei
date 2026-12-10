@@ -21,6 +21,7 @@ from training.common import (
     base_parser,
     environment_info,
     load_config,
+    newest_checkpoint,
     run_dir,
     save_json,
     seed_everything,
@@ -106,10 +107,8 @@ def main() -> int:
         processing_class=tok,
         peft_config=peft_config,
     )
-    resume = None
-    if cfg.get("resume"):  # continue after a crash or power cut from the newest checkpoint of this run, if any
-        ckpts = sorted((out / "checkpoints").glob("checkpoint-*"), key=lambda p: int(p.name.split("-")[1]))
-        resume = str(ckpts[-1]) if ckpts else None
+    resume = newest_checkpoint(out) if cfg.get("resume") else None  # set resume=true to continue an interrupted run
+    if cfg.get("resume"):
         logger.info("resuming from %s", resume or "scratch (no checkpoint yet)")
     result = trainer.train(resume_from_checkpoint=resume)
     trainer.save_model(str(out / "adapter"))

@@ -22,6 +22,7 @@ from training.common import (
     base_parser,
     environment_info,
     load_config,
+    newest_checkpoint,
     read_jsonl,
     run_dir,
     save_json,
@@ -131,7 +132,10 @@ def main() -> int:
     data_dir = Path(cfg["data"]["dir"]) if cfg["data"].get("dir") else DATASETS
     out = run_dir("sft_smoke" if args.smoke else "sft", args.run_name)
     trainer, tok, model_name = build_trainer(cfg, out, data_dir)
-    result = trainer.train()
+    resume = newest_checkpoint(out) if cfg.get("resume") else None  # set resume=true to continue an interrupted run
+    if cfg.get("resume"):
+        logger.info("resuming from %s", resume or "scratch (no checkpoint yet)")
+    result = trainer.train(resume_from_checkpoint=resume)
     metrics = trainer.evaluate()
     trainer.save_model(str(out / "adapter"))
     tok.save_pretrained(str(out / "adapter"))
