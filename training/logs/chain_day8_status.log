@@ -1,0 +1,39 @@
+2026-12-06 22:50:15 CHAIN DAY8 WAITING
+2026-12-07 08:17:37 CHAIN DAY8 START
+2026-12-07 08:17:37 START q15_80_grpo_guard_onpol_s42: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-guard-onpol-s42 --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 reward.kind=guarded seed=42 data.limit_train=600 data.extra_train=["training/runs/onpolicy/g600_hard.jsonl.gz","training/runs/onpolicy/g200_hard.jsonl.gz","training/runs/onpolicy/g200_med.jsonl.gz"]
+2026-12-07 11:12:59 END   q15_80_grpo_guard_onpol_s42 rc=0
+2026-12-07 11:12:59 START q15_81_eval_grpo_guard_onpol_s42: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-guard-onpol-s42 --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-guard-onpol-s42/adapter label=q15-grpo-guard-onpol-s42
+2026-12-07 11:19:59 END   q15_81_eval_grpo_guard_onpol_s42 rc=0
+2026-12-07 11:19:59 START q15_80_grpo_guard_onpol_s43: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-guard-onpol-s43 --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 reward.kind=guarded seed=43 data.limit_train=600 data.extra_train=["training/runs/onpolicy/g600_hard.jsonl.gz","training/runs/onpolicy/g200_hard.jsonl.gz","training/runs/onpolicy/g200_med.jsonl.gz"]
+2026-12-07 14:54:53 END   q15_80_grpo_guard_onpol_s43 rc=0
+2026-12-07 14:54:53 START q15_81_eval_grpo_guard_onpol_s43: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-guard-onpol-s43 --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-guard-onpol-s43/adapter label=q15-grpo-guard-onpol-s43
+2026-12-07 15:17:06 END   q15_81_eval_grpo_guard_onpol_s43 rc=0
+2026-12-07 15:17:06 START q15_80_grpo_guard_onpol_s44: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-guard-onpol-s44 --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 reward.kind=guarded seed=44 data.limit_train=600 data.extra_train=["training/runs/onpolicy/g600_hard.jsonl.gz","training/runs/onpolicy/g200_hard.jsonl.gz","training/runs/onpolicy/g200_med.jsonl.gz"]
+2026-12-07 18:11:22 END   q15_80_grpo_guard_onpol_s44 rc=0
+2026-12-07 18:11:22 START q15_81_eval_grpo_guard_onpol_s44: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-guard-onpol-s44 --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-guard-onpol-s44/adapter label=q15-grpo-guard-onpol-s44
+2026-12-07 18:26:43 END   q15_81_eval_grpo_guard_onpol_s44 rc=0
+2026-12-07 18:26:43 START q15_82_grpo_guard: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-guard --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 reward.kind=guarded data.limit_train=1200
+2026-12-07 20:59:32 END   q15_82_grpo_guard rc=0
+2026-12-07 20:59:32 START q15_83_eval_grpo_guard: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-guard --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-guard/adapter label=q15-grpo-guard
+2026-12-07 21:06:58 END   q15_83_eval_grpo_guard rc=0
+2026-12-07 21:06:59 START q15_84_fresh_sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-sft-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/sft/q15-sft/adapter label=q15-sft-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-07 21:13:22 END   q15_84_fresh_sft rc=0
+2026-12-07 21:13:22 START q15_85_fresh_q15-grpo-base: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-base-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-base/adapter label=q15-grpo-base-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-07 21:34:35 END   q15_85_fresh_q15-grpo-base rc=0
+2026-12-07 21:34:35 START q15_85_fresh_q15-grpo-ctrl: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-ctrl-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-ctrl/adapter label=q15-grpo-ctrl-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-07 22:07:39 END   q15_85_fresh_q15-grpo-ctrl rc=0
+2026-12-07 22:07:39 START q15_85_fresh_q15-grpo-la-onpol: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-la-onpol-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-la-onpol/adapter label=q15-grpo-la-onpol-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-07 22:17:23 END   q15_85_fresh_q15-grpo-la-onpol rc=0
+2026-12-07 22:17:23 START q15_85_fresh_q15-grpo-la-onpol-s43: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-la-onpol-s43-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-la-onpol-s43/adapter label=q15-grpo-la-onpol-s43-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-07 22:43:13 END   q15_85_fresh_q15-grpo-la-onpol-s43 rc=0
+2026-12-07 22:43:13 START q15_85_fresh_q15-grpo-la-onpol-s44: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-la-onpol-s44-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-la-onpol-s44/adapter label=q15-grpo-la-onpol-s44-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-07 22:59:57 END   q15_85_fresh_q15-grpo-la-onpol-s44 rc=0
+2026-12-07 22:59:57 START q15_85_fresh_q15-grpo-guard-onpol-s42: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-guard-onpol-s42-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-guard-onpol-s42/adapter label=q15-grpo-guard-onpol-s42-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-07 23:13:52 END   q15_85_fresh_q15-grpo-guard-onpol-s42 rc=0
+2026-12-07 23:13:52 START q15_85_fresh_q15-grpo-guard-onpol-s43: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-guard-onpol-s43-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-guard-onpol-s43/adapter label=q15-grpo-guard-onpol-s43-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-07 23:56:46 END   q15_85_fresh_q15-grpo-guard-onpol-s43 rc=0
+2026-12-07 23:56:46 START q15_85_fresh_q15-grpo-guard-onpol-s44: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-guard-onpol-s44-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-guard-onpol-s44/adapter label=q15-grpo-guard-onpol-s44-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-08 00:27:49 END   q15_85_fresh_q15-grpo-guard-onpol-s44 rc=0
+2026-12-08 00:27:49 START q15_85_fresh_q15-grpo-guard: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-guard-fresh --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-guard/adapter label=q15-grpo-guard-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-08 00:38:07 END   q15_85_fresh_q15-grpo-guard rc=0
+2026-12-08 00:38:07 CHAIN DAY8 DONE

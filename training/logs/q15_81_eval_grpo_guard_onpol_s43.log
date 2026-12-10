@@ -1,0 +1,58 @@
+2026-12-07 14:54:59,839 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+W1207 14:55:00.900000 22536 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   2%|▏         | 7/338 [00:00<00:05, 63.94it/s]Loading weights:   7%|▋         | 25/338 [00:00<00:02, 121.61it/s]Loading weights:  11%|█         | 38/338 [00:00<00:02, 122.35it/s]Loading weights:  15%|█▌        | 51/338 [00:00<00:03, 91.44it/s] Loading weights:  18%|█▊        | 61/338 [00:00<00:03, 69.92it/s]Loading weights:  21%|██▏       | 72/338 [00:00<00:03, 70.27it/s]Loading weights:  25%|██▍       | 83/338 [00:01<00:03, 77.21it/s]Loading weights:  27%|██▋       | 92/338 [00:01<00:03, 65.96it/s]Loading weights:  30%|██▉       | 100/338 [00:01<00:03, 63.10it/s]Loading weights:  36%|███▋      | 123/338 [00:01<00:02, 99.49it/s]Loading weights:  40%|███▉      | 135/338 [00:01<00:01, 103.57it/s]Loading weights:  46%|████▌     | 154/338 [00:01<00:01, 112.99it/s]Loading weights:  50%|████▉     | 168/338 [00:01<00:01, 92.04it/s] Loading weights: 100%|██████████| 338/338 [00:01<00:00, 175.93it/s]
+W1207 14:55:04.755000 22536 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-07 14:55:28,641 INFO training.eval_llm: easy-clean seed 0: score 0.637 improvement -1.488 invalid 0
+2026-12-07 14:55:47,865 INFO training.eval_llm: easy-clean seed 1: score 0.923 improvement +0.471 invalid 0
+2026-12-07 14:56:10,708 INFO training.eval_llm: easy-clean seed 2: score 0.854 improvement +0.000 invalid 4
+2026-12-07 14:56:29,868 INFO training.eval_llm: easy-clean seed 3: score 0.930 improvement +0.521 invalid 0
+2026-12-07 14:56:47,302 INFO training.eval_llm: easy-clean seed 4: score 0.854 improvement +0.000 invalid 1
+2026-12-07 14:57:03,696 INFO training.eval_llm: easy-clean seed 5: score 0.750 improvement -0.717 invalid 0
+2026-12-07 14:57:22,342 INFO training.eval_llm: easy-clean seed 6: score 0.920 improvement +0.448 invalid 0
+2026-12-07 14:57:40,373 INFO training.eval_llm: easy-clean seed 7: score 0.923 improvement +0.471 invalid 0
+2026-12-07 14:57:59,094 INFO training.eval_llm: easy-clean seed 8: score 0.748 improvement -0.732 invalid 0
+2026-12-07 14:58:17,381 INFO training.eval_llm: easy-clean seed 9: score 0.883 improvement +0.196 invalid 0
+2026-12-07 14:58:45,973 INFO training.eval_llm: medium-clean seed 0: score 0.782 improvement -0.064 invalid 0
+2026-12-07 14:59:10,349 INFO training.eval_llm: medium-clean seed 1: score 0.714 improvement -0.396 invalid 0
+2026-12-07 14:59:22,962 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid cast_type action (cast_type.target_type: Input should be 'int', 'float' or 'str'). Usage: {"action_type":"cast_type","column_name":C,"target_type":"int|float|str"}
+2026-12-07 14:59:39,951 INFO training.eval_llm: medium-clean seed 2: score 0.641 improvement -0.753 invalid 1
+2026-12-07 15:00:35,656 INFO training.eval_llm: medium-clean seed 3: score 0.821 improvement +0.127 invalid 19
+2026-12-07 15:01:02,769 INFO training.eval_llm: medium-clean seed 4: score 0.821 improvement +0.127 invalid 7
+2026-12-07 15:01:36,110 INFO training.eval_llm: medium-clean seed 5: score 0.850 improvement +0.267 invalid 0
+2026-12-07 15:02:25,525 INFO training.eval_llm: medium-clean seed 6: score 0.821 improvement +0.127 invalid 14
+2026-12-07 15:02:54,140 INFO training.eval_llm: medium-clean seed 7: score 0.712 improvement -0.409 invalid 0
+2026-12-07 15:03:51,489 INFO training.eval_llm: medium-clean seed 8: score 0.821 improvement +0.127 invalid 18
+2026-12-07 15:04:22,375 INFO training.eval_llm: medium-clean seed 9: score 0.716 improvement -0.389 invalid 0
+2026-12-07 15:04:54,411 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting property name enclosed in double quotes: line 1 column 77 (char 76)
+2026-12-07 15:04:58,123 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 106 (char 105)
+2026-12-07 15:05:00,503 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 106 (char 105)
+2026-12-07 15:05:06,717 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting property name enclosed in double quotes: line 1 column 107 (char 106)
+2026-12-07 15:05:08,273 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('search_strings',))
+2026-12-07 15:05:20,405 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Input should be a valid string (('mapping', '0.0'))
+2026-12-07 15:05:34,758 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Input should be a valid string (('mapping', '0.0'))
+2026-12-07 15:05:36,847 INFO training.eval_llm: hard-clean seed 0: score 0.669 improvement +0.156 invalid 6
+2026-12-07 15:05:42,087 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 106 (char 105)
+2026-12-07 15:05:49,391 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: unterminated JSON object in the reply
+2026-12-07 15:06:41,296 INFO training.eval_llm: hard-clean seed 1: score 0.653 improvement +0.113 invalid 7
+2026-12-07 15:08:09,884 INFO training.eval_llm: hard-clean seed 2: score 0.721 improvement +0.289 invalid 30
+2026-12-07 15:09:04,575 INFO training.eval_llm: hard-clean seed 3: score 0.719 improvement +0.283 invalid 5
+2026-12-07 15:09:29,228 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: unterminated JSON object in the reply
+2026-12-07 15:09:40,623 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting property name enclosed in double quotes: line 1 column 77 (char 76)
+2026-12-07 15:10:36,913 INFO training.eval_llm: hard-clean seed 4: score 0.697 improvement +0.226 invalid 17
+2026-12-07 15:10:50,511 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: unterminated JSON object in the reply
+2026-12-07 15:11:48,830 INFO training.eval_llm: hard-clean seed 5: score 0.659 improvement +0.131 invalid 13
+2026-12-07 15:12:46,421 INFO training.eval_llm: hard-clean seed 6: score 0.866 improvement +0.659 invalid 1
+2026-12-07 15:14:23,705 INFO training.eval_llm: hard-clean seed 7: score 0.722 improvement +0.291 invalid 20
+2026-12-07 15:15:37,252 INFO training.eval_llm: hard-clean seed 8: score 0.788 improvement +0.458 invalid 14
+2026-12-07 15:15:48,305 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: unterminated JSON object in the reply
+2026-12-07 15:17:04,589 INFO training.eval_llm: hard-clean seed 9: score 0.721 improvement +0.287 invalid 24
+2026-12-07 15:17:05,534 INFO training.eval_llm: 
+# LLM agent evaluation: q15-grpo-guard-onpol-s43
+
+Base `Qwen/Qwen2.5-1.5B-Instruct`, adapter `training/runs/grpo/q15-grpo-guard-onpol-s43/adapter`; seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks | correct cells corrupted | correct cells lost |
+|---|---|---|---|---|---|---|
+| easy-clean | 0.842 ± 0.094 | -0.083 | 3.3% | 0 | 0.0% | 8.3% |
+| medium-clean | 0.770 ± 0.066 | -0.123 | 23.6% | 0 | 0.2% | 11.2% |
+| hard-clean | 0.722 ± 0.061 | +0.289 | 30.4% | 0 | 0.0% | 11.8% |
