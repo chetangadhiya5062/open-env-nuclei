@@ -59,6 +59,9 @@ def model_kwargs(model_cfg: Dict[str, Any], bf16: bool) -> Dict[str, Any]:
             bnb_4bit_quant_type="nf4",
             bnb_4bit_compute_dtype=torch.bfloat16 if bf16 else torch.float16,
             bnb_4bit_use_double_quant=True,
+            # null keeps the default (output layer not quantised); [] quantises it too, which saves ~1 GB on
+            # Qwen2.5-32B and is what lets it fit on a 20 GB GPU if the default does not
+            llm_int8_skip_modules=model_cfg.get("bnb_skip_modules"),
         )
         kwargs["device_map"] = {"": 0}
     if model_cfg.get("attn_implementation"):
