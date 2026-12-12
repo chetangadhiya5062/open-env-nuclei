@@ -1,0 +1,6313 @@
+[
+  {
+    "task_id": "easy-clean",
+    "seed": 900,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-07-28"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 901,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 902,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 903,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-11"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 904,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 905,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 906,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 907,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 908,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 909,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 910,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 911,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 912,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-06-14"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 913,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 914,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 915,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 916,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 917,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-05-07"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 918,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 919,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 900,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 901,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-03-04"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 902,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 903,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 904,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 905,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 906,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 907,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 908,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 909,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 910,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 911,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-09-08"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-09-08"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-09-08"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "30.0"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 912,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-03-18"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 913,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 914,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 915,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-10-21"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-10-21"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-10-21"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-10-21"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-10-21"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-10-21"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-10-21"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "21.0"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "21.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "21.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "21.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "21.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "21.0"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 916,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-11-27"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-11-27"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-11-27"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-11-27"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-11-27"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-11-27"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-11-27"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-11-27"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2021-11-27"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 917,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-14"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-07-14"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "34"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 918,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 919,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 900,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 901,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 902,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 903,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 904,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 905,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 906,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 907,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 908,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-10-26"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2022-10-26"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 909,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 910,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 911,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 912,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 913,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 914,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 915,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 916,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 917,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 918,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 919,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      }
+    ]
+  }
+]

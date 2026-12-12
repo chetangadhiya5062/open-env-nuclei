@@ -1,0 +1,5552 @@
+[
+  {
+    "task_id": "easy-clean",
+    "seed": 900,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 901,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 902,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "26"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 903,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 904,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "25.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 905,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 906,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 907,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 908,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 909,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 910,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "29.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 911,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 912,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 913,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 914,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 915,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "26.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 916,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 917,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 918,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 919,
+    "actions": [
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 900,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 901,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 902,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 903,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 904,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 905,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 906,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 907,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 908,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 909,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 910,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 911,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 912,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 913,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 914,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 915,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 916,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "pro"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 917,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 918,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 919,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 900,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "LA": "Los Angeles",
+          "CHI": "Chicago",
+          "HOU": "Houston",
+          "PHX": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "L.A.": "Los Angeles",
+          "CHICAGO": "Chicago",
+          "chicago": "Chicago",
+          "HOUSTON": "Houston"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "PHOENIX": "Phoenix",
+          "los angeles": "Los Angeles",
+          "phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NEW YORK": "New York",
+          "LA": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 901,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "Houston",
+          "phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NEW YORK": "New York",
+          "CHICAGO": "Chicago"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "LA": "Los Angeles",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "LA": "Los Angeles",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "plan",
+        "mapping": {
+          "BASIC": "basic",
+          "PRO": "pro",
+          "ENTERPRISE": "enterprise"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 902,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Phoenix": "Phoenix",
+          "phoenix": "Phoenix",
+          "HOUSTON": "Houston"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Phoenix": "Phoenix",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "New York": "New York"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "age"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "plan",
+        "mapping": {
+          "Pro": "pro",
+          "basic ": "basic",
+          " ENTERPRISE": "enterprise"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "LA": "Los Angeles",
+          "Chi": "Chicago",
+          "L.A.": "Los Angeles",
+          "N.Y.": "New York"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "monthly_spend",
+        "mapping": {
+          "$": "$",
+          ".": "",
+          ",": ""
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "monthly_spend"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 903,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Chicago": "Chicago",
+          "Phoenix": "Phoenix",
+          "Los Angeles": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "HOUSTON",
+          "houston": "HOUSTON",
+          "NYC": "NEW YORK",
+          "NEW YORK": "NEW YORK",
+          "N.Y.": "NEW YORK",
+          "LA": "LOS ANGELES",
+          "L.A.": "LOS ANGELES"
+        }
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 904,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "New York": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "New York": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 905,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 906,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "HOUSTON": "Houston",
+          "new york": "New York",
+          "los angeles": "Los Angeles",
+          "houston": "Houston",
+          "Chi": "Chicago",
+          "NEW YORK": "New York",
+          "N.Y.": "New York",
+          "NY": "New York",
+          "CHICAGO": "Chicago",
+          "PHOENIX": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0"
+      },
+      {
+        "action_type": "cast_type",
+        "column_name": "age",
+        "target_type": "int"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 907,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Phoenix": "Phoenix",
+          "Los Angeles": "Los Angeles",
+          "Houston": "Houston"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Chi": "Chicago",
+          "new york": "New York",
+          "L.A.": "Los Angeles",
+          "NEW YORK": "New York",
+          "LA": "Los Angeles",
+          "chicago": "Chicago",
+          "N.Y.": "New York"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "plan",
+        "mapping": {
+          "basic ": "basic",
+          " Pro": "pro",
+          " Enterprise": "enterprise"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 908,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NYC": "New York",
+          "LA": "Los Angeles",
+          "PHOENIX": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 909,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Chicago": "Chicago",
+          "Los Angeles": "Los Angeles",
+          "houston": "Houston"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Chicago": "Chicago",
+          "Los Angeles": "Los Angeles",
+          "Houston": "Houston"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "phoenix": "Phoenix",
+          "LA": "Los Angeles",
+          "NY": "New York",
+          "Chi": "Chicago",
+          "NYC": "New York",
+          "N.Y.": "New York",
+          "NEW YORK": "New York"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "name"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0"
+      },
+      {
+        "action_type": "cast_type",
+        "column_name": "age",
+        "target_type": "int"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 910,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "New York": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "name"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0"
+      },
+      {
+        "action_type": "cast_type",
+        "column_name": "age",
+        "target_type": "int"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "city",
+        "strategy": "constant",
+        "value": "New York"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "cast_type",
+        "column_name": "age",
+        "target_type": "int"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "New York": "New York"
+        }
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "clip_outliers",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "cast_type",
+        "column_name": "monthly_spend",
+        "target_type": "float"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "New York": "New York"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "clip_outliers",
+        "column_name": "age"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "New York": "New York"
+        }
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 911,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 912,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Phoenix": "Phoenix",
+          "chicago": "Chicago"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 913,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "PHOENIX": "Phoenix",
+          "houston": "Houston",
+          "NY": "New York",
+          "Chi": "Chicago",
+          "L.A.": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "CHI": "Chicago",
+          "LA": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Phoenix": "Phoenix",
+          "New York": "New York",
+          "Los Angeles": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Phoenix": "Phoenix",
+          "New York": "New York",
+          "Los Angeles": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Phoenix": "Phoenix",
+          "New York": "New York",
+          "Los Angeles": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Phoenix": "Phoenix",
+          "New York": "New York",
+          "Los Angeles": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "chicago": "Chicago",
+          "NYC": "New York",
+          "N.Y.": "New York"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "plan",
+        "mapping": {
+          "BASIC": "basic",
+          "pro ": "pro",
+          "Enterprise": "enterprise"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 914,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Houston": "Houston",
+          "Chicago": "Chicago",
+          "houston": "Houston"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "New York": "New York",
+          "Los Angeles": "Los Angeles",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "name"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0"
+      },
+      {
+        "action_type": "cast_type",
+        "column_name": "age",
+        "target_type": "int"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "signup_date",
+        "strategy": "constant",
+        "value": "2023-01-01"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "plan",
+        "strategy": "constant",
+        "value": "basic"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Chi": "Chicago",
+          "N.Y.": "New York",
+          "LA": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "plan",
+        "mapping": {
+          "pro ": "pro",
+          "BASIC": "basic",
+          "Enterprise": "enterprise"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "L.A.": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 915,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "CHICAGO": "Chicago",
+          "PHOENIX": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "L.A.": "Los Angeles",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "New York": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 916,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "PHOENIX": "Phoenix",
+          "NEW YORK": "New York",
+          "NYC": "New York",
+          "HOUSTON": "Houston",
+          "LA": "Los Angeles"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Chi": "Chicago"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "age"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 917,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "PHOENIX": "Phoenix",
+          "HOUSTON": "Houston"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "age"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "New York": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "plan",
+        "mapping": {
+          "basic": "basic",
+          "pro": "pro",
+          "enterprise": "enterprise"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "name"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Chi": "Chicago",
+          "N.Y.": "New York",
+          "NYC": "New York"
+        }
+      },
+      {
+        "action_type": "cast_type",
+        "column_name": "age",
+        "target_type": "int"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 918,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "CHICAGO": "Chicago",
+          "HOUSTON": "Houston"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "age"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NEW YORK": "New York",
+          "PHOENIX": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NYC": "New York",
+          "L.A.": "Los Angeles",
+          "los angeles": "Los Angeles",
+          "Chi": "Chicago",
+          "NY": "New York"
+        }
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "name"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "plan"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "cast_type",
+        "column_name": "monthly_spend",
+        "target_type": "float"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "age",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fill_missing",
+        "column_name": "monthly_spend",
+        "strategy": "constant",
+        "value": "0.0"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "clip_outliers",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "drop_rows_with_missing"
+      },
+      {
+        "action_type": "finish"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 919,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "fix_dates",
+        "column_name": "signup_date"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "NY": "New York",
+          "Los Angeles": "Los Angeles",
+          "Chicago": "Chicago",
+          "Houston": "Houston",
+          "Phoenix": "Phoenix"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "standardize_categories",
+        "column_name": "city",
+        "mapping": {
+          "Chi": "Chicago",
+          "L.A.": "Los Angeles",
+          "N.Y.": "New York"
+        }
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "drop_rows_with_missing",
+        "column_name": "monthly_spend"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      },
+      {
+        "action_type": "strip_whitespace",
+        "column_name": "city"
+      }
+    ]
+  }
+]

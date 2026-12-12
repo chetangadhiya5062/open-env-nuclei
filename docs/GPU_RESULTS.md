@@ -201,7 +201,7 @@ steps, so the policy fails in late states rather than exploiting the reward.
 **Preservation guard + lookahead + on-policy states, first run** (training seed 42, test seeds 0-9): 0.962 / 0.957 /
 0.863 ± 0.040, against 0.823 for the same seed without the guard. On hard-clean 0.0% of correct cells were corrupted
 and 2.7% lost, and 8 of 10 episodes hit the step budget. One run, within the range of the three runs without the guard
-(0.823-0.890). The remaining runs are paused (`pipeline/chain_day9_resume.sh`).
+(0.823-0.890). All five planned runs are now finished; see 1.5.
 
 ### 1.4 Fresh test seeds (900-919)
 
@@ -225,6 +225,35 @@ The lookahead + on-policy result carries over: 0.845 on average over three train
 and every one of its runs beats every single-run step-reward model. The guarded reward averages 0.733 with on-policy
 states and 0.730 without, about the same as the control. Rows are deleted in quantity only when it is combined with
 on-policy states.
+
+### 1.5 Preservation guard: all runs, and the first small-model results
+
+**Preservation guard** (hard-clean, mean over training seeds; "corrupted / lost" on fresh seeds):
+
+| GRPO recipe (1.5B, from base) | runs | seeds 0-9 | fresh 900-919 | fresh: corrupted / lost |
+|---|---|---|---|---|
+| lookahead + on-policy states (round 1) | 3 | 0.850 | 0.845 | 0.0-1.1% / 0.0-1.6% |
+| lookahead + preservation guard + on-policy states | 3 | 0.843 (0.863, 0.856, 0.811) | 0.832 (0.839, 0.850, 0.807) | 0.0% / 1.6-4.7% |
+| preservation guard + on-policy states (no lookahead) | 2 | 0.739 (0.764, 0.714) | 0.746 (0.788, 0.703) | 0.0% / 0.0-2.5% |
+| step reward (matched control) | 1 | 0.711 | 0.712 | 0.0% / 0.0% |
+
+The guard does what it was built for: no run trained with it corrupted a single correct cell. It does not raise the
+score: with the lookahead reward it is within noise of round 1, and on its own it is about the control. Some rows
+are still deleted (up to 4.7% of correct cells lost). Fresh-seed damage for older runs: the second-round model trained
+from base corrupts 27.9% of correct cells on fresh hard-clean tables (0.759), and the on-policy-only model loses 15.4%.
+
+**Size ladder, Qwen2.5 (hard-clean, seeds 0-9 / fresh 900-919):**
+
+| size | untrained | SFT on expert demonstrations | GRPO round-1 recipe from base |
+|---|---|---|---|
+| 0.5B | 0.637 / 0.653 | 0.968 / 0.968 | 0.680 / 0.680 |
+| 1.5B | 0.669 / 0.651 | 0.968 / 0.968 | 0.850 / 0.845 (3 runs) |
+| 3B | 0.837 / 0.797 | interrupted (PC restart) | not run yet |
+| 7B (4-bit) | 0.921 / - | 0.968 / - | (from SFT) 0.968 / - |
+
+SFT reaches the expert's 0.968 already at 0.5B, with no damage. RL from the base model is what depends on size:
+the same recipe gains 0.18 at 1.5B and only 0.04 at 0.5B. The remaining sizes and families are queued in
+`training/gpu_pipeline/next_runs.sh` (see `training/RESUME.md`).
 
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 
@@ -326,11 +355,12 @@ transactions).
 - The `hf-xet` downloader stalled on this network. Set `HF_HUB_DISABLE_XET=1` to fall back to plain HTTPS
   (~10 MB/s).
 - SB3 picks the GPU when `device=auto`. For a 64×64 MLP the CPU is faster, so the pipeline passes `device=cpu`.
-- On Windows, stopping a bash wrapper does not stop the Python job it started. Use `pipeline/stop_track.ps1`, which
+- On Windows, stopping a bash wrapper does not stop the Python job it started. Use `training/gpu_pipeline/history/stop_track.ps1`, which
   kills the whole process tree.
 
 ## 6. Reproduce
 
-The pipeline scripts used for these runs are in `training/gpu_pipeline/` (`cpu_track.sh`, `gpu_track.sh`, `chain_day2.sh`, `chain_day3.sh`, `chain_day4.sh`, `fe_v2.sh`). Every
+The scripts that produced these runs are kept in `training/gpu_pipeline/history/` (they use this box's fixed paths).
+To continue on another machine use `training/RESUME.md` and `training/gpu_pipeline/next_runs.sh`. Every
 step writes `training/logs/<step>.log`, and every run folder has a `run.json` with the full config, library versions
 and GPU name.

@@ -1,0 +1,87 @@
+2026-12-10 16:58:36,080 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+W1210 16:58:37.354000 15548 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   4%|▍         | 13/338 [00:00<00:03, 85.50it/s]Loading weights:  13%|█▎        | 45/338 [00:00<00:01, 167.11it/s]Loading weights:  19%|█▉        | 64/338 [00:00<00:01, 172.03it/s]Loading weights:  24%|██▍       | 82/338 [00:00<00:02, 118.90it/s]Loading weights:  28%|██▊       | 96/338 [00:00<00:02, 112.99it/s]Loading weights:  32%|███▏      | 109/338 [00:00<00:02, 90.45it/s]Loading weights:  36%|███▌      | 120/338 [00:01<00:02, 89.57it/s]Loading weights:  39%|███▉      | 133/338 [00:01<00:02, 93.06it/s]Loading weights:  42%|████▏     | 143/338 [00:01<00:02, 81.00it/s]Loading weights:  46%|████▌     | 155/338 [00:01<00:02, 81.62it/s]Loading weights:  51%|█████     | 172/338 [00:01<00:01, 95.61it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 199.63it/s]
+W1210 16:58:40.434000 15548 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-10 16:58:58,763 INFO training.eval_llm: easy-clean seed 900: score 0.958 improvement +0.708 invalid 0
+2026-12-10 16:59:14,897 INFO training.eval_llm: easy-clean seed 901: score 0.956 improvement +0.697 invalid 0
+2026-12-10 16:59:31,463 INFO training.eval_llm: easy-clean seed 902: score 0.951 improvement +0.662 invalid 0
+2026-12-10 16:59:45,932 INFO training.eval_llm: easy-clean seed 903: score 0.956 improvement +0.697 invalid 1
+2026-12-10 17:00:00,722 INFO training.eval_llm: easy-clean seed 904: score 0.958 improvement +0.714 invalid 0
+2026-12-10 17:00:16,800 INFO training.eval_llm: easy-clean seed 905: score 0.965 improvement +0.757 invalid 0
+2026-12-10 17:00:32,463 INFO training.eval_llm: easy-clean seed 906: score 0.965 improvement +0.759 invalid 0
+2026-12-10 17:00:46,192 INFO training.eval_llm: easy-clean seed 907: score 0.961 improvement +0.730 invalid 0
+2026-12-10 17:01:00,666 INFO training.eval_llm: easy-clean seed 908: score 0.971 improvement +0.798 invalid 0
+2026-12-10 17:01:16,763 INFO training.eval_llm: easy-clean seed 909: score 0.953 improvement +0.676 invalid 0
+2026-12-10 17:01:33,232 INFO training.eval_llm: easy-clean seed 910: score 0.956 improvement +0.697 invalid 0
+2026-12-10 17:01:47,817 INFO training.eval_llm: easy-clean seed 911: score 0.962 improvement +0.737 invalid 0
+2026-12-10 17:02:02,460 INFO training.eval_llm: easy-clean seed 912: score 0.958 improvement +0.710 invalid 0
+2026-12-10 17:02:18,881 INFO training.eval_llm: easy-clean seed 913: score 0.947 improvement +0.636 invalid 1
+2026-12-10 17:02:33,696 INFO training.eval_llm: easy-clean seed 914: score 0.953 improvement +0.674 invalid 0
+2026-12-10 17:02:47,460 INFO training.eval_llm: easy-clean seed 915: score 0.974 improvement +0.819 invalid 0
+2026-12-10 17:03:00,531 INFO training.eval_llm: easy-clean seed 916: score 0.955 improvement +0.689 invalid 0
+2026-12-10 17:03:16,070 INFO training.eval_llm: easy-clean seed 917: score 0.963 improvement +0.746 invalid 0
+2026-12-10 17:03:32,902 INFO training.eval_llm: easy-clean seed 918: score 0.960 improvement +0.729 invalid 0
+2026-12-10 17:03:46,839 INFO training.eval_llm: easy-clean seed 919: score 0.951 improvement +0.666 invalid 0
+2026-12-10 17:04:11,949 INFO training.eval_llm: medium-clean seed 900: score 0.956 improvement +0.786 invalid 0
+2026-12-10 17:04:38,905 INFO training.eval_llm: medium-clean seed 901: score 0.952 improvement +0.764 invalid 0
+2026-12-10 17:05:00,960 INFO training.eval_llm: medium-clean seed 902: score 0.954 improvement +0.775 invalid 0
+2026-12-10 17:05:28,575 INFO training.eval_llm: medium-clean seed 903: score 0.947 improvement +0.742 invalid 0
+2026-12-10 17:05:56,605 INFO training.eval_llm: medium-clean seed 904: score 0.948 improvement +0.747 invalid 0
+2026-12-10 17:06:24,510 INFO training.eval_llm: medium-clean seed 905: score 0.946 improvement +0.738 invalid 0
+2026-12-10 17:06:48,318 INFO training.eval_llm: medium-clean seed 906: score 0.951 improvement +0.761 invalid 0
+2026-12-10 17:07:10,247 INFO training.eval_llm: medium-clean seed 907: score 0.954 improvement +0.777 invalid 0
+2026-12-10 17:07:34,782 INFO training.eval_llm: medium-clean seed 908: score 0.954 improvement +0.777 invalid 0
+2026-12-10 17:07:58,007 INFO training.eval_llm: medium-clean seed 909: score 0.952 improvement +0.764 invalid 0
+2026-12-10 17:08:23,730 INFO training.eval_llm: medium-clean seed 910: score 0.950 improvement +0.757 invalid 0
+2026-12-10 17:08:46,824 INFO training.eval_llm: medium-clean seed 911: score 0.950 improvement +0.754 invalid 0
+2026-12-10 17:09:09,030 INFO training.eval_llm: medium-clean seed 912: score 0.955 improvement +0.778 invalid 0
+2026-12-10 17:09:35,934 INFO training.eval_llm: medium-clean seed 913: score 0.955 improvement +0.782 invalid 0
+2026-12-10 17:10:02,414 INFO training.eval_llm: medium-clean seed 914: score 0.954 improvement +0.774 invalid 0
+2026-12-10 17:10:29,820 INFO training.eval_llm: medium-clean seed 915: score 0.954 improvement +0.773 invalid 0
+2026-12-10 17:10:53,244 INFO training.eval_llm: medium-clean seed 916: score 0.946 improvement +0.735 invalid 0
+2026-12-10 17:11:17,694 INFO training.eval_llm: medium-clean seed 917: score 0.953 improvement +0.769 invalid 0
+2026-12-10 17:11:43,500 INFO training.eval_llm: medium-clean seed 918: score 0.950 improvement +0.757 invalid 0
+2026-12-10 17:12:08,313 INFO training.eval_llm: medium-clean seed 919: score 0.951 improvement +0.759 invalid 0
+2026-12-10 17:12:53,518 INFO training.eval_llm: hard-clean seed 900: score 0.857 improvement +0.635 invalid 1
+2026-12-10 17:13:22,977 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-10 17:13:24,661 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('samples_to_remove',))
+2026-12-10 17:13:43,088 INFO training.eval_llm: hard-clean seed 901: score 0.863 improvement +0.650 invalid 1
+2026-12-10 17:14:27,742 INFO training.eval_llm: hard-clean seed 902: score 0.859 improvement +0.640 invalid 1
+2026-12-10 17:15:09,172 INFO training.eval_llm: hard-clean seed 903: score 0.865 improvement +0.656 invalid 1
+2026-12-10 17:15:56,039 INFO training.eval_llm: hard-clean seed 904: score 0.876 improvement +0.683 invalid 1
+2026-12-10 17:16:42,350 INFO training.eval_llm: hard-clean seed 905: score 0.852 improvement +0.623 invalid 3
+2026-12-10 17:17:31,633 INFO training.eval_llm: hard-clean seed 906: score 0.836 improvement +0.582 invalid 3
+2026-12-10 17:18:00,412 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-10 17:18:02,088 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-10 17:18:03,899 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-10 17:18:03,899 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',)))
+2026-12-10 17:18:18,130 INFO training.eval_llm: hard-clean seed 907: score 0.757 improvement +0.380 invalid 4
+2026-12-10 17:18:42,985 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-10 17:19:04,093 INFO training.eval_llm: hard-clean seed 908: score 0.829 improvement +0.564 invalid 2
+2026-12-10 17:19:46,456 INFO training.eval_llm: hard-clean seed 909: score 0.857 improvement +0.634 invalid 1
+2026-12-10 17:20:26,827 INFO training.eval_llm: hard-clean seed 910: score 0.864 improvement +0.653 invalid 1
+2026-12-10 17:21:07,552 INFO training.eval_llm: hard-clean seed 911: score 0.857 improvement +0.634 invalid 2
+2026-12-10 17:21:52,993 INFO training.eval_llm: hard-clean seed 912: score 0.855 improvement +0.629 invalid 1
+2026-12-10 17:22:38,294 INFO training.eval_llm: hard-clean seed 913: score 0.866 improvement +0.658 invalid 1
+2026-12-10 17:23:17,215 INFO training.eval_llm: hard-clean seed 914: score 0.856 improvement +0.633 invalid 1
+2026-12-10 17:23:40,644 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 17:24:00,856 INFO training.eval_llm: hard-clean seed 915: score 0.860 improvement +0.643 invalid 2
+2026-12-10 17:24:46,872 INFO training.eval_llm: hard-clean seed 916: score 0.802 improvement +0.496 invalid 1
+2026-12-10 17:25:12,652 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid cast_type action (cast_type.target_type: Input should be 'int', 'float' or 'str'). Usage: {"action_type":"cast_type","column_name":C,"target_type":"int|float|str"}
+2026-12-10 17:25:30,287 INFO training.eval_llm: hard-clean seed 917: score 0.868 improvement +0.664 invalid 1
+2026-12-10 17:25:53,402 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-10 17:25:54,873 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-10 17:25:56,412 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-10 17:25:56,412 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',)))
+2026-12-10 17:26:19,490 INFO training.eval_llm: hard-clean seed 918: score 0.864 improvement +0.653 invalid 2
+2026-12-10 17:26:59,892 INFO training.eval_llm: hard-clean seed 919: score 0.855 improvement +0.630 invalid 1
+2026-12-10 17:27:00,795 INFO training.eval_llm: 
+# LLM agent evaluation: q15-grpo-lookahead_preserve-onpol-s43-fresh
+
+Base `Qwen/Qwen2.5-1.5B-Instruct`, adapter `training/runs/grpo/q15-grpo-lookahead_preserve-onpol-s43/adapter`; seeds [900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks | correct cells corrupted | correct cells lost |
+|---|---|---|---|---|---|---|
+| easy-clean | 0.958 ± 0.006 | +0.715 | 0.7% | 0 | 0.0% | 0.0% |
+| medium-clean | 0.952 ± 0.003 | +0.763 | 0.0% | 0 | 0.0% | 0.0% |
+| hard-clean | 0.850 ± 0.026 | +0.617 | 3.4% | 2 | 0.0% | 1.6% |

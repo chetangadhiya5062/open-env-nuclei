@@ -33,3 +33,7 @@
 2026-12-10 13:48:31 STOPPED: power cut during q15-grpo-lookahead_preserve-onpol-s44 (step ~167, checkpoint-150 kept); continuing from it
 2026-12-10 13:48:31 CHAIN DAY9 RESUMED (crash-safe)
 2026-12-10 13:48:31 START q15_90_q15-grpo-lookahead_preserve-onpol-s44: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-lookahead_preserve-onpol-s44 --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=50 resume=true reward.kind=lookahead_preserve seed=44 data.limit_train=600 data.extra_train=["training/runs/onpolicy/g600_hard.jsonl.gz","training/runs/onpolicy/g200_hard.jsonl.gz","training/runs/onpolicy/g200_med.jsonl.gz"]
+2026-12-10 15:20:46 END   q15_90_q15-grpo-lookahead_preserve-onpol-s44 rc=0
+2026-12-10 15:20:46 START q15_91_eval_q15-grpo-lookahead_preserve-onpol-s44: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-lookahead_preserve-onpol-s44 --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-lookahead_preserve-onpol-s44/adapter label=q15-grpo-lookahead_preserve-onpol-s44
+2026-12-10 15:37:01 END   q15_91_eval_q15-grpo-lookahead_preserve-onpol-s44 rc=0
+2026-12-10 15:37:01 CHAIN DAY9 DONE

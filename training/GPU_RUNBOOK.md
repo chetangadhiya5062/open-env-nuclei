@@ -1,8 +1,7 @@
 # GPU runbook
 
-Everything here is prepared and smoke-tested on CPU (1-2 steps per script, `training/smoke_test.ps1`). Nothing in this
-folder has been trained, tuned or validated for real yet: there are **no result numbers** until you run the jobs
-below. Run every command from the repository root.
+**Continuing the December 2026 research on another machine:** start with `training/RESUME.md`. Results so far are in
+`docs/GPU_RESULTS.md`. This runbook describes the individual jobs. Run every command from the repository root.
 
 | Job | Script | Config | Uses | Output |
 |---|---|---|---|---|
