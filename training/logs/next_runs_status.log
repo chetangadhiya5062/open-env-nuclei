@@ -1,0 +1,8 @@
+2026-12-15 14:30:45 QUEUE START on DESKTOP-I7EQOCD
+2026-12-15 14:30:45 START sft_q3b: ./.venv/Scripts/python.exe -m training.train_sft --run-name q3b-sft --set model.name=Qwen/Qwen2.5-3B-Instruct train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.max_steps=300 train.eval_steps=100 train.save_steps=100 resume=true
+2026-12-15 15:05:39 END   sft_q3b rc=0
+2026-12-15 15:05:39 START eval_q3b-sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q3b-sft --set model.name=Qwen/Qwen2.5-3B-Instruct adapter=training/runs/sft/q3b-sft/adapter label=q3b-sft
+2026-12-15 15:10:21 END   eval_q3b-sft rc=0
+2026-12-15 15:10:21 START eval_q3b-sft-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q3b-sft-fresh --set model.name=Qwen/Qwen2.5-3B-Instruct adapter=training/runs/sft/q3b-sft/adapter label=q3b-sft-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-15 15:19:02 END   eval_q3b-sft-fresh rc=0
+2026-12-15 15:19:02 START grpo_q3b: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q3b-grpo-la-onpol --set model.name=Qwen/Qwen2.5-3B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=50 resume=true reward.kind=lookahead data.limit_train=600 data.extra_train=["results/gpu-2026-12/onpolicy/g600_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_med.jsonl.gz"]

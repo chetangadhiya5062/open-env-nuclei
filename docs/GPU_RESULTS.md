@@ -248,7 +248,7 @@ from base corrupts 27.9% of correct cells on fresh hard-clean tables (0.759), an
 |---|---|---|---|
 | 0.5B | 0.637 / 0.653 | 0.968 / 0.968 | 0.680 / 0.680 |
 | 1.5B | 0.669 / 0.651 | 0.968 / 0.968 | 0.850 / 0.845 (3 runs) |
-| 3B | 0.837 / 0.797 | interrupted (PC restart) | not run yet |
+| 3B | 0.837 / 0.797 | 0.968 / 0.968 (300 steps) | running |
 | 7B (4-bit) | 0.921 / - | 0.968 / - | (from SFT) 0.968 / - |
 
 SFT reaches the expert's 0.968 already at 0.5B, with no damage. RL from the base model is what depends on size:
