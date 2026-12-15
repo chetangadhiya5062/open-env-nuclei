@@ -21,11 +21,14 @@ ev phi35-zeroshot "$MPHI"; sft phi35 "$MPHI"; ev phi35-sft "$MPHI" training/runs
 M14="model.name=Qwen/Qwen2.5-14B-Instruct model.load_in_4bit=true"
 ev q14b-zeroshot "$M14"; sft q14b "$M14"; ev q14b-sft "$M14" training/runs/sft/q14b-sft/adapter
 M32="model.name=Qwen/Qwen2.5-32B-Instruct model.load_in_4bit=true"
-ev q32b-zeroshot "$M32"; sft q32b "$M32"; ev q32b-sft "$M32" training/runs/sft/q32b-sft/adapter
+ev q32b-zeroshot "$M32"
+# training 32B needs at least 26 GB of GPU memory; on a smaller card Windows would spill to system memory and crawl
+BIG=0; [ "$(nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits | head -1)" -ge 40000 ] && BIG=1
+[ $BIG = 1 ] && { sft q32b "$M32"; ev q32b-sft "$M32" training/runs/sft/q32b-sft/adapter; }
 # 4. round-1 GRPO for the 4-bit models (long runs)
 grpo q7b "$M7"; ev q7b-grpo-la-onpol "$M7" training/runs/grpo/q7b-grpo-la-onpol/adapter
 grpo q14b "$M14"; ev q14b-grpo-la-onpol "$M14" training/runs/grpo/q14b-grpo-la-onpol/adapter
-grpo q32b "$M32" $LOWMEM; ev q32b-grpo-la-onpol "$M32" training/runs/grpo/q32b-grpo-la-onpol/adapter
+[ $BIG = 1 ] && { grpo q32b "$M32" $LOWMEM; ev q32b-grpo-la-onpol "$M32" training/runs/grpo/q32b-grpo-la-onpol/adapter; }
 echo "$(date '+%F %T') QUEUE GPU PART DONE" >> $S
 # 5. CPU-only work last, while nothing else runs: deployment test and quantization study (see RESUME.md, step 6)
 bash "$(dirname "${BASH_SOURCE[0]}")/cpu_study.sh"
