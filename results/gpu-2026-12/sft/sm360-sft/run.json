@@ -1,0 +1,78 @@
+{
+  "config": {
+    "seed": 42,
+    "report_to": "none",
+    "model": {
+      "name": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "load_in_4bit": false,
+      "attn_implementation": null
+    },
+    "data": {
+      "dir": null,
+      "limit_train": null,
+      "limit_val": 600
+    },
+    "lora": {
+      "enabled": true,
+      "r": 16,
+      "lora_alpha": 16,
+      "lora_dropout": 0.014335328740904641,
+      "target_modules": "all-linear"
+    },
+    "train": {
+      "num_train_epochs": 2,
+      "per_device_train_batch_size": 4,
+      "per_device_eval_batch_size": 4,
+      "gradient_accumulation_steps": 4,
+      "learning_rate": 0.00024481975040542315,
+      "lr_scheduler_type": "cosine",
+      "warmup_steps": 50,
+      "weight_decay": 0.0,
+      "max_length": 3072,
+      "gradient_checkpointing": true,
+      "logging_steps": 10,
+      "eval_strategy": "steps",
+      "eval_steps": 100,
+      "save_strategy": "steps",
+      "save_steps": 100,
+      "load_best_model_at_end": true,
+      "metric_for_best_model": "eval_loss",
+      "max_steps": 300
+    },
+    "resume": true
+  },
+  "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "train_metrics": {
+    "train_runtime": 1465.9719,
+    "train_samples_per_second": 3.274,
+    "train_steps_per_second": 0.205,
+    "total_flos": 1.238599873863168e+16,
+    "train_loss": 0.08643165559818347,
+    "epoch": 0.3333333333333333
+  },
+  "eval_metrics": {
+    "eval_loss": 0.004256566520780325,
+    "eval_runtime": 44.9324,
+    "eval_samples_per_second": 13.353,
+    "eval_steps_per_second": 3.338,
+    "eval_entropy": 0.0074583236904193955,
+    "eval_mean_token_accuracy": 0.9988641548156738,
+    "eval_num_tokens": 6014013.0,
+    "epoch": 0.3333333333333333
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": [
+      "NVIDIA RTX 4000 Ada Generation"
+    ],
+    "transformers": "5.24.1",
+    "trl": "1.19.0",
+    "peft": "0.22.0",
+    "stable_baselines3": "2.9.0",
+    "optuna": "5.1.0",
+    "sklearn": "1.9.1"
+  }
+}

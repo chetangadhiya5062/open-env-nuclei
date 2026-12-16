@@ -1,0 +1,5462 @@
+[
+  {
+    "task_id": "easy-clean",
+    "seed": 900,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 901,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 902,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 903,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 904,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 905,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 906,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 907,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 908,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 909,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 910,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 911,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 912,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 913,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 914,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 915,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 916,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 917,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 918,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "easy-clean",
+    "seed": 919,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 900,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 901,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 902,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 903,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 904,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 905,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 906,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 907,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 908,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 909,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 910,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 911,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 912,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 913,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 914,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 915,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 916,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 917,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 918,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "medium-clean",
+    "seed": 919,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 900,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 901,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 902,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 903,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 904,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 905,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 906,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 907,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 908,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 909,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 910,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 911,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 912,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 913,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 914,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 915,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 916,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 917,
+    "actions": [
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 918,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  },
+  {
+    "task_id": "hard-clean",
+    "seed": 919,
+    "actions": [
+      {
+        "action_type": "invalid_llm_output"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      },
+      {
+        "action_type": "drop_duplicates"
+      }
+    ]
+  }
+]

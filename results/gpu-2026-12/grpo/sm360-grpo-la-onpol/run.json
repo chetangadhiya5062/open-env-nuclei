@@ -1,0 +1,95 @@
+{
+  "config": {
+    "seed": 42,
+    "report_to": "none",
+    "model": {
+      "name": "HuggingFaceTB/SmolLM2-360M-Instruct",
+      "adapter": null,
+      "load_in_4bit": false
+    },
+    "data": {
+      "dir": null,
+      "limit_train": 600,
+      "extra_train": [
+        "results/gpu-2026-12/onpolicy/g600_hard.jsonl.gz",
+        "results/gpu-2026-12/onpolicy/g200_hard.jsonl.gz",
+        "results/gpu-2026-12/onpolicy/g200_med.jsonl.gz"
+      ]
+    },
+    "reward": {
+      "kind": "lookahead"
+    },
+    "lora": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": "all-linear"
+    },
+    "train": {
+      "num_train_epochs": 1,
+      "per_device_train_batch_size": 8,
+      "gradient_accumulation_steps": 4,
+      "num_generations": 8,
+      "max_completion_length": 96,
+      "temperature": 1.0,
+      "beta": 0.0,
+      "learning_rate": 2e-05,
+      "lr_scheduler_type": "cosine",
+      "warmup_steps": 20,
+      "logging_steps": 5,
+      "save_strategy": "steps",
+      "save_steps": 50,
+      "gradient_checkpointing": true,
+      "log_completions": false,
+      "use_vllm": false,
+      "epsilon_high": 0.28
+    },
+    "resume": true
+  },
+  "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+  "train_metrics": {
+    "train_runtime": 6244.1412,
+    "train_samples_per_second": 0.207,
+    "train_steps_per_second": 0.052,
+    "total_flos": 0.0,
+    "train_loss": 0.07807546892776067,
+    "num_tokens": 13733634.0,
+    "completions/mean_length": 11.21875,
+    "completions/min_length": 11.0,
+    "completions/max_length": 12.0,
+    "completions/clipped_ratio": 0.0,
+    "completions/mean_terminated_length": 11.21875,
+    "completions/min_terminated_length": 11.0,
+    "completions/max_terminated_length": 12.0,
+    "rewards/lookahead_env_reward/mean": 1.9428399205207825,
+    "rewards/lookahead_env_reward/std": 0.8511603772640228,
+    "rewards/format_reward/mean": 0.10000000149011612,
+    "rewards/format_reward/std": 0.0,
+    "reward": 2.042840003967285,
+    "reward_std": 0.8511603772640228,
+    "frac_reward_zero_std": 1.0,
+    "entropy": 0.04481830168515444,
+    "clip_ratio/low_mean": 0.0,
+    "clip_ratio/high_mean": 0.0,
+    "clip_ratio/region_mean": 0.0,
+    "clip_ratio/low_min": 0.0,
+    "clip_ratio/high_max": 0.0,
+    "step_time": 16.814832849951927,
+    "epoch": 1.0
+  },
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": [
+      "NVIDIA RTX 4000 Ada Generation"
+    ],
+    "transformers": "5.24.1",
+    "trl": "1.19.0",
+    "peft": "0.22.0",
+    "stable_baselines3": "2.9.0",
+    "optuna": "5.1.0",
+    "sklearn": "1.9.1"
+  }
+}

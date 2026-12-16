@@ -242,18 +242,27 @@ score: with the lookahead reward it is within noise of round 1, and on its own i
 are still deleted (up to 4.7% of correct cells lost). Fresh-seed damage for older runs: the second-round model trained
 from base corrupts 27.9% of correct cells on fresh hard-clean tables (0.759), and the on-policy-only model loses 15.4%.
 
-**Size ladder, Qwen2.5 (hard-clean, seeds 0-9 / fresh 900-919):**
+**Size and family ladder (hard-clean, seeds 0-9 / fresh 900-919).** SFT = expert demonstrations; GRPO = round-1
+recipe from the base model. One training run per cell except 1.5B GRPO (3 runs).
 
-| size | untrained | SFT on expert demonstrations | GRPO round-1 recipe from base |
+| model | untrained | SFT | GRPO round-1 recipe |
 |---|---|---|---|
-| 0.5B | 0.637 / 0.653 | 0.968 / 0.968 | 0.680 / 0.680 |
-| 1.5B | 0.669 / 0.651 | 0.968 / 0.968 | 0.850 / 0.845 (3 runs) |
-| 3B | 0.837 / 0.797 | 0.968 / 0.968 (300 steps) | running |
-| 7B (4-bit) | 0.921 / - | 0.968 / - | (from SFT) 0.968 / - |
+| SmolLM2-360M | 0.626 / 0.626 | 0.965 / 0.968 | 0.626 / 0.626 |
+| Qwen2.5-0.5B | 0.637 / 0.653 | 0.968 / 0.968 | 0.680 / 0.680 |
+| Qwen2.5-1.5B | 0.669 / 0.651 | 0.968 / 0.968 | 0.850 / 0.845 (3 runs) |
+| SmolLM2-1.7B | 0.608 / 0.609 | 0.968 / 0.968 | 0.611 / 0.611 |
+| Qwen2.5-3B | 0.837 / 0.797 | 0.968 / 0.968 | 0.896 / 0.895 |
+| Phi-3.5-mini (3.8B) | 0.876 / 0.860 | running | not planned yet |
+| Qwen2.5-7B (4-bit) | 0.921 / 0.929 | 0.968 / 0.968 | queued (from base) |
 
-SFT reaches the expert's 0.968 already at 0.5B, with no damage. RL from the base model is what depends on size:
-the same recipe gains 0.18 at 1.5B and only 0.04 at 0.5B. The remaining sizes and families are queued in
-`training/gpu_pipeline/next_runs.sh` (see `training/RESUME.md`).
+- **SFT reaches the expert at every size finished so far, in both families**, from 360M up, with no damaged cells in
+  the runs where damage was measured. The benchmark does not separate these models after SFT.
+- **The RL recipe does not transfer to SmolLM2.** On hard-clean it adds nothing at 360M and 0.003 at 1.7B, although
+  SmolLM2-1.7B is larger than the Qwen model that gains 0.18-0.19. So size alone does not explain when RL works. A
+  possible reason, not tested, is that RL needs an untrained model that already finds useful actions sometimes:
+  untrained SmolLM2-1.7B makes 95-97% invalid actions on hard-clean, and SmolLM2-360M scores the same on every seed.
+- **Qwen2.5-3B gives the best RL-from-base score so far** (0.896 / 0.895), but it corrupts 4.4% / 2.0% of correct
+  cells on hard-clean, where its SFT version corrupts none. It was trained without the preservation guard.
 
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 

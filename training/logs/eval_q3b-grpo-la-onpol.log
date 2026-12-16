@@ -1,0 +1,154 @@
+2026-12-15 19:57:35,842 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct "HTTP/1.1 200 OK"
+W1215 19:57:39.228000 24340 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   2%|▏         | 7/434 [00:00<00:09, 43.57it/s]Loading weights:   4%|▍         | 17/434 [00:00<00:07, 58.73it/s]Loading weights:   7%|▋         | 32/434 [00:00<00:05, 75.77it/s]Loading weights:  10%|█         | 45/434 [00:00<00:04, 82.88it/s]Loading weights:  12%|█▏        | 54/434 [00:00<00:06, 60.92it/s]Loading weights:  17%|█▋        | 72/434 [00:00<00:04, 77.36it/s]Loading weights:  19%|█▊        | 81/434 [00:01<00:04, 79.18it/s]Loading weights:  21%|██        | 90/434 [00:01<00:04, 72.25it/s]Loading weights:  23%|██▎       | 98/434 [00:01<00:05, 66.26it/s]Loading weights:  24%|██▍       | 105/434 [00:01<00:05, 56.28it/s]Loading weights:  28%|██▊       | 123/434 [00:01<00:03, 79.96it/s]Loading weights:  30%|███       | 132/434 [00:01<00:04, 75.14it/s]Loading weights:  32%|███▏      | 141/434 [00:01<00:03, 78.11it/s]Loading weights:  35%|███▍      | 151/434 [00:02<00:03, 82.90it/s]Loading weights:  37%|███▋      | 160/434 [00:02<00:03, 71.71it/s]Loading weights:  39%|███▉      | 169/434 [00:02<00:03, 75.42it/s]Loading weights:  41%|████      | 177/434 [00:02<00:03, 67.57it/s]Loading weights:  43%|████▎     | 187/434 [00:02<00:03, 70.94it/s]Loading weights:  45%|████▍     | 195/434 [00:02<00:04, 59.52it/s]Loading weights:  47%|████▋     | 202/434 [00:02<00:04, 56.19it/s]Loading weights: 100%|██████████| 434/434 [00:02<00:00, 146.34it/s]
+W1215 19:57:47.167000 24340 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-15 19:57:56,154 INFO training.eval_llm: easy-clean seed 0: score 0.957 improvement +0.708 invalid 0
+2026-12-15 19:57:59,138 INFO training.eval_llm: easy-clean seed 1: score 0.969 improvement +0.789 invalid 0
+2026-12-15 19:58:01,950 INFO training.eval_llm: easy-clean seed 2: score 0.962 improvement +0.736 invalid 0
+2026-12-15 19:58:04,763 INFO training.eval_llm: easy-clean seed 3: score 0.970 improvement +0.793 invalid 0
+2026-12-15 19:58:07,727 INFO training.eval_llm: easy-clean seed 4: score 0.954 improvement +0.686 invalid 0
+2026-12-15 19:58:10,943 INFO training.eval_llm: easy-clean seed 5: score 0.969 improvement +0.786 invalid 0
+2026-12-15 19:58:14,234 INFO training.eval_llm: easy-clean seed 6: score 0.969 improvement +0.789 invalid 0
+2026-12-15 19:58:17,619 INFO training.eval_llm: easy-clean seed 7: score 0.957 improvement +0.703 invalid 0
+2026-12-15 19:58:20,830 INFO training.eval_llm: easy-clean seed 8: score 0.972 improvement +0.805 invalid 0
+2026-12-15 19:58:24,212 INFO training.eval_llm: easy-clean seed 9: score 0.964 improvement +0.752 invalid 0
+2026-12-15 19:58:29,162 INFO training.eval_llm: medium-clean seed 0: score 0.957 improvement +0.789 invalid 0
+2026-12-15 19:58:34,093 INFO training.eval_llm: medium-clean seed 1: score 0.959 improvement +0.801 invalid 0
+2026-12-15 19:58:38,800 INFO training.eval_llm: medium-clean seed 2: score 0.954 improvement +0.776 invalid 0
+2026-12-15 19:58:43,131 INFO training.eval_llm: medium-clean seed 3: score 0.966 improvement +0.835 invalid 0
+2026-12-15 19:58:47,411 INFO training.eval_llm: medium-clean seed 4: score 0.959 improvement +0.800 invalid 0
+2026-12-15 19:58:51,716 INFO training.eval_llm: medium-clean seed 5: score 0.958 improvement +0.796 invalid 0
+2026-12-15 19:58:56,021 INFO training.eval_llm: medium-clean seed 6: score 0.961 improvement +0.810 invalid 0
+2026-12-15 19:59:00,330 INFO training.eval_llm: medium-clean seed 7: score 0.953 improvement +0.771 invalid 0
+2026-12-15 19:59:04,723 INFO training.eval_llm: medium-clean seed 8: score 0.959 improvement +0.802 invalid 0
+2026-12-15 19:59:09,460 INFO training.eval_llm: medium-clean seed 9: score 0.960 improvement +0.805 invalid 0
+2026-12-15 19:59:17,606 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ',' delimiter: line 1 column 187 (char 186)
+2026-12-15 19:59:27,087 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Input should be a valid string (('mapping', 'basic '))
+2026-12-15 19:59:28,933 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Input should be a valid string (('mapping', 'basic '))
+2026-12-15 19:59:32,127 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Input should be a valid string (('mapping', 'basic '))
+2026-12-15 19:59:34,155 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Input should be a valid string (('mapping', 'basic '))
+2026-12-15 19:59:37,253 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: unterminated JSON object in the reply
+2026-12-15 19:59:44,307 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 79 (char 78)
+2026-12-15 19:59:47,591 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Invalid \escape: line 1 column 75 (char 74)
+2026-12-15 19:59:50,396 INFO training.eval_llm: hard-clean seed 0: score 0.900 improvement +0.745 invalid 0
+2026-12-15 20:00:21,590 INFO training.eval_llm: hard-clean seed 1: score 0.871 improvement +0.671 invalid 0
+2026-12-15 20:00:33,187 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Invalid \escape: line 1 column 138 (char 137)
+2026-12-15 20:00:36,854 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Invalid \escape: line 1 column 138 (char 137)
+2026-12-15 20:00:51,112 INFO training.eval_llm: hard-clean seed 2: score 0.882 improvement +0.698 invalid 0
+2026-12-15 20:01:14,476 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:17,213 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:19,932 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:19,932 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:01:22,820 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:25,629 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:28,385 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:28,385 WARNING agents.llm_agent: LLM fallback #2: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:01:30,946 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:33,615 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:36,144 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:36,144 WARNING agents.llm_agent: LLM fallback #3: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:01:38,953 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:41,429 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:43,852 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:43,852 WARNING agents.llm_agent: LLM fallback #4: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:01:46,124 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:48,388 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:50,899 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:50,899 WARNING agents.llm_agent: LLM fallback #5: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:01:53,562 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:56,241 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:58,727 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:01:58,727 WARNING agents.llm_agent: LLM fallback #6: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:02:01,231 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:03,677 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:06,420 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:06,420 WARNING agents.llm_agent: LLM fallback #7: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:02:09,138 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:12,125 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:15,236 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:15,236 WARNING agents.llm_agent: LLM fallback #8: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:02:18,139 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:21,053 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:24,136 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:24,136 WARNING agents.llm_agent: LLM fallback #9: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:02:27,078 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:29,931 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:32,907 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:32,907 WARNING agents.llm_agent: LLM fallback #10: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:02:35,909 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:38,478 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:41,043 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:41,043 WARNING agents.llm_agent: LLM fallback #11: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:02:43,345 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:45,690 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:48,169 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:48,169 WARNING agents.llm_agent: LLM fallback #12: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:02:50,519 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:53,049 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:55,610 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:55,610 WARNING agents.llm_agent: LLM fallback #13: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:02:57,766 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:02:59,990 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:02,292 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:02,292 WARNING agents.llm_agent: LLM fallback #14: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:03:04,558 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:06,946 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:09,789 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:09,789 WARNING agents.llm_agent: LLM fallback #15: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:03:12,652 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:15,542 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:18,496 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:18,496 WARNING agents.llm_agent: LLM fallback #16: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:03:21,252 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:23,753 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:26,402 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:26,402 WARNING agents.llm_agent: LLM fallback #17: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:03:29,253 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:32,210 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:35,046 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:35,046 WARNING agents.llm_agent: LLM fallback #18: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:03:37,818 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:40,202 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:42,602 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:42,602 WARNING agents.llm_agent: LLM fallback #19: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:03:45,108 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:47,775 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Invalid \escape: line 1 column 94 (char 93)
+2026-12-15 20:03:50,199 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 114 (char 113)
+2026-12-15 20:03:50,199 WARNING agents.llm_agent: LLM fallback #20: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 114 (char 113))
+2026-12-15 20:03:52,809 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:55,388 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:58,190 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97)
+2026-12-15 20:03:58,190 WARNING agents.llm_agent: LLM fallback #21: sending an invalid action (could not parse JSON: Expecting ':' delimiter: line 1 column 98 (char 97))
+2026-12-15 20:03:58,190 INFO training.eval_llm: hard-clean seed 3: score 0.764 improvement +0.397 invalid 22
+2026-12-15 20:04:17,456 INFO training.eval_llm: hard-clean seed 4: score 0.907 improvement +0.763 invalid 1
+2026-12-15 20:04:39,738 INFO training.eval_llm: hard-clean seed 5: score 0.944 improvement +0.856 invalid 0
+2026-12-15 20:05:05,395 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid cast_type action (cast_type.target_type: Input should be 'int', 'float' or 'str'). Usage: {"action_type":"cast_type","column_name":C,"target_type":"int|float|str"}
+2026-12-15 20:05:18,062 INFO training.eval_llm: hard-clean seed 6: score 0.966 improvement +0.913 invalid 0
+2026-12-15 20:05:27,581 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: unterminated JSON object in the reply
+2026-12-15 20:05:37,672 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: unterminated JSON object in the reply
+2026-12-15 20:05:41,600 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-15 20:05:43,570 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-15 20:05:45,648 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-15 20:05:45,648 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Invalid \escape: line 1 column 97 (char 96))
+2026-12-15 20:05:49,614 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-15 20:05:51,667 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-15 20:05:53,725 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Invalid \escape: line 1 column 97 (char 96)
+2026-12-15 20:05:53,725 WARNING agents.llm_agent: LLM fallback #2: sending an invalid action (could not parse JSON: Invalid \escape: line 1 column 97 (char 96))
+2026-12-15 20:06:06,562 INFO training.eval_llm: hard-clean seed 7: score 0.870 improvement +0.668 invalid 3
+2026-12-15 20:06:22,296 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Invalid \escape: line 1 column 92 (char 91)
+2026-12-15 20:06:24,685 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Invalid \escape: line 1 column 92 (char 91)
+2026-12-15 20:06:27,265 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Invalid \escape: line 1 column 92 (char 91)
+2026-12-15 20:06:27,265 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Invalid \escape: line 1 column 92 (char 91))
+2026-12-15 20:06:32,030 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Invalid \escape: line 1 column 92 (char 91)
+2026-12-15 20:06:41,693 INFO training.eval_llm: hard-clean seed 8: score 0.957 improvement +0.889 invalid 1
+2026-12-15 20:06:59,555 INFO training.eval_llm: hard-clean seed 9: score 0.903 improvement +0.751 invalid 1
+2026-12-15 20:07:00,062 INFO training.eval_llm: 
+# LLM agent evaluation: q3b-grpo-la-onpol
+
+Base `Qwen/Qwen2.5-3B-Instruct`, adapter `training/runs/grpo/q3b-grpo-la-onpol/adapter`; seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks | correct cells corrupted | correct cells lost |
+|---|---|---|---|---|---|---|
+| easy-clean | 0.964 ± 0.006 | +0.755 | 0.0% | 0 | 0.0% | 0.0% |
+| medium-clean | 0.959 ± 0.003 | +0.798 | 0.0% | 0 | 0.0% | 0.0% |
+| hard-clean | 0.896 ± 0.055 | +0.735 | 10.3% | 24 | 4.4% | 0.0% |

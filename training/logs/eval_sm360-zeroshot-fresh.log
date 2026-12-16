@@ -1,0 +1,138 @@
+2026-12-16 04:32:47,692 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct "HTTP/1.1 200 OK"
+2026-12-16 04:32:48,783 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-16 04:32:49,023 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-16 04:32:49,331 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct "HTTP/1.1 200 OK"
+W1216 04:32:49.899000 10124 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights:  14%|█▍        | 40/290 [00:00<00:00, 379.50it/s]Loading weights:  47%|████▋     | 136/290 [00:00<00:00, 711.91it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 1017.65it/s]
+2026-12-16 04:32:59,938 INFO training.eval_llm: easy-clean seed 900: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:33:07,976 INFO training.eval_llm: easy-clean seed 901: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:33:16,894 INFO training.eval_llm: easy-clean seed 902: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:33:26,087 INFO training.eval_llm: easy-clean seed 903: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:33:35,114 INFO training.eval_llm: easy-clean seed 904: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:33:43,546 INFO training.eval_llm: easy-clean seed 905: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:33:51,585 INFO training.eval_llm: easy-clean seed 906: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:34:00,136 INFO training.eval_llm: easy-clean seed 907: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:34:01,425 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 45 (char 44)
+2026-12-16 04:34:02,756 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 45 (char 44)
+2026-12-16 04:34:10,974 INFO training.eval_llm: easy-clean seed 908: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:34:12,305 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 55 (char 54)
+2026-12-16 04:34:13,827 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 45 (char 44)
+2026-12-16 04:34:23,240 INFO training.eval_llm: easy-clean seed 909: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:34:32,338 INFO training.eval_llm: easy-clean seed 910: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:34:41,115 INFO training.eval_llm: easy-clean seed 911: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:34:49,165 INFO training.eval_llm: easy-clean seed 912: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:34:56,950 INFO training.eval_llm: easy-clean seed 913: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:34:58,170 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 45 (char 44)
+2026-12-16 04:34:59,302 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 45 (char 44)
+2026-12-16 04:35:00,406 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:35:00,406 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:35:08,170 INFO training.eval_llm: easy-clean seed 914: score 0.854 improvement +0.000 invalid 1
+2026-12-16 04:35:17,597 INFO training.eval_llm: easy-clean seed 915: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:35:26,590 INFO training.eval_llm: easy-clean seed 916: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:35:35,657 INFO training.eval_llm: easy-clean seed 917: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:35:37,172 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 45 (char 44)
+2026-12-16 04:35:38,709 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 45 (char 44)
+2026-12-16 04:35:47,035 INFO training.eval_llm: easy-clean seed 918: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:35:55,308 INFO training.eval_llm: easy-clean seed 919: score 0.854 improvement +0.000 invalid 0
+2026-12-16 04:36:09,952 INFO training.eval_llm: medium-clean seed 900: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:36:26,528 INFO training.eval_llm: medium-clean seed 901: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:36:42,354 INFO training.eval_llm: medium-clean seed 902: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:36:55,657 INFO training.eval_llm: medium-clean seed 903: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:37:09,415 INFO training.eval_llm: medium-clean seed 904: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:37:25,961 INFO training.eval_llm: medium-clean seed 905: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:37:42,787 INFO training.eval_llm: medium-clean seed 906: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:37:59,119 INFO training.eval_llm: medium-clean seed 907: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:38:15,421 INFO training.eval_llm: medium-clean seed 908: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:38:31,246 INFO training.eval_llm: medium-clean seed 909: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:38:45,746 INFO training.eval_llm: medium-clean seed 910: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:38:58,961 INFO training.eval_llm: medium-clean seed 911: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:39:12,524 INFO training.eval_llm: medium-clean seed 912: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:39:27,996 INFO training.eval_llm: medium-clean seed 913: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:39:42,318 INFO training.eval_llm: medium-clean seed 914: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:39:55,828 INFO training.eval_llm: medium-clean seed 915: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:40:09,919 INFO training.eval_llm: medium-clean seed 916: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:40:25,440 INFO training.eval_llm: medium-clean seed 917: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:40:40,187 INFO training.eval_llm: medium-clean seed 918: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:40:53,371 INFO training.eval_llm: medium-clean seed 919: score 0.821 improvement +0.127 invalid 0
+2026-12-16 04:40:54,617 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:40:55,808 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:40:57,104 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:40:57,104 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:41:24,716 INFO training.eval_llm: hard-clean seed 900: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:41:53,485 INFO training.eval_llm: hard-clean seed 901: score 0.626 improvement +0.046 invalid 0
+2026-12-16 04:41:54,732 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:41:55,842 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:41:57,069 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:41:57,069 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:42:25,034 INFO training.eval_llm: hard-clean seed 902: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:42:26,403 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:42:28,014 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:42:29,583 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:42:29,583 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:42:56,326 INFO training.eval_llm: hard-clean seed 903: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:42:57,575 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:42:58,885 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:43:00,195 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:43:00,195 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:43:29,123 INFO training.eval_llm: hard-clean seed 904: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:43:30,781 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:43:32,283 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:43:33,923 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:43:33,923 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:43:59,863 INFO training.eval_llm: hard-clean seed 905: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:44:01,130 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:44:02,372 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:44:03,652 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:44:03,652 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:44:33,652 INFO training.eval_llm: hard-clean seed 906: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:45:00,574 INFO training.eval_llm: hard-clean seed 907: score 0.626 improvement +0.046 invalid 0
+2026-12-16 04:45:29,442 INFO training.eval_llm: hard-clean seed 908: score 0.626 improvement +0.046 invalid 0
+2026-12-16 04:45:31,006 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:45:32,330 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:45:34,124 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:45:34,124 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:46:00,764 INFO training.eval_llm: hard-clean seed 909: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:46:30,355 INFO training.eval_llm: hard-clean seed 910: score 0.626 improvement +0.046 invalid 0
+2026-12-16 04:46:31,774 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:46:33,151 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:46:34,847 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:46:34,847 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:46:59,770 INFO training.eval_llm: hard-clean seed 911: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:47:00,970 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:47:02,138 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:47:03,358 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:47:03,358 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:47:32,300 INFO training.eval_llm: hard-clean seed 912: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:47:33,876 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:47:35,374 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:47:36,785 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:47:36,785 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:48:02,437 INFO training.eval_llm: hard-clean seed 913: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:48:03,689 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:48:04,952 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:48:06,278 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:48:06,278 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:48:36,572 INFO training.eval_llm: hard-clean seed 914: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:49:02,474 INFO training.eval_llm: hard-clean seed 915: score 0.626 improvement +0.046 invalid 0
+2026-12-16 04:49:31,431 INFO training.eval_llm: hard-clean seed 916: score 0.626 improvement +0.046 invalid 0
+2026-12-16 04:49:59,157 INFO training.eval_llm: hard-clean seed 917: score 0.626 improvement +0.046 invalid 0
+2026-12-16 04:50:00,388 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:50:01,776 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:50:03,168 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:50:03,168 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:50:31,307 INFO training.eval_llm: hard-clean seed 918: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:50:32,882 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:50:34,513 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:50:36,107 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): could not parse JSON: Expecting value: line 1 column 48 (char 47)
+2026-12-16 04:50:36,107 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (could not parse JSON: Expecting value: line 1 column 48 (char 47))
+2026-12-16 04:51:02,306 INFO training.eval_llm: hard-clean seed 919: score 0.626 improvement +0.046 invalid 1
+2026-12-16 04:51:03,334 INFO training.eval_llm: 
+# LLM agent evaluation: sm360-zeroshot-fresh
+
+Base `HuggingFaceTB/SmolLM2-360M-Instruct` (no adapter); seeds [900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks | correct cells corrupted | correct cells lost |
+|---|---|---|---|---|---|---|
+| easy-clean | 0.854 ± 0.000 | +0.000 | 0.3% | 1 | 0.0% | 0.0% |
+| medium-clean | 0.821 ± 0.000 | +0.127 | 0.0% | 0 | 0.0% | 0.0% |
+| hard-clean | 0.626 ± 0.000 | +0.046 | 1.4% | 13 | 0.0% | 0.0% |
