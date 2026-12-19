@@ -27,7 +27,8 @@ BIG=0; [ "$(nvidia-smi --query-gpu=memory.total --format=csv,noheader,nounits | 
 [ $BIG = 1 ] && { sft q32b "$M32"; ev q32b-sft "$M32" training/runs/sft/q32b-sft/adapter; }
 # 4. round-1 GRPO for the 4-bit models (long runs)
 grpo q7b "$M7"; ev q7b-grpo-la-onpol "$M7" training/runs/grpo/q7b-grpo-la-onpol/adapter
-grpo q14b "$M14"; ev q14b-grpo-la-onpol "$M14" training/runs/grpo/q14b-grpo-la-onpol/adapter
+# 14B GRPO needed more than 20 GB: on the RTX 4000 Ada it spilled to system memory at 44 min/step (stopped at step 62)
+[ $BIG = 1 ] && { grpo q14b "$M14"; ev q14b-grpo-la-onpol "$M14" training/runs/grpo/q14b-grpo-la-onpol/adapter; }
 [ $BIG = 1 ] && { grpo q32b "$M32" $LOWMEM; ev q32b-grpo-la-onpol "$M32" training/runs/grpo/q32b-grpo-la-onpol/adapter; }
 echo "$(date '+%F %T') QUEUE GPU PART DONE" >> $S
 # 5. CPU-only work last, while nothing else runs: deployment test and quantization study (see RESUME.md, step 6)

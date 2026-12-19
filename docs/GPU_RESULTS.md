@@ -252,10 +252,12 @@ recipe from the base model. One training run per cell except 1.5B GRPO (3 runs).
 | Qwen2.5-1.5B | 0.669 / 0.651 | 0.968 / 0.968 | 0.850 / 0.845 (3 runs) |
 | SmolLM2-1.7B | 0.608 / 0.609 | 0.968 / 0.968 | 0.611 / 0.611 |
 | Qwen2.5-3B | 0.837 / 0.797 | 0.968 / 0.968 | 0.896 / 0.895 |
-| Phi-3.5-mini (3.8B) | 0.876 / 0.860 | running | not planned yet |
-| Qwen2.5-7B (4-bit) | 0.921 / 0.929 | 0.968 / 0.968 | queued (from base) |
+| Phi-3.5-mini (3.8B) | 0.876 / 0.860 | 0.968 / 0.968 | not planned yet |
+| Qwen2.5-7B (4-bit) | 0.921 / 0.929 | 0.968 / 0.968 | 0.770 / 0.794 |
+| Qwen2.5-14B (4-bit) | 0.950 / 0.932 | 0.968 / 0.968 | stopped at step 62 of 322, not scored |
+| Qwen2.5-32B (4-bit) | 0.962 / 0.965 | needs the 48 GB GPU | needs the 48 GB GPU |
 
-- **SFT reaches the expert at every size finished so far, in both families**, from 360M up, with no damaged cells in
+- **SFT reaches the expert at every size finished so far, in all three families**, from 360M up, with no damaged cells in
   the runs where damage was measured. The benchmark does not separate these models after SFT.
 - **The RL recipe does not transfer to SmolLM2.** On hard-clean it adds nothing at 360M and 0.003 at 1.7B, although
   SmolLM2-1.7B is larger than the Qwen model that gains 0.18-0.19. So size alone does not explain when RL works. A
@@ -263,6 +265,13 @@ recipe from the base model. One training run per cell except 1.5B GRPO (3 runs).
   untrained SmolLM2-1.7B makes 95-97% invalid actions on hard-clean, and SmolLM2-360M scores the same on every seed.
 - **Qwen2.5-3B gives the best RL-from-base score so far** (0.896 / 0.895), but it corrupts 4.4% / 2.0% of correct
   cells on hard-clean, where its SFT version corrupts none. It was trained without the preservation guard.
+- **The same recipe makes 7B worse** (one run): 0.921 / 0.929 untrained falls to 0.770 / 0.794 on hard-clean, and
+  medium-clean ends at 0.932 / 0.938. It corrupts and loses no correct cells, so the loss is unfinished cleaning, not
+  damage. The cause has not been checked. Across sizes the recipe helps at 0.5B-3B and hurts at 7B.
+- **Untrained models improve with size and 32B almost reaches the expert** (0.962 / 0.965, no corrupted cells, at most
+  0.7% of correct cells lost). Fine-tuning has almost no room left there, so harder tasks are needed to learn
+  anything from 32B training.
+- **14B GRPO did not fit in 20 GB.** It took about 44 minutes per step and was stopped; it moves to the 48 GB GPU.
 
 ## 2. PPO hyper-parameter search (`training.tune_ppo`, run `search1`)
 
