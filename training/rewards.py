@@ -69,3 +69,42 @@ def format_reward(completions: Sequence[Any], **_) -> List[float]:
             ok = False
         out.append(FORMAT_BONUS if ok else 0.0)
     return out
+
+
+def lookahead_action(task_id: str, seed: int, prefix: str, reply: str, horizon: int = 45) -> float:
+    """Step reward of the generated action plus the return of the rule-based expert continuing from there.
+
+    This is a Monte Carlo estimate of Q^expert(s, a), so the hand-written expert is part of the training signal.
+    Known limits: the expert repairs whatever is left, so a useful fix beats a no-op only by about the step cost and
+    no-op penalty, and ``finish`` on an unclean table scores below almost any other valid action. Overwriting valid
+    values with other allowed values is not penalised (see docs/GPU_RESULTS.md section 1.2).
+    """
+    import copy
+
+    from agents import RuleBasedAgent
+    from agents.llm_agent import validate_reply
+
+    try:
+        action = validate_reply(reply)
+    except ValueError:
+        return INVALID_REWARD
+    env = copy.deepcopy(_replay(task_id, int(seed), prefix))
+    obs = env.step(action)
+    if not obs.last_action_ok:
+        return INVALID_REWARD
+    total = float(obs.reward or 0.0)
+    expert = RuleBasedAgent()
+    expert.reset(int(seed))
+    for _ in range(horizon):
+        if obs.done:
+            break
+        obs = env.step(expert.act(obs))
+        total += float(obs.reward or 0.0)
+    return total
+
+
+def lookahead_env_reward(
+    completions: Sequence[Any], task_id: Sequence[str], seed: Sequence[int], prefix: Sequence[str], **_
+) -> List[float]:
+    """GRPO reward: step reward + return of the expert continuation (see ``lookahead_action``)."""
+    return [lookahead_action(t, s, p, _text(c)) for c, t, s, p in zip(completions, task_id, seed, prefix, strict=True)]

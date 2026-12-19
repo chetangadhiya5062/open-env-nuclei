@@ -1,0 +1,74 @@
+2026-12-15 20:48:43,098 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct "HTTP/1.1 200 OK"
+W1215 20:48:43.845000 7100 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+W1215 20:48:44.179000 7100 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<04:43,  1.19it/s]Loading weights:   1%|          | 2/339 [00:01<04:19,  1.30it/s]Loading weights:   1%|▏         | 5/339 [00:01<01:28,  3.77it/s]Loading weights:   3%|▎         | 10/339 [00:01<00:36,  8.97it/s]Loading weights:   5%|▌         | 17/339 [00:02<00:20, 15.72it/s]Loading weights:   6%|▋         | 22/339 [00:02<00:15, 20.59it/s]Loading weights:   8%|▊         | 28/339 [00:02<00:11, 26.90it/s]Loading weights:  10%|▉         | 33/339 [00:02<00:11, 27.53it/s]Loading weights:  12%|█▏        | 40/339 [00:02<00:08, 34.19it/s]Loading weights:  13%|█▎        | 45/339 [00:02<00:09, 31.54it/s]Loading weights:  15%|█▌        | 52/339 [00:02<00:07, 37.35it/s]Loading weights:  17%|█▋        | 57/339 [00:03<00:08, 33.65it/s]Loading weights:  19%|█▉        | 64/339 [00:03<00:06, 40.24it/s]Loading weights:  20%|██        | 69/339 [00:03<00:07, 35.36it/s]Loading weights:  22%|██▏       | 76/339 [00:03<00:06, 41.65it/s]Loading weights:  24%|██▍       | 81/339 [00:03<00:06, 37.20it/s]Loading weights:  26%|██▌       | 88/339 [00:03<00:05, 42.35it/s]Loading weights:  27%|██▋       | 93/339 [00:03<00:06, 37.26it/s]Loading weights:  29%|██▉       | 100/339 [00:04<00:05, 41.93it/s]Loading weights:  31%|███       | 105/339 [00:04<00:06, 37.46it/s]Loading weights:  33%|███▎      | 112/339 [00:04<00:05, 42.08it/s]Loading weights:  35%|███▍      | 117/339 [00:04<00:05, 37.56it/s]Loading weights:  37%|███▋      | 124/339 [00:04<00:05, 42.24it/s]Loading weights:  38%|███▊      | 129/339 [00:04<00:05, 37.66it/s]Loading weights:  40%|████      | 136/339 [00:04<00:04, 42.18it/s]Loading weights:  42%|████▏     | 141/339 [00:05<00:05, 36.60it/s]Loading weights:  44%|████▎     | 148/339 [00:05<00:04, 41.26it/s]Loading weights:  45%|████▌     | 153/339 [00:05<00:05, 37.14it/s]Loading weights:  47%|████▋     | 160/339 [00:05<00:04, 41.61it/s]Loading weights:  49%|████▊     | 165/339 [00:05<00:04, 38.56it/s]Loading weights:  51%|█████     | 172/339 [00:05<00:03, 42.98it/s]Loading weights:  52%|█████▏    | 177/339 [00:06<00:04, 37.52it/s]Loading weights:  54%|█████▍    | 184/339 [00:06<00:03, 42.83it/s]Loading weights:  56%|█████▌    | 189/339 [00:06<00:04, 36.81it/s]Loading weights:  58%|█████▊    | 196/339 [00:06<00:03, 42.01it/s]Loading weights:  59%|█████▉    | 201/339 [00:06<00:03, 35.18it/s]Loading weights:  61%|██████▏   | 208/339 [00:06<00:03, 35.68it/s]Loading weights:  63%|██████▎   | 212/339 [00:07<00:04, 29.50it/s]Loading weights:  65%|██████▍   | 220/339 [00:07<00:03, 36.06it/s]Loading weights:  66%|██████▌   | 224/339 [00:07<00:03, 28.94it/s]Loading weights:  68%|██████▊   | 232/339 [00:07<00:03, 34.56it/s]Loading weights:  70%|██████▉   | 236/339 [00:07<00:03, 28.87it/s]Loading weights:  72%|███████▏  | 244/339 [00:08<00:02, 34.61it/s]Loading weights:  73%|███████▎  | 248/339 [00:08<00:03, 29.66it/s]Loading weights:  76%|███████▌  | 256/339 [00:08<00:02, 34.58it/s]Loading weights:  77%|███████▋  | 260/339 [00:08<00:02, 29.39it/s]Loading weights:  79%|███████▉  | 268/339 [00:08<00:02, 35.33it/s]Loading weights:  80%|████████  | 272/339 [00:08<00:02, 29.55it/s]Loading weights:  83%|████████▎ | 280/339 [00:09<00:01, 33.79it/s]Loading weights:  84%|████████▍ | 284/339 [00:09<00:01, 29.12it/s]Loading weights:  86%|████████▌ | 292/339 [00:09<00:01, 35.03it/s]Loading weights:  87%|████████▋ | 296/339 [00:09<00:01, 29.14it/s]Loading weights:  90%|████████▉ | 304/339 [00:09<00:01, 34.94it/s]Loading weights:  91%|█████████ | 308/339 [00:10<00:01, 28.77it/s]Loading weights:  93%|█████████▎| 316/339 [00:10<00:00, 34.19it/s]Loading weights:  94%|█████████▍| 320/339 [00:10<00:00, 29.16it/s]Loading weights:  97%|█████████▋| 328/339 [00:10<00:00, 35.10it/s]Loading weights:  98%|█████████▊| 332/339 [00:10<00:00, 26.61it/s]Loading weights: 100%|██████████| 339/339 [00:11<00:00, 30.74it/s]
+2026-12-15 20:49:03,116 INFO training.eval_llm: easy-clean seed 900: score 0.975 improvement +0.826 invalid 0
+2026-12-15 20:49:09,533 INFO training.eval_llm: easy-clean seed 901: score 0.965 improvement +0.758 invalid 0
+2026-12-15 20:49:16,666 INFO training.eval_llm: easy-clean seed 902: score 0.967 improvement +0.773 invalid 0
+2026-12-15 20:49:23,951 INFO training.eval_llm: easy-clean seed 903: score 0.958 improvement +0.709 invalid 0
+2026-12-15 20:49:31,310 INFO training.eval_llm: easy-clean seed 904: score 0.971 improvement +0.800 invalid 0
+2026-12-15 20:49:38,383 INFO training.eval_llm: easy-clean seed 905: score 0.969 improvement +0.787 invalid 0
+2026-12-15 20:49:44,026 INFO training.eval_llm: easy-clean seed 906: score 0.971 improvement +0.802 invalid 0
+2026-12-15 20:49:49,459 INFO training.eval_llm: easy-clean seed 907: score 0.973 improvement +0.814 invalid 0
+2026-12-15 20:49:55,090 INFO training.eval_llm: easy-clean seed 908: score 0.962 improvement +0.740 invalid 0
+2026-12-15 20:50:00,814 INFO training.eval_llm: easy-clean seed 909: score 0.972 improvement +0.806 invalid 0
+2026-12-15 20:50:06,346 INFO training.eval_llm: easy-clean seed 910: score 0.962 improvement +0.738 invalid 0
+2026-12-15 20:50:13,556 INFO training.eval_llm: easy-clean seed 911: score 0.971 improvement +0.800 invalid 0
+2026-12-15 20:50:20,528 INFO training.eval_llm: easy-clean seed 912: score 0.967 improvement +0.773 invalid 0
+2026-12-15 20:50:27,607 INFO training.eval_llm: easy-clean seed 913: score 0.967 improvement +0.773 invalid 0
+2026-12-15 20:50:34,539 INFO training.eval_llm: easy-clean seed 914: score 0.964 improvement +0.751 invalid 0
+2026-12-15 20:50:40,641 INFO training.eval_llm: easy-clean seed 915: score 0.961 improvement +0.731 invalid 0
+2026-12-15 20:50:46,492 INFO training.eval_llm: easy-clean seed 916: score 0.959 improvement +0.717 invalid 0
+2026-12-15 20:50:52,357 INFO training.eval_llm: easy-clean seed 917: score 0.965 improvement +0.759 invalid 0
+2026-12-15 20:50:58,147 INFO training.eval_llm: easy-clean seed 918: score 0.963 improvement +0.747 invalid 0
+2026-12-15 20:51:03,893 INFO training.eval_llm: easy-clean seed 919: score 0.966 improvement +0.769 invalid 0
+2026-12-15 20:51:13,873 INFO training.eval_llm: medium-clean seed 900: score 0.968 improvement +0.843 invalid 0
+2026-12-15 20:51:24,277 INFO training.eval_llm: medium-clean seed 901: score 0.961 improvement +0.809 invalid 0
+2026-12-15 20:51:34,906 INFO training.eval_llm: medium-clean seed 902: score 0.958 improvement +0.794 invalid 0
+2026-12-15 20:51:43,723 INFO training.eval_llm: medium-clean seed 903: score 0.964 improvement +0.823 invalid 0
+2026-12-15 20:51:52,030 INFO training.eval_llm: medium-clean seed 904: score 0.963 improvement +0.819 invalid 0
+2026-12-15 20:52:00,411 INFO training.eval_llm: medium-clean seed 905: score 0.961 improvement +0.812 invalid 0
+2026-12-15 20:52:09,111 INFO training.eval_llm: medium-clean seed 906: score 0.956 improvement +0.785 invalid 0
+2026-12-15 20:52:19,389 INFO training.eval_llm: medium-clean seed 907: score 0.961 improvement +0.810 invalid 0
+2026-12-15 20:52:29,654 INFO training.eval_llm: medium-clean seed 908: score 0.961 improvement +0.811 invalid 0
+2026-12-15 20:52:39,526 INFO training.eval_llm: medium-clean seed 909: score 0.962 improvement +0.812 invalid 0
+2026-12-15 20:52:47,774 INFO training.eval_llm: medium-clean seed 910: score 0.956 improvement +0.783 invalid 0
+2026-12-15 20:52:56,122 INFO training.eval_llm: medium-clean seed 911: score 0.957 improvement +0.791 invalid 0
+2026-12-15 20:53:04,421 INFO training.eval_llm: medium-clean seed 912: score 0.952 improvement +0.764 invalid 0
+2026-12-15 20:53:14,297 INFO training.eval_llm: medium-clean seed 913: score 0.956 improvement +0.787 invalid 0
+2026-12-15 20:53:24,602 INFO training.eval_llm: medium-clean seed 914: score 0.962 improvement +0.814 invalid 0
+2026-12-15 20:53:35,036 INFO training.eval_llm: medium-clean seed 915: score 0.958 improvement +0.796 invalid 0
+2026-12-15 20:53:43,585 INFO training.eval_llm: medium-clean seed 916: score 0.967 improvement +0.838 invalid 0
+2026-12-15 20:53:51,740 INFO training.eval_llm: medium-clean seed 917: score 0.959 improvement +0.800 invalid 0
+2026-12-15 20:53:59,836 INFO training.eval_llm: medium-clean seed 918: score 0.962 improvement +0.817 invalid 0
+2026-12-15 20:54:08,543 INFO training.eval_llm: medium-clean seed 919: score 0.962 improvement +0.814 invalid 0
+2026-12-15 20:54:38,789 INFO training.eval_llm: hard-clean seed 900: score 0.967 improvement +0.917 invalid 0
+2026-12-15 20:55:02,593 INFO training.eval_llm: hard-clean seed 901: score 0.968 improvement +0.918 invalid 0
+2026-12-15 20:55:31,351 INFO training.eval_llm: hard-clean seed 902: score 0.965 improvement +0.911 invalid 0
+2026-12-15 20:55:57,005 INFO training.eval_llm: hard-clean seed 903: score 0.973 improvement +0.930 invalid 0
+2026-12-15 20:56:24,156 INFO training.eval_llm: hard-clean seed 904: score 0.969 improvement +0.922 invalid 0
+2026-12-15 20:56:49,915 INFO training.eval_llm: hard-clean seed 905: score 0.967 improvement +0.917 invalid 0
+2026-12-15 20:57:16,136 INFO training.eval_llm: hard-clean seed 906: score 0.966 improvement +0.914 invalid 0
+2026-12-15 20:57:44,490 INFO training.eval_llm: hard-clean seed 907: score 0.966 improvement +0.914 invalid 0
+2026-12-15 20:58:09,991 INFO training.eval_llm: hard-clean seed 908: score 0.970 improvement +0.923 invalid 0
+2026-12-15 20:58:39,881 INFO training.eval_llm: hard-clean seed 909: score 0.971 improvement +0.927 invalid 0
+2026-12-15 20:59:03,723 INFO training.eval_llm: hard-clean seed 910: score 0.971 improvement +0.926 invalid 0
+2026-12-15 20:59:33,075 INFO training.eval_llm: hard-clean seed 911: score 0.969 improvement +0.922 invalid 0
+2026-12-15 20:59:58,656 INFO training.eval_llm: hard-clean seed 912: score 0.968 improvement +0.917 invalid 0
+2026-12-15 21:00:27,446 INFO training.eval_llm: hard-clean seed 913: score 0.967 improvement +0.916 invalid 0
+2026-12-15 21:00:53,261 INFO training.eval_llm: hard-clean seed 914: score 0.971 improvement +0.927 invalid 0
+2026-12-15 21:01:19,622 INFO training.eval_llm: hard-clean seed 915: score 0.967 improvement +0.915 invalid 0
+2026-12-15 21:01:46,804 INFO training.eval_llm: hard-clean seed 916: score 0.971 improvement +0.926 invalid 0
+2026-12-15 21:02:11,984 INFO training.eval_llm: hard-clean seed 917: score 0.966 improvement +0.913 invalid 0
+2026-12-15 21:02:40,579 INFO training.eval_llm: hard-clean seed 918: score 0.970 improvement +0.922 invalid 0
+2026-12-15 21:03:04,804 INFO training.eval_llm: hard-clean seed 919: score 0.964 improvement +0.907 invalid 0
+2026-12-15 21:03:05,451 INFO training.eval_llm: 
+# LLM agent evaluation: q7b-sft-fresh
+
+Base `Qwen/Qwen2.5-7B-Instruct`, adapter `training/runs/sft/q7b-sft/adapter`; seeds [900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks | correct cells corrupted | correct cells lost |
+|---|---|---|---|---|---|---|
+| easy-clean | 0.966 ± 0.005 | +0.769 | 0.0% | 0 | 0.0% | 0.0% |
+| medium-clean | 0.960 ± 0.004 | +0.806 | 0.0% | 0 | 0.0% | 0.0% |
+| hard-clean | 0.968 ± 0.002 | +0.919 | 0.0% | 0 | 0.0% | 0.0% |

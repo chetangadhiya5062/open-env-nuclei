@@ -15,6 +15,8 @@ import pandas as pd
 
 CITIES = ["New York", "Los Angeles", "Chicago", "Houston", "Phoenix", "Seattle", "Boston", "Denver"]
 PLACEHOLDERS = ["N/A", "-", "?", "null", ""]
+# seed of the fixed data-generating "world" (category effects shared by every sample, whatever its row seed)
+WORLD_SEED = 20260101
 DATE_FMTS = ["%Y-%m-%d", "%d/%m/%Y", "%b %d, %Y", "%Y/%m/%d", "%d %b %Y"]
 
 
@@ -119,8 +121,12 @@ def housing(n_rows: int = 2000, seed: int = 0) -> pd.DataFrame:
     sqft = rng.lognormal(7.3, 0.35, n)
     beds = np.clip(np.round(sqft / 600 + rng.normal(0, 0.7, n)), 1, 7)
     age = rng.integers(0, 100, n)
-    hood = rng.choice([f"district_{i:02d}" for i in range(40)], n)
-    hood_effect = {h: e for h, e in zip(sorted(set(hood)), rng.normal(0, 0.25, 40), strict=False)}
+    districts = [f"district_{i:02d}" for i in range(40)]
+    hood = rng.choice(districts, n)
+    # the neighbourhood price effects belong to the "world", not to one sample: drawn from a fixed seed so that a
+    # train file and a holdout file made with different seeds share them (otherwise a model that learns them on
+    # train is wrong on holdout by construction)
+    hood_effect = dict(zip(districts, np.random.default_rng(WORLD_SEED).normal(0, 0.25, 40), strict=True))
     lot = sqft * rng.uniform(1.2, 4.0, n)
     built = pd.Series(pd.to_datetime("2025-01-01") - pd.to_timedelta(age * 365, unit="D"))
     price = np.exp(
@@ -153,8 +159,9 @@ def transactions(n_rows: int = 5000, seed: int = 0) -> pd.DataFrame:
     n = n_rows
     ts = pd.Timestamp("2025-01-01") + pd.to_timedelta(rng.integers(0, 180 * 24 * 3600, n), unit="s")
     merchants = [f"m_{i:04d}" for i in range(600)]
-    merchant = rng.choice(merchants, n, p=np.random.default_rng(seed + 1).dirichlet(np.ones(600) * 0.3))
-    risky = set(rng.choice(merchants, 30, replace=False))
+    world = np.random.default_rng(WORLD_SEED + 1)  # merchant popularity and the risky set are fixed across samples
+    merchant = rng.choice(merchants, n, p=world.dirichlet(np.ones(600) * 0.3))
+    risky = set(world.choice(merchants, 30, replace=False))
     amount = rng.lognormal(3.5, 1.1, n)
     hour = pd.DatetimeIndex(ts).hour.to_numpy()
     country = rng.choice(["US", "us", "GB", "IN", "DE", "BR"], n, p=[0.5, 0.1, 0.15, 0.1, 0.1, 0.05])

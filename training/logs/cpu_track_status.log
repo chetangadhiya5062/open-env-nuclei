@@ -1,0 +1,16 @@
+2026-12-01 14:42:17 START 10_tune_ppo: ./.venv/Scripts/python.exe -m training.tune_ppo --run-name search1 --set base_overrides.n_envs=16 base_overrides.device=cpu n_trials=37
+2026-12-01 18:50:21 END   10_tune_ppo rc=0
+PPO best args: ppo.learning_rate=0.0005903659988969448 ppo.n_steps=128 ppo.batch_size=64 ppo.n_epochs=4 ppo.gamma=0.995 ppo.gae_lambda=0.9556137155919165 ppo.clip_range=0.1 ppo.ent_coef=0.0006136641041045249 ppo.net_arch=[128,128]
+2026-12-01 18:50:21 START 11_train_ppo_final: ./.venv/Scripts/python.exe -m training.train_ppo --run-name final --set device=cpu n_envs=16 total_timesteps=2000000 ppo.learning_rate=0.0005903659988969448 ppo.n_steps=128 ppo.batch_size=64 ppo.n_epochs=4 ppo.gamma=0.995 ppo.gae_lambda=0.9556137155919165 ppo.clip_range=0.1 ppo.ent_coef=0.0006136641041045249 ppo.net_arch=[128,128]
+2026-12-01 20:01:12 END   11_train_ppo_final rc=0
+2026-12-01 20:01:12 START 12_train_ppo_default: ./.venv/Scripts/python.exe -m training.train_ppo --run-name default --set device=cpu n_envs=16 total_timesteps=2000000
+2026-12-01 21:07:02 END   12_train_ppo_default rc=0
+2026-12-01 21:07:02 START 13_eval_ppo_final: ./.venv/Scripts/python.exe -m training.evaluate_ppo --model training/runs/ppo/final/ppo_policy.npz
+2026-12-01 21:07:09 END   13_eval_ppo_final rc=0
+2026-12-01 21:07:09 START 14_eval_ppo_default: ./.venv/Scripts/python.exe -m training.evaluate_ppo --model training/runs/ppo/default/ppo_policy.npz
+2026-12-01 21:07:15 END   14_eval_ppo_default rc=0
+2026-12-01 21:07:15 START 15_fe_benchmark: ./.venv/Scripts/python.exe -m training.fe_benchmark --run-name v1
+2026-12-01 21:29:28 END   15_fe_benchmark rc=0
+2026-12-01 21:29:28 START 16_fe_benchmark_tuned: ./.venv/Scripts/python.exe -m training.fe_benchmark --run-name v1-tuned --set tune.enabled=true
+2026-12-02 00:15:11 END   16_fe_benchmark_tuned rc=0
+2026-12-02 00:15:11 CPU TRACK DONE

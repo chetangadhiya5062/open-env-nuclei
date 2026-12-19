@@ -1,0 +1,102 @@
+2026-12-10 20:16:03,714 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+W1210 20:16:05.049000 21320 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   3%|▎         | 9/338 [00:00<00:04, 81.44it/s]Loading weights:   5%|▌         | 18/338 [00:00<00:04, 69.84it/s]Loading weights:   9%|▉         | 31/338 [00:00<00:03, 93.02it/s]Loading weights:  12%|█▏        | 41/338 [00:00<00:03, 75.38it/s]Loading weights:  15%|█▌        | 51/338 [00:00<00:04, 68.43it/s]Loading weights:  20%|█▉        | 67/338 [00:00<00:03, 84.30it/s]Loading weights:  23%|██▎       | 79/338 [00:00<00:03, 83.05it/s]Loading weights:  26%|██▌       | 88/338 [00:01<00:03, 82.39it/s]Loading weights:  29%|██▉       | 99/338 [00:01<00:02, 85.17it/s]Loading weights:  35%|███▌      | 119/338 [00:01<00:02, 106.17it/s]Loading weights:  42%|████▏     | 141/338 [00:01<00:01, 123.00it/s]Loading weights:  46%|████▌     | 156/338 [00:01<00:01, 117.50it/s]Loading weights:  50%|████▉     | 168/338 [00:01<00:01, 94.14it/s] Loading weights: 100%|██████████| 338/338 [00:01<00:00, 182.11it/s]
+W1210 20:16:08.665000 21320 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-10 20:16:15,749 INFO training.eval_llm: easy-clean seed 900: score 0.973 improvement +0.812 invalid 0
+2026-12-10 20:16:19,288 INFO training.eval_llm: easy-clean seed 901: score 0.960 improvement +0.724 invalid 0
+2026-12-10 20:16:22,710 INFO training.eval_llm: easy-clean seed 902: score 0.968 improvement +0.781 invalid 0
+2026-12-10 20:16:26,121 INFO training.eval_llm: easy-clean seed 903: score 0.956 improvement +0.699 invalid 0
+2026-12-10 20:16:29,722 INFO training.eval_llm: easy-clean seed 904: score 0.969 improvement +0.787 invalid 0
+2026-12-10 20:16:32,854 INFO training.eval_llm: easy-clean seed 905: score 0.967 improvement +0.771 invalid 0
+2026-12-10 20:16:35,784 INFO training.eval_llm: easy-clean seed 906: score 0.964 improvement +0.752 invalid 0
+2026-12-10 20:16:38,681 INFO training.eval_llm: easy-clean seed 907: score 0.970 improvement +0.796 invalid 0
+2026-12-10 20:16:41,502 INFO training.eval_llm: easy-clean seed 908: score 0.956 improvement +0.700 invalid 0
+2026-12-10 20:16:44,295 INFO training.eval_llm: easy-clean seed 909: score 0.968 improvement +0.779 invalid 0
+2026-12-10 20:16:47,027 INFO training.eval_llm: easy-clean seed 910: score 0.958 improvement +0.712 invalid 0
+2026-12-10 20:16:49,847 INFO training.eval_llm: easy-clean seed 911: score 0.964 improvement +0.752 invalid 0
+2026-12-10 20:16:52,522 INFO training.eval_llm: easy-clean seed 912: score 0.960 improvement +0.729 invalid 0
+2026-12-10 20:16:55,350 INFO training.eval_llm: easy-clean seed 913: score 0.967 improvement +0.777 invalid 0
+2026-12-10 20:16:57,990 INFO training.eval_llm: easy-clean seed 914: score 0.967 improvement +0.771 invalid 0
+2026-12-10 20:17:00,671 INFO training.eval_llm: easy-clean seed 915: score 0.955 improvement +0.690 invalid 0
+2026-12-10 20:17:03,550 INFO training.eval_llm: easy-clean seed 916: score 0.958 improvement +0.712 invalid 0
+2026-12-10 20:17:06,527 INFO training.eval_llm: easy-clean seed 917: score 0.965 improvement +0.762 invalid 0
+2026-12-10 20:17:09,307 INFO training.eval_llm: easy-clean seed 918: score 0.964 improvement +0.750 invalid 0
+2026-12-10 20:17:12,122 INFO training.eval_llm: easy-clean seed 919: score 0.964 improvement +0.754 invalid 0
+2026-12-10 20:17:16,475 INFO training.eval_llm: medium-clean seed 900: score 0.964 improvement +0.824 invalid 0
+2026-12-10 20:17:20,836 INFO training.eval_llm: medium-clean seed 901: score 0.956 improvement +0.786 invalid 0
+2026-12-10 20:17:25,428 INFO training.eval_llm: medium-clean seed 902: score 0.957 improvement +0.790 invalid 0
+2026-12-10 20:17:29,838 INFO training.eval_llm: medium-clean seed 903: score 0.964 improvement +0.826 invalid 0
+2026-12-10 20:17:34,165 INFO training.eval_llm: medium-clean seed 904: score 0.961 improvement +0.807 invalid 0
+2026-12-10 20:17:38,801 INFO training.eval_llm: medium-clean seed 905: score 0.960 improvement +0.803 invalid 0
+2026-12-10 20:17:43,350 INFO training.eval_llm: medium-clean seed 906: score 0.952 improvement +0.766 invalid 0
+2026-12-10 20:17:47,757 INFO training.eval_llm: medium-clean seed 907: score 0.957 improvement +0.788 invalid 0
+2026-12-10 20:17:52,460 INFO training.eval_llm: medium-clean seed 908: score 0.961 improvement +0.810 invalid 0
+2026-12-10 20:17:57,166 INFO training.eval_llm: medium-clean seed 909: score 0.956 improvement +0.786 invalid 0
+2026-12-10 20:18:01,575 INFO training.eval_llm: medium-clean seed 910: score 0.952 improvement +0.765 invalid 0
+2026-12-10 20:18:06,845 INFO training.eval_llm: medium-clean seed 911: score 0.956 improvement +0.783 invalid 0
+2026-12-10 20:18:12,408 INFO training.eval_llm: medium-clean seed 912: score 0.950 improvement +0.755 invalid 0
+2026-12-10 20:18:17,833 INFO training.eval_llm: medium-clean seed 913: score 0.953 improvement +0.770 invalid 0
+2026-12-10 20:18:23,122 INFO training.eval_llm: medium-clean seed 914: score 0.961 improvement +0.807 invalid 0
+2026-12-10 20:18:28,633 INFO training.eval_llm: medium-clean seed 915: score 0.953 improvement +0.768 invalid 0
+2026-12-10 20:18:33,496 INFO training.eval_llm: medium-clean seed 916: score 0.965 improvement +0.827 invalid 0
+2026-12-10 20:18:37,760 INFO training.eval_llm: medium-clean seed 917: score 0.956 improvement +0.784 invalid 0
+2026-12-10 20:18:42,135 INFO training.eval_llm: medium-clean seed 918: score 0.958 improvement +0.794 invalid 0
+2026-12-10 20:18:46,369 INFO training.eval_llm: medium-clean seed 919: score 0.956 improvement +0.786 invalid 0
+2026-12-10 20:18:51,941 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:18:52,939 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:18:53,990 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:18:53,990 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-10 20:19:43,067 INFO training.eval_llm: hard-clean seed 900: score 0.699 improvement +0.233 invalid 2
+2026-12-10 20:20:40,594 INFO training.eval_llm: hard-clean seed 901: score 0.711 improvement +0.261 invalid 1
+2026-12-10 20:20:57,371 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:20:58,399 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:20:59,431 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:20:59,431 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-10 20:21:37,447 INFO training.eval_llm: hard-clean seed 902: score 0.713 improvement +0.268 invalid 2
+2026-12-10 20:21:59,490 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:22:00,486 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:22:01,462 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:22:01,462 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-10 20:22:35,432 INFO training.eval_llm: hard-clean seed 903: score 0.713 improvement +0.268 invalid 2
+2026-12-10 20:23:31,063 INFO training.eval_llm: hard-clean seed 904: score 0.711 improvement +0.261 invalid 1
+2026-12-10 20:24:28,870 INFO training.eval_llm: hard-clean seed 905: score 0.723 improvement +0.294 invalid 2
+2026-12-10 20:25:22,186 INFO training.eval_llm: hard-clean seed 906: score 0.712 improvement +0.266 invalid 1
+2026-12-10 20:26:03,677 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:26:04,975 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:26:06,188 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:26:06,188 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-10 20:26:19,658 INFO training.eval_llm: hard-clean seed 907: score 0.712 improvement +0.266 invalid 2
+2026-12-10 20:27:09,905 INFO training.eval_llm: hard-clean seed 908: score 0.730 improvement +0.312 invalid 3
+2026-12-10 20:28:03,940 INFO training.eval_llm: hard-clean seed 909: score 0.702 improvement +0.240 invalid 0
+2026-12-10 20:29:01,230 INFO training.eval_llm: hard-clean seed 910: score 0.711 improvement +0.264 invalid 1
+2026-12-10 20:29:44,826 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:29:45,950 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:29:47,304 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:29:47,304 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-10 20:29:59,399 INFO training.eval_llm: hard-clean seed 911: score 0.726 improvement +0.301 invalid 3
+2026-12-10 20:30:55,119 INFO training.eval_llm: hard-clean seed 912: score 0.712 improvement +0.266 invalid 1
+2026-12-10 20:31:50,829 INFO training.eval_llm: hard-clean seed 913: score 0.715 improvement +0.274 invalid 1
+2026-12-10 20:32:45,963 INFO training.eval_llm: hard-clean seed 914: score 0.711 improvement +0.261 invalid 1
+2026-12-10 20:33:40,932 INFO training.eval_llm: hard-clean seed 915: score 0.716 improvement +0.276 invalid 1
+2026-12-10 20:34:34,314 INFO training.eval_llm: hard-clean seed 916: score 0.726 improvement +0.301 invalid 2
+2026-12-10 20:34:40,439 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-10 20:34:42,016 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-10 20:34:43,727 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('pattern',))
+2026-12-10 20:34:43,727 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (unexpected fields: Extra inputs are not permitted (('pattern',)))
+2026-12-10 20:35:19,769 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:35:21,142 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:35:22,372 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"action_type":"fill_missing","column_name":C,"strategy":"mean|median|mode|constant","value":V (constant only)}
+2026-12-10 20:35:22,372 WARNING agents.llm_agent: LLM fallback #2: sending an invalid action (invalid fill_missing action (fill_missing.strategy: Input should be 'mean', 'median', 'mode' or 'constant'). Usage: {"ac)
+2026-12-10 20:35:36,180 INFO training.eval_llm: hard-clean seed 917: score 0.720 improvement +0.285 invalid 4
+2026-12-10 20:36:34,425 INFO training.eval_llm: hard-clean seed 918: score 0.713 improvement +0.268 invalid 1
+2026-12-10 20:37:27,128 INFO training.eval_llm: hard-clean seed 919: score 0.712 improvement +0.266 invalid 1
+2026-12-10 20:37:28,132 INFO training.eval_llm: 
+# LLM agent evaluation: q15-grpo-base-long-fresh
+
+Base `Qwen/Qwen2.5-1.5B-Instruct`, adapter `training/runs/grpo/q15-grpo-base-long/adapter`; seeds [900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks | correct cells corrupted | correct cells lost |
+|---|---|---|---|---|---|---|
+| easy-clean | 0.964 ± 0.005 | +0.751 | 0.0% | 0 | 0.0% | 0.0% |
+| medium-clean | 0.957 ± 0.004 | +0.791 | 0.0% | 0 | 0.0% | 0.0% |
+| hard-clean | 0.715 ± 0.007 | +0.272 | 3.6% | 7 | 0.0% | 0.0% |

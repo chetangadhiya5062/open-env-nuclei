@@ -110,6 +110,12 @@ def run_dir(kind: str, name: Optional[str] = None) -> Path:
     return d
 
 
+def newest_checkpoint(out: Path) -> Optional[str]:
+    """Newest ``checkpoints/checkpoint-N`` of a run, to continue it after a crash, power cut or a stopped cloud machine."""
+    ckpts = sorted((out / "checkpoints").glob("checkpoint-*"), key=lambda p: int(p.name.split("-")[1]))
+    return str(ckpts[-1]) if ckpts else None
+
+
 def environment_info() -> Dict[str, Any]:
     info: Dict[str, Any] = {"python": platform.python_version(), "platform": platform.platform()}
     try:

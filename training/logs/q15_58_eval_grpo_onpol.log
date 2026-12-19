@@ -1,0 +1,87 @@
+2026-12-06 04:40:12,860 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+W1206 04:40:14.129000 15012 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   1%|          | 3/338 [00:00<00:12, 26.95it/s]Loading weights:   4%|▍         | 15/338 [00:00<00:04, 74.32it/s]Loading weights:   8%|▊         | 28/338 [00:00<00:03, 94.76it/s]Loading weights:  11%|█         | 38/338 [00:00<00:04, 61.18it/s]Loading weights:  16%|█▌        | 54/338 [00:00<00:03, 79.35it/s]Loading weights:  20%|█▉        | 67/338 [00:00<00:02, 91.36it/s]Loading weights:  23%|██▎       | 78/338 [00:01<00:03, 70.59it/s]Loading weights:  26%|██▋       | 89/338 [00:01<00:03, 72.58it/s]Loading weights:  29%|██▉       | 98/338 [00:01<00:03, 72.11it/s]Loading weights:  33%|███▎      | 110/338 [00:01<00:03, 72.14it/s]Loading weights:  36%|███▋      | 123/338 [00:01<00:03, 69.67it/s]Loading weights:  39%|███▉      | 132/338 [00:01<00:02, 69.87it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 183.66it/s]
+W1206 04:40:17.527000 15012 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-06 04:40:25,152 INFO training.eval_llm: easy-clean seed 0: score 0.959 improvement +0.716 invalid 0
+2026-12-06 04:40:29,606 INFO training.eval_llm: easy-clean seed 1: score 0.962 improvement +0.737 invalid 0
+2026-12-06 04:40:33,202 INFO training.eval_llm: easy-clean seed 2: score 0.956 improvement +0.695 invalid 0
+2026-12-06 04:40:36,758 INFO training.eval_llm: easy-clean seed 3: score 0.957 improvement +0.707 invalid 0
+2026-12-06 04:40:40,183 INFO training.eval_llm: easy-clean seed 4: score 0.957 improvement +0.708 invalid 0
+2026-12-06 04:40:43,648 INFO training.eval_llm: easy-clean seed 5: score 0.966 improvement +0.763 invalid 0
+2026-12-06 04:40:47,213 INFO training.eval_llm: easy-clean seed 6: score 0.950 improvement +0.659 invalid 0
+2026-12-06 04:40:50,476 INFO training.eval_llm: easy-clean seed 7: score 0.954 improvement +0.682 invalid 0
+2026-12-06 04:40:53,900 INFO training.eval_llm: easy-clean seed 8: score 0.957 improvement +0.705 invalid 0
+2026-12-06 04:40:57,363 INFO training.eval_llm: easy-clean seed 9: score 0.956 improvement +0.697 invalid 0
+2026-12-06 04:41:02,737 INFO training.eval_llm: medium-clean seed 0: score 0.950 improvement +0.756 invalid 0
+2026-12-06 04:41:08,635 INFO training.eval_llm: medium-clean seed 1: score 0.953 improvement +0.771 invalid 0
+2026-12-06 04:41:14,875 INFO training.eval_llm: medium-clean seed 2: score 0.952 improvement +0.764 invalid 0
+2026-12-06 04:41:21,268 INFO training.eval_llm: medium-clean seed 3: score 0.948 improvement +0.747 invalid 0
+2026-12-06 04:41:27,427 INFO training.eval_llm: medium-clean seed 4: score 0.953 improvement +0.770 invalid 0
+2026-12-06 04:41:33,240 INFO training.eval_llm: medium-clean seed 5: score 0.950 improvement +0.757 invalid 0
+2026-12-06 04:41:38,802 INFO training.eval_llm: medium-clean seed 6: score 0.957 improvement +0.791 invalid 0
+2026-12-06 04:41:44,400 INFO training.eval_llm: medium-clean seed 7: score 0.949 improvement +0.750 invalid 0
+2026-12-06 04:41:49,683 INFO training.eval_llm: medium-clean seed 8: score 0.952 improvement +0.764 invalid 0
+2026-12-06 04:41:55,005 INFO training.eval_llm: medium-clean seed 9: score 0.954 improvement +0.773 invalid 0
+2026-12-06 04:42:31,508 INFO training.eval_llm: hard-clean seed 0: score 0.640 improvement +0.082 invalid 0
+2026-12-06 04:42:39,296 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:42:41,538 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:42:42,861 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:43:09,925 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'clean_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:43:10,695 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unknown action_type 'clean_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:43:12,864 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'clean_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:43:13,682 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unknown action_type 'clean_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:43:18,246 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'clean_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:43:19,067 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unknown action_type 'clean_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:43:20,858 INFO training.eval_llm: hard-clean seed 1: score 0.593 improvement -0.038 invalid 1
+2026-12-06 04:43:29,823 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:43:31,381 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:44:12,892 INFO training.eval_llm: hard-clean seed 2: score 0.725 improvement +0.299 invalid 1
+2026-12-06 04:44:20,296 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:44:33,522 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:44:35,077 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:44:51,352 INFO training.eval_llm: hard-clean seed 3: score 0.768 improvement +0.407 invalid 1
+2026-12-06 04:45:29,427 INFO training.eval_llm: hard-clean seed 4: score 0.734 improvement +0.321 invalid 0
+2026-12-06 04:45:47,283 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:45:48,008 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('columns',))
+2026-12-06 04:45:51,172 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values_to_replace',))
+2026-12-06 04:45:51,837 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('columns',))
+2026-12-06 04:45:55,584 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:45:57,052 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:45:58,348 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:45:58,348 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (unexpected fields: Extra inputs are not permitted (('bad_values',)))
+2026-12-06 04:46:33,527 INFO training.eval_llm: hard-clean seed 5: score 0.646 improvement +0.097 invalid 2
+2026-12-06 04:47:07,197 INFO training.eval_llm: hard-clean seed 6: score 0.716 improvement +0.275 invalid 0
+2026-12-06 04:47:45,811 INFO training.eval_llm: hard-clean seed 7: score 0.693 improvement +0.216 invalid 1
+2026-12-06 04:47:52,663 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:47:54,945 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:47:56,421 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unknown action_type 'fix_whitespace'; valid types: fill_missing, drop_duplicates, standardize_categories, cast_type, strip_whitespace, fix_dates, clip_outliers, drop_rows_with_missing, finish
+2026-12-06 04:48:25,343 INFO training.eval_llm: hard-clean seed 8: score 0.684 improvement +0.194 invalid 0
+2026-12-06 04:48:40,290 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:48:49,549 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:48:51,388 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:48:53,407 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:48:53,407 WARNING agents.llm_agent: LLM fallback #1: sending an invalid action (unexpected fields: Extra inputs are not permitted (('bad_values',)))
+2026-12-06 04:48:57,708 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:48:59,689 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:49:01,622 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:49:01,622 WARNING agents.llm_agent: LLM fallback #2: sending an invalid action (unexpected fields: Extra inputs are not permitted (('bad_values',)))
+2026-12-06 04:49:09,291 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:49:11,727 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:49:14,259 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:49:14,259 WARNING agents.llm_agent: LLM fallback #3: sending an invalid action (unexpected fields: Extra inputs are not permitted (('bad_values',)))
+2026-12-06 04:49:18,379 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:49:21,161 WARNING agents.llm_agent: invalid LLM reply (attempt 2/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:49:24,113 WARNING agents.llm_agent: invalid LLM reply (attempt 3/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:49:24,113 WARNING agents.llm_agent: LLM fallback #4: sending an invalid action (unexpected fields: Extra inputs are not permitted (('bad_values',)))
+2026-12-06 04:49:32,885 WARNING agents.llm_agent: invalid LLM reply (attempt 1/3): unexpected fields: Extra inputs are not permitted (('bad_values',))
+2026-12-06 04:49:36,782 INFO training.eval_llm: hard-clean seed 9: score 0.632 improvement +0.062 invalid 4
+2026-12-06 04:49:37,596 INFO training.eval_llm: 
+# LLM agent evaluation: q15-grpo-onpol
+
+Base `Qwen/Qwen2.5-1.5B-Instruct`, adapter `training/runs/grpo/q15-grpo-onpol/adapter`; seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks |
+|---|---|---|---|---|
+| easy-clean | 0.957 ± 0.004 | +0.707 | 0.0% | 0 |
+| medium-clean | 0.952 ± 0.002 | +0.764 | 0.0% | 0 |
+| hard-clean | 0.683 ± 0.052 | +0.191 | 2.3% | 5 |

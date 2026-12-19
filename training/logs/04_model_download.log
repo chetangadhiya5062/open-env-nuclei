@@ -1,0 +1,126 @@
+Fetching 7 files:   0%|          | 0/7 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Error while downloading from https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/model.safetensors: The read operation timed out
+Trying to resume download...
+Error while downloading from https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct/resolve/989aa7980e4cf806f80c7fef2b1adb7bc71aa306/model.safetensors: The read operation timed out
+Trying to resume download...
+D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in D:\Chetan_Gadhiya-Nuclei\hf_cache\hub\models--Qwen--Qwen2.5-1.5B-Instruct. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Fetching 7 files: 100%|██████████| 7/7 [04:06<00:00, 35.24s/it]Fetching 7 files: 100%|██████████| 7/7 [04:06<00:00, 35.24s/it]
+D:\Chetan_Gadhiya-Nuclei\hf_cache\hub\models--Qwen--Qwen2.5-1.5B-Instruct\snapshots\989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in D:\Chetan_Gadhiya-Nuclei\hf_cache\hub\models--Qwen--Qwen2.5-7B-Instruct. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Fetching 11 files:   9%|▉         | 1/11 [00:00<00:03,  2.70it/s]Fetching 11 files:  18%|█▊        | 2/11 [00:00<00:02,  4.05it/s]Fetching 11 files:  27%|██▋       | 3/11 [00:00<00:01,  4.40it/s]Fetching 11 files:  36%|███▋      | 4/11 [00:00<00:01,  4.50it/s]Fetching 11 files:  45%|████▌     | 5/11 [00:01<00:01,  4.78it/s]Fetching 11 files:  64%|██████▎   | 7/11 [00:01<00:00,  6.36it/s]Error while downloading from https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/resolve/a09a35458c702b33eeacc393d103063234e8bc28/model-00003-of-00004.safetensors: The read operation timed out
+Trying to resume download...
+Error while downloading from https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/resolve/a09a35458c702b33eeacc393d103063234e8bc28/model-00003-of-00004.safetensors: The read operation timed out
+Trying to resume download...
+Error while downloading from https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/resolve/a09a35458c702b33eeacc393d103063234e8bc28/model-00003-of-00004.safetensors: The read operation timed out
+Trying to resume download...
+Fetching 11 files:  64%|██████▎   | 7/11 [08:01<04:35, 68.84s/it]
+Traceback (most recent call last):
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpcore2\_exceptions.py", line 12, in map_exceptions
+    yield
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpcore2\_backends\sync.py", line 128, in read
+    return self._sock.recv(max_bytes)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\ssl.py", line 1232, in recv
+    return self.read(buflen)
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\ssl.py", line 1105, in read
+    return self._sslobj.read(len)
+           ^^^^^^^^^^^^^^^^^^^^^^
+ssl.SSLWantReadError: The operation did not complete (read) (_ssl.c:2580)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpx2\_transports\default.py", line 95, in map_httpcore_exceptions
+    yield
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpx2\_transports\default.py", line 121, in __iter__
+    yield from self._httpcore_stream
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpcore2\_sync\http11.py", line 317, in __iter__
+    raise exc
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpcore2\_sync\http11.py", line 309, in __iter__
+    for chunk in iterator:
+                 ^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpcore2\_sync\http11.py", line 194, in _receive_response_body
+    event = self._receive_event(timeout=timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpcore2\_sync\http11.py", line 206, in _receive_event
+    data = self._network_stream.read(self.READ_NUM_BYTES, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpcore2\_backends\sync.py", line 126, in read
+    with map_exceptions(exc_map):
+         ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpcore2\_exceptions.py", line 16, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore2.ReadError: The operation did not complete (read) (_ssl.c:2580)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "<string>", line 4, in <module>
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\utils\_http.py", line 277, in _inner
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 545, in snapshot_download
+    hf_thread_map(
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\utils\tqdm.py", line 441, in hf_thread_map
+    results[future_to_index[future]] = future.result()
+                                       ^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\_snapshot_download.py", line 525, in _inner_hf_hub_download
+    hf_hub_download(  # type: ignore
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\utils\_http.py", line 277, in _inner
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 1048, in hf_hub_download
+    return _hf_hub_download_to_cache_dir(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 1286, in _hf_hub_download_to_cache_dir
+    _download_to_tmp_and_move(
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 2050, in _download_to_tmp_and_move
+    http_get(
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\utils\_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\file_download.py", line 460, in http_get
+    for chunk in response.iter_bytes(chunk_size=constants.DOWNLOAD_CHUNK_SIZE):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpx2\_models.py", line 905, in iter_bytes
+    for raw_bytes in self.iter_raw():
+                     ^^^^^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpx2\_models.py", line 960, in iter_raw
+    for raw_stream_bytes in self.stream:
+                            ^^^^^^^^^^^
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpx2\_client.py", line 138, in __iter__
+    yield from self._stream
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpx2\_transports\default.py", line 120, in __iter__
+    with map_httpcore_exceptions():
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.12_3.12.2800.0_x64__qbz5n2kfra8p0\Lib\contextlib.py", line 158, in __exit__
+    self.gen.throw(value)
+  File "D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\httpx2\_transports\default.py", line 112, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx2.ReadError: The operation did not complete (read) (_ssl.c:2580)
+Fetching 11 files:   0%|          | 0/11 [00:00<?, ?it/s]D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in D:\Chetan_Gadhiya-Nuclei\hf_cache\hub\models--Qwen--Qwen2.5-7B-Instruct. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Fetching 11 files: 100%|██████████| 11/11 [03:00<00:00, 16.44s/it]Fetching 11 files: 100%|██████████| 11/11 [03:00<00:00, 16.44s/it]
+D:\Chetan_Gadhiya-Nuclei\hf_cache\hub\models--Qwen--Qwen2.5-7B-Instruct\snapshots\a09a35458c702b33eeacc393d103063234e8bc28

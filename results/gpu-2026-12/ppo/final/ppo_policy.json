@@ -1,0 +1,1129 @@
+{
+  "config": {
+    "seed": 0,
+    "device": "cpu",
+    "n_envs": 16,
+    "subprocess": true,
+    "total_timesteps": 2000000,
+    "eval_every": 40960,
+    "train_seed_range": [
+      100,
+      100000
+    ],
+    "validation_seeds": [
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "plot": true,
+    "plot_baselines": true,
+    "ppo": {
+      "n_steps": 128,
+      "batch_size": 64,
+      "n_epochs": 4,
+      "gamma": 0.995,
+      "gae_lambda": 0.9556137155919165,
+      "clip_range": 0.1,
+      "ent_coef": 0.0006136641041045249,
+      "vf_coef": 0.5,
+      "learning_rate": 0.0005903659988969448,
+      "max_grad_norm": 0.5,
+      "net_arch": [
+        128,
+        128
+      ],
+      "activation": "Tanh"
+    }
+  },
+  "device": "cpu",
+  "timesteps": 2000896,
+  "best_checkpoint_timesteps": 1474560,
+  "best_validation_mean_improvement": 0.8320083666666666,
+  "train_seconds": 4233.4,
+  "validation_seeds": [
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59
+  ],
+  "environment": {
+    "python": "3.12.10",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "torch": "2.11.0+cu128",
+    "cuda": true,
+    "gpu": [
+      "NVIDIA RTX 4000 Ada Generation"
+    ],
+    "transformers": "5.24.1",
+    "trl": "1.19.0",
+    "peft": "0.22.0",
+    "stable_baselines3": "2.9.0",
+    "optuna": "5.1.0",
+    "sklearn": "1.9.1"
+  },
+  "history": [
+    {
+      "timesteps": 16,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.8542859999999999,
+          "improvement": 0.0,
+          "reward": -0.22000000000000003
+        },
+        "medium-clean": {
+          "score": 0.795342,
+          "improvement": 0.0,
+          "reward": -0.4966044
+        },
+        "hard-clean": {
+          "score": 0.608104,
+          "improvement": 0.0,
+          "reward": -0.9670131
+        }
+      },
+      "mean_improvement": 0.0
+    },
+    {
+      "timesteps": 40960,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9249085000000001,
+          "improvement": 0.6330880000000001,
+          "reward": 1.9848864000000002
+        },
+        "hard-clean": {
+          "score": 0.8269356000000002,
+          "improvement": 0.5583921999999999,
+          "reward": 2.2225834000000018
+        }
+      },
+      "mean_improvement": 0.6468580666666667
+    },
+    {
+      "timesteps": 81920,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630223000000003
+        },
+        "hard-clean": {
+          "score": 0.8947277,
+          "improvement": 0.7313769000000001,
+          "reward": 4.111557599999999
+        }
+      },
+      "mean_improvement": 0.7561737000000001
+    },
+    {
+      "timesteps": 122880,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9297263000000001,
+          "improvement": 0.8206825999999999,
+          "reward": 3.3069343000000004
+        }
+      },
+      "mean_improvement": 0.7859422666666668
+    },
+    {
+      "timesteps": 163840,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9621326,
+          "improvement": 0.9033737000000001,
+          "reward": 5.029064200000001
+        }
+      },
+      "mean_improvement": 0.8135059666666667
+    },
+    {
+      "timesteps": 204800,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9620691000000001,
+          "improvement": 0.9032117000000002,
+          "reward": 5.365064200000001
+        }
+      },
+      "mean_improvement": 0.8134519666666667
+    },
+    {
+      "timesteps": 245760,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9654483999999999,
+          "improvement": 0.9118348,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8163263333333334
+    },
+    {
+      "timesteps": 286720,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9621909000000001,
+          "improvement": 0.9035224000000002,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8135555333333334
+    },
+    {
+      "timesteps": 327680,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9685862999999999,
+          "improvement": 0.9198418,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8189953333333334
+    },
+    {
+      "timesteps": 368640,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9623263,
+          "improvement": 0.9038680000000001,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8136707333333334
+    },
+    {
+      "timesteps": 409600,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9651832,
+          "improvement": 0.9111578999999999,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8161007000000001
+    },
+    {
+      "timesteps": 450560,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9636408999999999,
+          "improvement": 0.7504763000000001,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9685319,
+          "improvement": 0.9197028999999999,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8194098
+    },
+    {
+      "timesteps": 491520,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9685827,
+          "improvement": 0.9198326,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8189922666666667
+    },
+    {
+      "timesteps": 532480,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9673982000000001,
+          "improvement": 0.7762616,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9685319,
+          "improvement": 0.9197028999999999,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8280048999999999
+    },
+    {
+      "timesteps": 573440,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9589523999999999,
+          "improvement": 0.7994332,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9685227,
+          "improvement": 0.9196795,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8313307666666666
+    },
+    {
+      "timesteps": 614400,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9673982000000001,
+          "improvement": 0.7762616,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9671940000000001,
+          "improvement": 0.9162891,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8268669666666666
+    },
+    {
+      "timesteps": 655360,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9648021,
+          "improvement": 0.9101855999999999,
+          "reward": 4.602830400000002
+        }
+      },
+      "mean_improvement": 0.8243718000000001
+    },
+    {
+      "timesteps": 696320,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9685319,
+          "improvement": 0.9197028999999999,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8189490333333334
+    },
+    {
+      "timesteps": 737280,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9678756,
+          "improvement": 0.9180283000000001,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8269860333333333
+    },
+    {
+      "timesteps": 778240,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9636408999999999,
+          "improvement": 0.7504763000000001,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9567511,
+          "improvement": 0.7886772000000001,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9685319,
+          "improvement": 0.9197028999999999,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8196188000000001
+    },
+    {
+      "timesteps": 819200,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9685319,
+          "improvement": 0.9197028999999999,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8275442333333333
+    },
+    {
+      "timesteps": 860160,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9615158000000001,
+          "improvement": 0.9017999,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8215765666666667
+    },
+    {
+      "timesteps": 901120,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9567511,
+          "improvement": 0.7886772000000001,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9670738,
+          "improvement": 0.9159823000000001,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8179178333333335
+    },
+    {
+      "timesteps": 942080,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9576420000000001,
+          "improvement": 0.8919151,
+          "reward": 4.5468304
+        }
+      },
+      "mean_improvement": 0.8096864333333333
+    },
+    {
+      "timesteps": 983040,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9636408999999999,
+          "improvement": 0.7504763000000001,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9608420000000001,
+          "improvement": 0.9000806000000001,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8128690333333335
+    },
+    {
+      "timesteps": 1024000,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9677475,
+          "improvement": 0.9177014000000001,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": 0.8182818666666668
+    },
+    {
+      "timesteps": 1064960,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9589523999999999,
+          "improvement": 0.7994332,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9608420000000001,
+          "improvement": 0.9000806000000001,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8162026000000001
+    },
+    {
+      "timesteps": 1105920,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.554,
+          "improvement": -2.0607903,
+          "reward": -4.7299999999999995
+        },
+        "medium-clean": {
+          "score": 0.9589441999999998,
+          "improvement": 0.7993932000000001,
+          "reward": 3.2630229999999996
+        },
+        "hard-clean": {
+          "score": 0.9676864999999999,
+          "improvement": 0.9175456000000001,
+          "reward": 5.435064200000001
+        }
+      },
+      "mean_improvement": -0.11461716666666655
+    },
+    {
+      "timesteps": 1146880,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566146999999999,
+          "improvement": 0.7880106999999998,
+          "reward": 3.2630229999999996
+        },
+        "hard-clean": {
+          "score": 0.9628024999999999,
+          "improvement": 0.9050833,
+          "reward": 5.323064199999999
+        }
+      },
+      "mean_improvement": 0.8226578666666665
+    },
+    {
+      "timesteps": 1187840,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9589523999999999,
+          "improvement": 0.7994332,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.6262860000000001,
+          "improvement": 0.046395000000000006,
+          "reward": -1.8285717000000017
+        }
+      },
+      "mean_improvement": 0.5402359333333333
+    },
+    {
+      "timesteps": 1228800,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9615288,
+          "improvement": 0.9018330000000001,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8215876
+    },
+    {
+      "timesteps": 1269760,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9607271,
+          "improvement": 0.8997875000000001,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8123105666666667
+    },
+    {
+      "timesteps": 1310720,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9589523999999999,
+          "improvement": 0.7994332,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9270826,
+          "improvement": 0.8139370000000001,
+          "reward": 4.703116199999999
+        }
+      },
+      "mean_improvement": 0.7960832666666667
+    },
+    {
+      "timesteps": 1351680,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9581443999999999,
+          "improvement": 0.8931972,
+          "reward": 5.330830400000001
+        }
+      },
+      "mean_improvement": 0.8101138
+    },
+    {
+      "timesteps": 1392640,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9673982000000001,
+          "improvement": 0.7762616,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9589523999999999,
+          "improvement": 0.7994332,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9683603,
+          "improvement": 0.9192648999999999,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8316532333333333
+    },
+    {
+      "timesteps": 1433600,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9589523999999999,
+          "improvement": 0.7994332,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9606705999999999,
+          "improvement": 0.8996434000000001,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8246520666666667
+    },
+    {
+      "timesteps": 1474560,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9673982000000001,
+          "improvement": 0.7762616,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9590808000000001,
+          "improvement": 0.8000605999999999,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9685319,
+          "improvement": 0.9197028999999999,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8320083666666666
+    },
+    {
+      "timesteps": 1515520,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9673982000000001,
+          "improvement": 0.7762616,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9589523999999999,
+          "improvement": 0.7994332,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9683603,
+          "improvement": 0.9192648999999999,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8316532333333333
+    },
+    {
+      "timesteps": 1556480,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9590808000000001,
+          "improvement": 0.8000605999999999,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9683603,
+          "improvement": 0.9192648999999999,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8314016999999999
+    },
+    {
+      "timesteps": 1597440,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9589523999999999,
+          "improvement": 0.7994332,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9683603,
+          "improvement": 0.9192648999999999,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8225973666666667
+    },
+    {
+      "timesteps": 1638400,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.554,
+          "improvement": -2.0607903,
+          "reward": -4.7299999999999995
+        },
+        "medium-clean": {
+          "score": 0.9590808000000001,
+          "improvement": 0.8000605999999999,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9677526000000001,
+          "improvement": 0.9177145,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": -0.11433839999999999
+    },
+    {
+      "timesteps": 1679360,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9590808000000001,
+          "improvement": 0.8000605999999999,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9675811999999999,
+          "improvement": 0.9172771,
+          "reward": 4.735064199999998
+        }
+      },
+      "mean_improvement": 0.8307391000000001
+    },
+    {
+      "timesteps": 1720320,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9590808000000001,
+          "improvement": 0.8000605999999999,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9675811999999999,
+          "improvement": 0.9172771,
+          "reward": 5.344064199999999
+        }
+      },
+      "mean_improvement": 0.8307391000000001
+    },
+    {
+      "timesteps": 1761280,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9567511,
+          "improvement": 0.7886772000000001,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9679529999999998,
+          "improvement": 0.9182257,
+          "reward": 4.945064199999998
+        }
+      },
+      "mean_improvement": 0.8186656333333334
+    },
+    {
+      "timesteps": 1802240,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9634395,
+          "improvement": 0.749094,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9567511,
+          "improvement": 0.7886772000000001,
+          "reward": 2.8430224
+        },
+        "hard-clean": {
+          "score": 0.9675811999999999,
+          "improvement": 0.9172771,
+          "reward": 4.3150642
+        }
+      },
+      "mean_improvement": 0.8183494333333333
+    },
+    {
+      "timesteps": 1843200,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9567511,
+          "improvement": 0.7886772000000001,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9661231000000001,
+          "improvement": 0.9135565000000001,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8257044333333333
+    },
+    {
+      "timesteps": 1884160,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9605652000000001,
+          "improvement": 0.8993745000000001,
+          "reward": 5.4350642
+        }
+      },
+      "mean_improvement": 0.8207681
+    },
+    {
+      "timesteps": 1925120,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9636408999999999,
+          "improvement": 0.7504763000000001,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9567511,
+          "improvement": 0.7886772000000001,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9598915,
+          "improvement": 0.8976554,
+          "reward": 5.2250641999999985
+        }
+      },
+      "mean_improvement": 0.8122696333333335
+    },
+    {
+      "timesteps": 1966080,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9636408999999999,
+          "improvement": 0.7504763000000001,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9598915,
+          "improvement": 0.8976554,
+          "reward": 5.4350637
+        }
+      },
+      "mean_improvement": 0.8120606333333334
+    },
+    {
+      "timesteps": 2000896,
+      "metrics": {
+        "easy-clean": {
+          "score": 0.9671968,
+          "improvement": 0.7748796,
+          "reward": 1.9200000000000004
+        },
+        "medium-clean": {
+          "score": 0.9566227999999999,
+          "improvement": 0.7880502,
+          "reward": 3.2630224000000005
+        },
+        "hard-clean": {
+          "score": 0.9598915,
+          "improvement": 0.8976554,
+          "reward": 5.225063199999998
+        }
+      },
+      "mean_improvement": 0.8201950666666667
+    }
+  ]
+}

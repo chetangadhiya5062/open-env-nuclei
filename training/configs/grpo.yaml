@@ -8,6 +8,9 @@ model:
 data:
   dir: null                          # default training/datasets
   limit_train: null
+  extra_train: []                    # extra prompt files, e.g. on-policy states (training/collect_onpolicy.py)
+reward:
+  kind: step                         # step: env step reward; lookahead: + expert-continuation return; guarded: + anti-hacking guards
 lora:                                # used only when no adapter is given
   enabled: true
   r: 16

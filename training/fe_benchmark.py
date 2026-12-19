@@ -59,7 +59,15 @@ def make_recipe(variant: str, df: pd.DataFrame, target: str):
 
     if variant == "minimal":
         return minimal_recipe(target)
-    return auto_recipe(df, target=target, level=variant)
+    recipe = auto_recipe(df, target=target, level=variant)
+    if variant == "clean":
+        # The 'clean' level does no encoding, and ``to_xy`` keeps numeric columns only, so every categorical column
+        # (e.g. housing's neighbourhood) would silently be dropped. Encode them as ordinal codes, as 'minimal' does,
+        # so that 'clean' measures cleaning rather than losing features.
+        from featureforge import StepSpec
+
+        recipe.steps.append(StepSpec(step="ordinal_encode"))
+    return recipe
 
 
 def to_xy(df: pd.DataFrame, target: str, ids: List[str]) -> Tuple[pd.DataFrame, pd.Series]:

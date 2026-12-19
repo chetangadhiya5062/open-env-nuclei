@@ -1,0 +1,44 @@
+2026-12-07 04:57:44,333 INFO httpx2: HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct "HTTP/1.1 200 OK"
+W1207 04:57:45.491000 5188 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   3%|▎         | 9/338 [00:00<00:04, 71.09it/s]Loading weights:  10%|█         | 34/338 [00:00<00:02, 145.14it/s]Loading weights:  17%|█▋        | 56/338 [00:00<00:01, 167.24it/s]Loading weights:  22%|██▏       | 73/338 [00:00<00:02, 109.07it/s]Loading weights:  28%|██▊       | 93/338 [00:00<00:01, 128.01it/s]Loading weights:  32%|███▏      | 108/338 [00:00<00:01, 124.94it/s]Loading weights:  36%|███▌      | 122/338 [00:00<00:01, 125.25it/s]Loading weights:  41%|████      | 138/338 [00:01<00:01, 130.30it/s]Loading weights:  45%|████▍     | 152/338 [00:01<00:01, 124.04it/s]Loading weights:  49%|████▉     | 165/338 [00:01<00:01, 101.50it/s]Loading weights:  53%|█████▎    | 178/338 [00:01<00:01, 105.19it/s]Loading weights: 100%|██████████| 338/338 [00:01<00:00, 223.88it/s]
+W1207 04:57:48.495000 5188 .venv\Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+2026-12-07 04:58:03,293 INFO training.eval_llm: easy-clean seed 0: score 0.963 improvement +0.748 invalid 0
+2026-12-07 04:58:17,197 INFO training.eval_llm: easy-clean seed 1: score 0.956 improvement +0.696 invalid 0
+2026-12-07 04:58:31,497 INFO training.eval_llm: easy-clean seed 2: score 0.960 improvement +0.724 invalid 0
+2026-12-07 04:58:43,485 INFO training.eval_llm: easy-clean seed 3: score 0.952 improvement +0.668 invalid 0
+2026-12-07 04:58:54,277 INFO training.eval_llm: easy-clean seed 4: score 0.957 improvement +0.708 invalid 0
+2026-12-07 04:59:05,396 INFO training.eval_llm: easy-clean seed 5: score 0.955 improvement +0.690 invalid 0
+2026-12-07 04:59:17,232 INFO training.eval_llm: easy-clean seed 6: score 0.950 improvement +0.659 invalid 0
+2026-12-07 04:59:30,137 INFO training.eval_llm: easy-clean seed 7: score 0.964 improvement +0.755 invalid 0
+2026-12-07 04:59:43,049 INFO training.eval_llm: easy-clean seed 8: score 0.957 improvement +0.705 invalid 0
+2026-12-07 04:59:55,139 INFO training.eval_llm: easy-clean seed 9: score 0.956 improvement +0.697 invalid 0
+2026-12-07 05:00:16,182 INFO training.eval_llm: medium-clean seed 0: score 0.950 improvement +0.756 invalid 0
+2026-12-07 05:00:37,863 INFO training.eval_llm: medium-clean seed 1: score 0.952 improvement +0.764 invalid 0
+2026-12-07 05:00:55,800 INFO training.eval_llm: medium-clean seed 2: score 0.952 improvement +0.764 invalid 0
+2026-12-07 05:01:16,349 INFO training.eval_llm: medium-clean seed 3: score 0.948 improvement +0.747 invalid 0
+2026-12-07 05:01:36,927 INFO training.eval_llm: medium-clean seed 4: score 0.950 improvement +0.756 invalid 0
+2026-12-07 05:01:55,283 INFO training.eval_llm: medium-clean seed 5: score 0.959 improvement +0.801 invalid 0
+2026-12-07 05:02:17,835 INFO training.eval_llm: medium-clean seed 6: score 0.951 improvement +0.763 invalid 0
+2026-12-07 05:02:39,698 INFO training.eval_llm: medium-clean seed 7: score 0.949 improvement +0.750 invalid 0
+2026-12-07 05:02:59,580 INFO training.eval_llm: medium-clean seed 8: score 0.952 improvement +0.764 invalid 0
+2026-12-07 05:03:19,769 INFO training.eval_llm: medium-clean seed 9: score 0.954 improvement +0.773 invalid 0
+2026-12-07 05:03:59,260 INFO training.eval_llm: hard-clean seed 0: score 0.936 improvement +0.836 invalid 2
+2026-12-07 05:04:41,480 INFO training.eval_llm: hard-clean seed 1: score 0.928 improvement +0.817 invalid 4
+2026-12-07 05:05:22,513 INFO training.eval_llm: hard-clean seed 2: score 0.816 improvement +0.531 invalid 3
+2026-12-07 05:06:00,878 INFO training.eval_llm: hard-clean seed 3: score 0.797 improvement +0.482 invalid 2
+2026-12-07 05:06:40,919 INFO training.eval_llm: hard-clean seed 4: score 0.963 improvement +0.905 invalid 1
+2026-12-07 05:07:17,998 INFO training.eval_llm: hard-clean seed 5: score 0.932 improvement +0.827 invalid 1
+2026-12-07 05:07:55,880 INFO training.eval_llm: hard-clean seed 6: score 0.883 improvement +0.701 invalid 2
+2026-12-07 05:08:35,296 INFO training.eval_llm: hard-clean seed 7: score 0.855 improvement +0.631 invalid 2
+2026-12-07 05:09:17,060 INFO training.eval_llm: hard-clean seed 8: score 0.910 improvement +0.771 invalid 2
+2026-12-07 05:10:00,344 INFO training.eval_llm: hard-clean seed 9: score 0.874 improvement +0.680 invalid 2
+2026-12-07 05:10:01,235 INFO training.eval_llm: 
+# LLM agent evaluation: q15-grpo-la-onpol-s43
+
+Base `Qwen/Qwen2.5-1.5B-Instruct`, adapter `training/runs/grpo/q15-grpo-la-onpol-s43/adapter`; seeds [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]; greedy decoding.
+
+| task | score (mean ± std) | improvement | invalid-action rate | fallbacks |
+|---|---|---|---|---|
+| easy-clean | 0.957 ± 0.004 | +0.705 | 0.0% | 0 |
+| medium-clean | 0.952 ± 0.003 | +0.764 | 0.0% | 0 |
+| hard-clean | 0.890 ± 0.052 | +0.718 | 4.7% | 0 |

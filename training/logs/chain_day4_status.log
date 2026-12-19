@@ -1,0 +1,5 @@
+2026-12-04 13:06:41 START q15_40_grpo_from_base_long: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-base-long --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null data.limit_train=2400 train.learning_rate=2.0e-5 train.temperature=1.0 train.save_steps=150
+2026-12-04 19:45:27 END   q15_40_grpo_from_base_long rc=0
+2026-12-04 19:45:27 START q15_41_eval_grpo_from_base_long: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-base-long --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-base-long/adapter label=q15-grpo-base-long
+2026-12-04 19:54:56 END   q15_41_eval_grpo_from_base_long rc=0
+2026-12-04 19:54:56 CHAIN DAY4 DONE

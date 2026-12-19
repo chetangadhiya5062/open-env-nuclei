@@ -1,0 +1,80 @@
+2026-12-15 14:30:45 QUEUE START on DESKTOP-I7EQOCD
+2026-12-15 14:30:45 START sft_q3b: ./.venv/Scripts/python.exe -m training.train_sft --run-name q3b-sft --set model.name=Qwen/Qwen2.5-3B-Instruct train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.max_steps=300 train.eval_steps=100 train.save_steps=100 resume=true
+2026-12-15 15:05:39 END   sft_q3b rc=0
+2026-12-15 15:05:39 START eval_q3b-sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q3b-sft --set model.name=Qwen/Qwen2.5-3B-Instruct adapter=training/runs/sft/q3b-sft/adapter label=q3b-sft
+2026-12-15 15:10:21 END   eval_q3b-sft rc=0
+2026-12-15 15:10:21 START eval_q3b-sft-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q3b-sft-fresh --set model.name=Qwen/Qwen2.5-3B-Instruct adapter=training/runs/sft/q3b-sft/adapter label=q3b-sft-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-15 15:19:02 END   eval_q3b-sft-fresh rc=0
+2026-12-15 15:19:02 START grpo_q3b: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q3b-grpo-la-onpol --set model.name=Qwen/Qwen2.5-3B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=50 resume=true reward.kind=lookahead data.limit_train=600 data.extra_train=["results/gpu-2026-12/onpolicy/g600_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_med.jsonl.gz"]
+2026-12-15 19:57:08 END   grpo_q3b rc=0
+2026-12-15 19:57:08 START eval_q3b-grpo-la-onpol: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q3b-grpo-la-onpol --set model.name=Qwen/Qwen2.5-3B-Instruct adapter=training/runs/grpo/q3b-grpo-la-onpol/adapter label=q3b-grpo-la-onpol
+2026-12-15 20:07:01 END   eval_q3b-grpo-la-onpol rc=0
+2026-12-15 20:07:01 START eval_q3b-grpo-la-onpol-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q3b-grpo-la-onpol-fresh --set model.name=Qwen/Qwen2.5-3B-Instruct adapter=training/runs/grpo/q3b-grpo-la-onpol/adapter label=q3b-grpo-la-onpol-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-15 20:19:49 END   eval_q3b-grpo-la-onpol-fresh rc=0
+2026-12-15 20:19:49 START eval_q7b-zeroshot-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q7b-zeroshot-fresh --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true label=q7b-zeroshot-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-15 20:48:38 END   eval_q7b-zeroshot-fresh rc=0
+2026-12-15 20:48:38 START eval_q7b-sft-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q7b-sft-fresh --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true adapter=training/runs/sft/q7b-sft/adapter label=q7b-sft-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-15 21:03:06 END   eval_q7b-sft-fresh rc=0
+2026-12-15 21:03:06 START eval_sm17-zeroshot: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm17-zeroshot --set model.name=HuggingFaceTB/SmolLM2-1.7B-Instruct label=sm17-zeroshot
+2026-12-15 21:14:46 END   eval_sm17-zeroshot rc=0
+2026-12-15 21:14:46 START eval_sm17-zeroshot-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm17-zeroshot-fresh --set model.name=HuggingFaceTB/SmolLM2-1.7B-Instruct label=sm17-zeroshot-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-15 21:41:41 END   eval_sm17-zeroshot-fresh rc=0
+2026-12-15 21:41:41 START sft_sm17: ./.venv/Scripts/python.exe -m training.train_sft --run-name sm17-sft --set model.name=HuggingFaceTB/SmolLM2-1.7B-Instruct train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.max_steps=300 train.eval_steps=100 train.save_steps=100 resume=true
+2026-12-15 22:42:59 END   sft_sm17 rc=0
+2026-12-15 22:42:59 START eval_sm17-sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm17-sft --set model.name=HuggingFaceTB/SmolLM2-1.7B-Instruct adapter=training/runs/sft/sm17-sft/adapter label=sm17-sft
+2026-12-15 22:45:05 END   eval_sm17-sft rc=0
+2026-12-15 22:45:05 START eval_sm17-sft-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm17-sft-fresh --set model.name=HuggingFaceTB/SmolLM2-1.7B-Instruct adapter=training/runs/sft/sm17-sft/adapter label=sm17-sft-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-15 22:48:59 END   eval_sm17-sft-fresh rc=0
+2026-12-15 22:48:59 START grpo_sm17: ./.venv/Scripts/python.exe -m training.train_grpo --run-name sm17-grpo-la-onpol --set model.name=HuggingFaceTB/SmolLM2-1.7B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=50 resume=true reward.kind=lookahead data.limit_train=600 data.extra_train=["results/gpu-2026-12/onpolicy/g600_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_med.jsonl.gz"]
+2026-12-16 03:59:35 END   grpo_sm17 rc=0
+2026-12-16 03:59:35 START eval_sm17-grpo-la-onpol: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm17-grpo-la-onpol --set model.name=HuggingFaceTB/SmolLM2-1.7B-Instruct adapter=training/runs/grpo/sm17-grpo-la-onpol/adapter label=sm17-grpo-la-onpol
+2026-12-16 04:07:53 END   eval_sm17-grpo-la-onpol rc=0
+2026-12-16 04:07:53 START eval_sm17-grpo-la-onpol-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm17-grpo-la-onpol-fresh --set model.name=HuggingFaceTB/SmolLM2-1.7B-Instruct adapter=training/runs/grpo/sm17-grpo-la-onpol/adapter label=sm17-grpo-la-onpol-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-16 04:23:25 END   eval_sm17-grpo-la-onpol-fresh rc=0
+2026-12-16 04:23:25 START eval_sm360-zeroshot: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm360-zeroshot --set model.name=HuggingFaceTB/SmolLM2-360M-Instruct label=sm360-zeroshot
+2026-12-16 04:32:40 END   eval_sm360-zeroshot rc=0
+2026-12-16 04:32:40 START eval_sm360-zeroshot-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm360-zeroshot-fresh --set model.name=HuggingFaceTB/SmolLM2-360M-Instruct label=sm360-zeroshot-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-16 04:51:04 END   eval_sm360-zeroshot-fresh rc=0
+2026-12-16 04:51:04 START sft_sm360: ./.venv/Scripts/python.exe -m training.train_sft --run-name sm360-sft --set model.name=HuggingFaceTB/SmolLM2-360M-Instruct train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.max_steps=300 train.eval_steps=100 train.save_steps=100 resume=true
+2026-12-16 05:17:40 END   sft_sm360 rc=0
+2026-12-16 05:17:40 START eval_sm360-sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm360-sft --set model.name=HuggingFaceTB/SmolLM2-360M-Instruct adapter=training/runs/sft/sm360-sft/adapter label=sm360-sft
+2026-12-16 05:21:35 END   eval_sm360-sft rc=0
+2026-12-16 05:21:35 START eval_sm360-sft-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm360-sft-fresh --set model.name=HuggingFaceTB/SmolLM2-360M-Instruct adapter=training/runs/sft/sm360-sft/adapter label=sm360-sft-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-16 05:29:09 END   eval_sm360-sft-fresh rc=0
+2026-12-16 05:29:09 START grpo_sm360: ./.venv/Scripts/python.exe -m training.train_grpo --run-name sm360-grpo-la-onpol --set model.name=HuggingFaceTB/SmolLM2-360M-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=50 resume=true reward.kind=lookahead data.limit_train=600 data.extra_train=["results/gpu-2026-12/onpolicy/g600_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_med.jsonl.gz"]
+2026-12-16 07:13:30 END   grpo_sm360 rc=0
+2026-12-16 07:13:30 START eval_sm360-grpo-la-onpol: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm360-grpo-la-onpol --set model.name=HuggingFaceTB/SmolLM2-360M-Instruct adapter=training/runs/grpo/sm360-grpo-la-onpol/adapter label=sm360-grpo-la-onpol
+2026-12-16 07:21:47 END   eval_sm360-grpo-la-onpol rc=0
+2026-12-16 07:21:47 START eval_sm360-grpo-la-onpol-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name sm360-grpo-la-onpol-fresh --set model.name=HuggingFaceTB/SmolLM2-360M-Instruct adapter=training/runs/grpo/sm360-grpo-la-onpol/adapter label=sm360-grpo-la-onpol-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-16 07:37:55 END   eval_sm360-grpo-la-onpol-fresh rc=0
+2026-12-16 07:37:55 START eval_phi35-zeroshot: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name phi35-zeroshot --set model.name=microsoft/Phi-3.5-mini-instruct label=phi35-zeroshot
+2026-12-16 08:55:08 END   eval_phi35-zeroshot rc=0
+2026-12-16 08:55:08 START eval_phi35-zeroshot-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name phi35-zeroshot-fresh --set model.name=microsoft/Phi-3.5-mini-instruct label=phi35-zeroshot-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-16 11:23:22 END   eval_phi35-zeroshot-fresh rc=0
+2026-12-16 11:23:22 START sft_phi35: ./.venv/Scripts/python.exe -m training.train_sft --run-name phi35-sft --set model.name=microsoft/Phi-3.5-mini-instruct train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.max_steps=300 train.eval_steps=100 train.save_steps=100 resume=true
+2026-12-16 13:17:47 END   sft_phi35 rc=0
+2026-12-16 13:17:47 START eval_phi35-sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name phi35-sft --set model.name=microsoft/Phi-3.5-mini-instruct adapter=training/runs/sft/phi35-sft/adapter label=phi35-sft
+2026-12-16 13:22:31 END   eval_phi35-sft rc=0
+2026-12-16 13:22:31 START eval_phi35-sft-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name phi35-sft-fresh --set model.name=microsoft/Phi-3.5-mini-instruct adapter=training/runs/sft/phi35-sft/adapter label=phi35-sft-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-16 13:30:28 END   eval_phi35-sft-fresh rc=0
+2026-12-16 13:30:28 START eval_q14b-zeroshot: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q14b-zeroshot --set model.name=Qwen/Qwen2.5-14B-Instruct model.load_in_4bit=true label=q14b-zeroshot
+2026-12-16 13:49:30 END   eval_q14b-zeroshot rc=0
+2026-12-16 13:49:30 START eval_q14b-zeroshot-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q14b-zeroshot-fresh --set model.name=Qwen/Qwen2.5-14B-Instruct model.load_in_4bit=true label=q14b-zeroshot-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-16 14:22:40 END   eval_q14b-zeroshot-fresh rc=0
+2026-12-16 14:22:40 START sft_q14b: ./.venv/Scripts/python.exe -m training.train_sft --run-name q14b-sft --set model.name=Qwen/Qwen2.5-14B-Instruct model.load_in_4bit=true train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.max_steps=300 train.eval_steps=100 train.save_steps=100 resume=true
+2026-12-16 18:49:35 END   sft_q14b rc=0
+2026-12-16 18:49:35 START eval_q14b-sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q14b-sft --set model.name=Qwen/Qwen2.5-14B-Instruct model.load_in_4bit=true adapter=training/runs/sft/q14b-sft/adapter label=q14b-sft
+2026-12-16 19:04:39 END   eval_q14b-sft rc=0
+2026-12-16 19:04:39 START eval_q14b-sft-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q14b-sft-fresh --set model.name=Qwen/Qwen2.5-14B-Instruct model.load_in_4bit=true adapter=training/runs/sft/q14b-sft/adapter label=q14b-sft-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-16 19:33:42 END   eval_q14b-sft-fresh rc=0
+2026-12-16 19:33:42 START eval_q32b-zeroshot: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q32b-zeroshot --set model.name=Qwen/Qwen2.5-32B-Instruct model.load_in_4bit=true label=q32b-zeroshot
+2026-12-16 20:55:51 END   eval_q32b-zeroshot rc=0
+2026-12-16 20:55:51 START eval_q32b-zeroshot-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q32b-zeroshot-fresh --set model.name=Qwen/Qwen2.5-32B-Instruct model.load_in_4bit=true label=q32b-zeroshot-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-16 23:35:21 END   eval_q32b-zeroshot-fresh rc=0
+2026-12-16 23:35:21 START grpo_q7b: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q7b-grpo-la-onpol --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=50 resume=true reward.kind=lookahead data.limit_train=600 data.extra_train=["results/gpu-2026-12/onpolicy/g600_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_med.jsonl.gz"]
+2026-12-17 08:22:02 END   grpo_q7b rc=0
+2026-12-17 08:22:02 START eval_q7b-grpo-la-onpol: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q7b-grpo-la-onpol --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true adapter=training/runs/grpo/q7b-grpo-la-onpol/adapter label=q7b-grpo-la-onpol
+2026-12-17 08:52:17 END   eval_q7b-grpo-la-onpol rc=0
+2026-12-17 08:52:17 START eval_q7b-grpo-la-onpol-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q7b-grpo-la-onpol-fresh --set model.name=Qwen/Qwen2.5-7B-Instruct model.load_in_4bit=true adapter=training/runs/grpo/q7b-grpo-la-onpol/adapter label=q7b-grpo-la-onpol-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-17 09:49:31 END   eval_q7b-grpo-la-onpol-fresh rc=0
+2026-12-17 09:49:31 START grpo_q14b: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q14b-grpo-la-onpol --set model.name=Qwen/Qwen2.5-14B-Instruct model.load_in_4bit=true model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=50 resume=true reward.kind=lookahead data.limit_train=600 data.extra_train=["results/gpu-2026-12/onpolicy/g600_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_hard.jsonl.gz","results/gpu-2026-12/onpolicy/g200_med.jsonl.gz"]

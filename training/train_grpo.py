@@ -21,6 +21,7 @@ from training.common import (
     base_parser,
     environment_info,
     load_config,
+    newest_checkpoint,
     run_dir,
     save_json,
     seed_everything,
@@ -44,7 +45,8 @@ def main() -> int:
     from transformers import AutoModelForCausalLM, AutoTokenizer
     from trl import GRPOConfig, GRPOTrainer
 
-    from training.rewards import env_reward, format_reward
+    from training.guarded_reward import guarded_env_reward, lookahead_preserve_env_reward, preserve_env_reward
+    from training.rewards import env_reward, format_reward, lookahead_env_reward
     from training.train_sft import model_kwargs, resolve_model
 
     seed_everything(cfg["seed"])
@@ -71,6 +73,22 @@ def main() -> int:
     ds = load_dataset("json", data_files=files)["train"].select_columns(["prompt", "task_id", "seed", "prefix"])
     if cfg["data"].get("limit_train"):
         ds = ds.shuffle(seed=0).select(range(min(cfg["data"]["limit_train"], len(ds))))
+    extra = cfg["data"].get("extra_train") or []
+    if extra:  # e.g. on-policy states from training/collect_onpolicy.py
+        from datasets import concatenate_datasets
+
+        more = load_dataset("json", data_files=list(extra))["train"].select_columns(ds.column_names)
+        ds = concatenate_datasets([ds, more]).shuffle(seed=cfg["seed"])
+        logger.info("added %d extra prompts -> %d", len(more), len(ds))
+    reward_kind = cfg.get("reward", {}).get("kind", "step")
+    main_reward = {
+        "step": env_reward,
+        "lookahead": lookahead_env_reward,
+        "guarded": guarded_env_reward,
+        "preserve": preserve_env_reward,
+        "lookahead_preserve": lookahead_preserve_env_reward,
+    }[reward_kind]
+    logger.info("reward: %s", reward_kind)
 
     gargs = GRPOConfig(
         output_dir=str(out / "checkpoints"),
@@ -83,13 +101,16 @@ def main() -> int:
     )
     trainer = GRPOTrainer(
         model=model,
-        reward_funcs=[env_reward, format_reward],
+        reward_funcs=[main_reward, format_reward],
         args=gargs,
         train_dataset=ds,
         processing_class=tok,
         peft_config=peft_config,
     )
-    result = trainer.train()
+    resume = newest_checkpoint(out) if cfg.get("resume") else None  # set resume=true to continue an interrupted run
+    if cfg.get("resume"):
+        logger.info("resuming from %s", resume or "scratch (no checkpoint yet)")
+    result = trainer.train(resume_from_checkpoint=resume)
     trainer.save_model(str(out / "adapter"))
     tok.save_pretrained(str(out / "adapter"))
     save_json(

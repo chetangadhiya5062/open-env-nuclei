@@ -1,0 +1,26 @@
+2026-12-02 17:00:21,490 INFO training.fe_benchmark: churn minimal hgb: {'cv_roc_auc': 0.7237, 'holdout_roc_auc': 0.7352, 'cv_log_loss': 0.5512, 'holdout_log_loss': 0.5473}
+2026-12-02 17:00:26,105 INFO training.fe_benchmark: churn minimal linear: {'cv_roc_auc': 0.725, 'holdout_roc_auc': 0.737, 'cv_log_loss': 0.5496, 'holdout_log_loss': 0.545}
+2026-12-02 17:04:31,315 INFO training.fe_benchmark: churn clean hgb: {'cv_roc_auc': 0.7233, 'holdout_roc_auc': 0.7345, 'cv_log_loss': 0.5515, 'holdout_log_loss': 0.5481}
+2026-12-02 17:04:47,609 INFO training.fe_benchmark: churn clean linear: {'cv_roc_auc': 0.7248, 'holdout_roc_auc': 0.7365, 'cv_log_loss': 0.5497, 'holdout_log_loss': 0.5456}
+2026-12-02 17:09:14,888 INFO training.fe_benchmark: churn standard hgb: {'cv_roc_auc': 0.7244, 'holdout_roc_auc': 0.7368, 'cv_log_loss': 0.5512, 'holdout_log_loss': 0.5476}
+2026-12-02 17:09:30,906 INFO training.fe_benchmark: churn standard linear: {'cv_roc_auc': 0.7134, 'holdout_roc_auc': 0.7316, 'cv_log_loss': 0.5591, 'holdout_log_loss': 0.5504}
+2026-12-02 17:46:52,764 INFO training.fe_benchmark: churn full hgb: {'cv_roc_auc': 0.7242, 'holdout_roc_auc': 0.7362, 'cv_log_loss': 0.551, 'holdout_log_loss': 0.547}
+2026-12-02 17:49:30,020 INFO training.fe_benchmark: churn full linear: {'cv_roc_auc': 0.7148, 'holdout_roc_auc': 0.7324, 'cv_log_loss': 0.5583, 'holdout_log_loss': 0.5501}
+2026-12-02 17:50:47,482 INFO training.fe_benchmark: housing minimal hgb: {'cv_rmse': 5826059.3974, 'holdout_rmse': 5739656.4971, 'cv_r2': 0.837, 'holdout_r2': 0.8399}
+2026-12-02 17:50:50,319 INFO training.fe_benchmark: housing minimal linear: {'cv_rmse': 10104582.2144, 'holdout_rmse': 10020902.1924, 'cv_r2': 0.5098, 'holdout_r2': 0.512}
+2026-12-02 17:54:14,210 INFO training.fe_benchmark: housing clean hgb: {'cv_rmse': 10206722.5367, 'holdout_rmse': 10131248.7924, 'cv_r2': 0.4999, 'holdout_r2': 0.5012}
+2026-12-02 17:54:26,776 INFO training.fe_benchmark: housing clean linear: {'cv_rmse': 10168313.1804, 'holdout_rmse': 10083492.565, 'cv_r2': 0.5037, 'holdout_r2': 0.5059}
+2026-12-02 17:58:16,139 INFO training.fe_benchmark: housing standard hgb: {'cv_rmse': 4611565.3076, 'holdout_rmse': 4660959.4648, 'cv_r2': 0.898, 'holdout_r2': 0.8944}
+2026-12-02 17:58:29,043 INFO training.fe_benchmark: housing standard linear: {'cv_rmse': 5308550.5989, 'holdout_rmse': 5277791.2455, 'cv_r2': 0.8648, 'holdout_r2': 0.8646}
+2026-12-02 18:48:53,439 INFO training.fe_benchmark: housing full hgb: {'cv_rmse': 4604989.6245, 'holdout_rmse': 4678772.6736, 'cv_r2': 0.8982, 'holdout_r2': 0.8936}
+2026-12-02 18:52:30,702 INFO training.fe_benchmark: housing full linear: {'cv_rmse': 5200946.9248, 'holdout_rmse': 5198393.8696, 'cv_r2': 0.8702, 'holdout_r2': 0.8687}
+2026-12-02 18:53:32,204 INFO training.fe_benchmark: transactions minimal hgb: {'cv_roc_auc': 0.5572, 'holdout_roc_auc': 0.5734, 'cv_log_loss': 0.0945, 'holdout_log_loss': 0.0979}
+2026-12-02 18:53:35,688 INFO training.fe_benchmark: transactions minimal linear: {'cv_roc_auc': 0.5324, 'holdout_roc_auc': 0.5434, 'cv_log_loss': 0.0946, 'holdout_log_loss': 0.0982}
+2026-12-02 18:57:38,341 INFO training.fe_benchmark: transactions clean hgb: {'cv_roc_auc': 0.5548, 'holdout_roc_auc': 0.5645, 'cv_log_loss': 0.0945, 'holdout_log_loss': 0.0979}
+2026-12-02 18:57:55,638 INFO training.fe_benchmark: transactions clean linear: {'cv_roc_auc': 0.5633, 'holdout_roc_auc': 0.5721, 'cv_log_loss': 0.0944, 'holdout_log_loss': 0.098}
+2026-12-02 19:02:43,138 INFO training.fe_benchmark: transactions standard hgb: {'cv_roc_auc': 0.6601, 'holdout_roc_auc': 0.6736, 'cv_log_loss': 0.0914, 'holdout_log_loss': 0.0936}
+2026-12-02 19:03:02,936 INFO training.fe_benchmark: transactions standard linear: {'cv_roc_auc': 0.6465, 'holdout_roc_auc': 0.6545, 'cv_log_loss': 0.0919, 'holdout_log_loss': 0.0952}
+2026-12-02 19:32:54,083 INFO training.fe_benchmark: transactions full hgb: {'cv_roc_auc': 0.6604, 'holdout_roc_auc': 0.6805, 'cv_log_loss': 0.0914, 'holdout_log_loss': 0.0935}
+2026-12-02 19:34:46,164 INFO training.fe_benchmark: transactions full linear: {'cv_roc_auc': 0.6466, 'holdout_roc_auc': 0.6552, 'cv_log_loss': 0.0919, 'holdout_log_loss': 0.0952}
+W1202 19:34:48.768000 15664 .venv\Lib\site-packages\torch\distributed\elastic\multiprocessing\redirects.py:29] NOTE: Redirects are currently not supported in Windows or MacOs.
+2026-12-02 19:34:49,355 INFO training.fe_benchmark: results -> D:\Chetan_Gadhiya-Nuclei\open-env-nuclei\training\runs\fe_benchmark\v2-tuned

@@ -1,0 +1,25 @@
+2026-12-10 13:53:06 CHAIN DAY11 WAITING
+2026-12-10 14:16:05 CHAIN DAY11 WAITING
+2026-12-10 14:16:13 RESTARTED: day 11 rewritten (shared helpers, GRPO retried with less memory if it fails)
+2026-12-10 20:38:21 CHAIN DAY11 START
+2026-12-10 20:38:21 START eval_q05-zeroshot: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q05-zeroshot --set model.name=Qwen/Qwen2.5-0.5B-Instruct label=q05-zeroshot
+2026-12-10 21:13:58 END   eval_q05-zeroshot rc=0
+2026-12-10 21:13:58 START eval_q05-zeroshot-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q05-zeroshot-fresh --set model.name=Qwen/Qwen2.5-0.5B-Instruct label=q05-zeroshot-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-10 22:20:45 END   eval_q05-zeroshot-fresh rc=0
+2026-12-10 22:20:45 START sft_q05: ./.venv/Scripts/python.exe -m training.train_sft --run-name q05-sft --set model.name=Qwen/Qwen2.5-0.5B-Instruct train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.max_steps=300 train.eval_steps=100 train.save_steps=100
+2026-12-10 22:53:07 END   sft_q05 rc=0
+2026-12-10 22:53:07 START eval_q05-sft: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q05-sft --set model.name=Qwen/Qwen2.5-0.5B-Instruct adapter=training/runs/sft/q05-sft/adapter label=q05-sft
+2026-12-10 22:55:46 END   eval_q05-sft rc=0
+2026-12-10 22:55:46 START eval_q05-sft-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q05-sft-fresh --set model.name=Qwen/Qwen2.5-0.5B-Instruct adapter=training/runs/sft/q05-sft/adapter label=q05-sft-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-10 23:01:00 END   eval_q05-sft-fresh rc=0
+2026-12-10 23:01:00 START grpo_q05: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q05-grpo-la-onpol --set model.name=Qwen/Qwen2.5-0.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=50 resume=true reward.kind=lookahead data.limit_train=600 data.extra_train=["training/runs/onpolicy/g600_hard.jsonl.gz","training/runs/onpolicy/g200_hard.jsonl.gz","training/runs/onpolicy/g200_med.jsonl.gz"]
+2026-12-11 00:36:23 END   grpo_q05 rc=0
+2026-12-11 00:36:23 START eval_q05-grpo-la-onpol: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q05-grpo-la-onpol --set model.name=Qwen/Qwen2.5-0.5B-Instruct adapter=training/runs/grpo/q05-grpo-la-onpol/adapter label=q05-grpo-la-onpol
+2026-12-11 00:43:43 END   eval_q05-grpo-la-onpol rc=0
+2026-12-11 00:43:43 START eval_q05-grpo-la-onpol-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q05-grpo-la-onpol-fresh --set model.name=Qwen/Qwen2.5-0.5B-Instruct adapter=training/runs/grpo/q05-grpo-la-onpol/adapter label=q05-grpo-la-onpol-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-11 00:58:35 END   eval_q05-grpo-la-onpol-fresh rc=0
+2026-12-11 00:58:35 START eval_q3b-zeroshot: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q3b-zeroshot --set model.name=Qwen/Qwen2.5-3B-Instruct label=q3b-zeroshot
+2026-12-11 01:17:09 END   eval_q3b-zeroshot rc=0
+2026-12-11 01:17:09 START eval_q3b-zeroshot-fresh: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q3b-zeroshot-fresh --set model.name=Qwen/Qwen2.5-3B-Instruct label=q3b-zeroshot-fresh seeds=[900,901,902,903,904,905,906,907,908,909,910,911,912,913,914,915,916,917,918,919]
+2026-12-11 01:54:51 END   eval_q3b-zeroshot-fresh rc=0
+2026-12-11 01:54:51 START sft_q3b: ./.venv/Scripts/python.exe -m training.train_sft --run-name q3b-sft --set model.name=Qwen/Qwen2.5-3B-Instruct train.learning_rate=0.00024481975040542315 lora.r=16 lora.lora_alpha=16 lora.lora_dropout=0.014335328740904641 train.max_steps=300 train.eval_steps=100 train.save_steps=100

@@ -1,0 +1,11 @@
+params:
+  batch_size: 64
+  clip_range: 0.1
+  ent_coef: 0.0006136641041045249
+  gae_lambda: 0.9556137155919165
+  gamma: 0.995
+  learning_rate: 0.0005903659988969448
+  n_epochs: 4
+  n_steps: 128
+  net_width: 128
+value: 0.8320005666666667

@@ -1,0 +1,20 @@
+2026-12-05 19:03:25 CHAIN DAY5 START
+2026-12-05 19:03:25 START q15_50_collect_g600_hard: ./.venv/Scripts/python.exe -m training.collect_onpolicy --adapter training/runs/grpo/q15-grpo-base-long/adapter --task hard-clean --seeds 1100 1125 --max-states 12 --out training/runs/onpolicy/g600_hard.jsonl.gz
+2026-12-05 19:27:33 END   q15_50_collect_g600_hard rc=0
+2026-12-05 19:27:33 START q15_51_collect_g200_hard: ./.venv/Scripts/python.exe -m training.collect_onpolicy --adapter training/runs/grpo/q15-grpo-base/adapter --task hard-clean --seeds 1125 1150 --max-states 12 --out training/runs/onpolicy/g200_hard.jsonl.gz
+2026-12-05 19:46:09 END   q15_51_collect_g200_hard rc=0
+2026-12-05 19:46:09 START q15_52_collect_g200_med: ./.venv/Scripts/python.exe -m training.collect_onpolicy --adapter training/runs/grpo/q15-grpo-base/adapter --task medium-clean --seeds 1100 1110 --max-states 12 --out training/runs/onpolicy/g200_med.jsonl.gz
+2026-12-05 19:48:33 END   q15_52_collect_g200_med rc=0
+2026-12-05 19:48:33 START q15_53_grpo_la_onpol: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-la-onpol --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 reward.kind=lookahead data.limit_train=600 data.extra_train=["training/runs/onpolicy/g600_hard.jsonl.gz","training/runs/onpolicy/g200_hard.jsonl.gz","training/runs/onpolicy/g200_med.jsonl.gz"]
+2026-12-05 22:47:40 END   q15_53_grpo_la_onpol rc=0
+2026-12-05 22:47:40 START q15_54_eval_grpo_la_onpol: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-la-onpol --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-la-onpol/adapter label=q15-grpo-la-onpol
+2026-12-05 22:52:49 END   q15_54_eval_grpo_la_onpol rc=0
+2026-12-05 22:52:49 START q15_55_grpo_la: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-la --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 reward.kind=lookahead data.limit_train=1200
+2026-12-06 01:37:51 END   q15_55_grpo_la rc=0
+2026-12-06 01:37:51 START q15_56_eval_grpo_la: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-la --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-la/adapter label=q15-grpo-la
+2026-12-06 01:47:49 END   q15_56_eval_grpo_la rc=0
+2026-12-06 01:47:49 START q15_57_grpo_onpol: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-onpol --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 reward.kind=step data.limit_train=600 data.extra_train=["training/runs/onpolicy/g600_hard.jsonl.gz","training/runs/onpolicy/g200_hard.jsonl.gz","training/runs/onpolicy/g200_med.jsonl.gz"]
+2026-12-06 04:40:07 END   q15_57_grpo_onpol rc=0
+2026-12-06 04:40:07 START q15_58_eval_grpo_onpol: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-onpol --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-onpol/adapter label=q15-grpo-onpol
+2026-12-06 04:49:38 END   q15_58_eval_grpo_onpol rc=0
+2026-12-06 04:49:38 CHAIN DAY5 DONE

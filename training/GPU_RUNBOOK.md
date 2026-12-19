@@ -1,8 +1,7 @@
 # GPU runbook
 
-Everything here is prepared and smoke-tested on CPU (1-2 steps per script, `training/smoke_test.ps1`). Nothing in this
-folder has been trained, tuned or validated for real yet: there are **no result numbers** until you run the jobs
-below. Run every command from the repository root.
+**Continuing the December 2026 research on another machine:** start with `training/RESUME.md`. Results so far are in
+`docs/GPU_RESULTS.md`. This runbook describes the individual jobs. Run every command from the repository root.
 
 | Job | Script | Config | Uses | Output |
 |---|---|---|---|---|
@@ -121,6 +120,18 @@ python -m training.train_grpo --run-name grpo1 --set model.adapter=training/runs
 
 # D2. evaluate the GRPO adapter
 python -m training.evaluate_llm --run-name grpo1 --set adapter=training/runs/grpo/grpo1/adapter
+```
+
+`reward.kind=guarded` (`training.guarded_reward`) is experimental: the step reward plus penalties for
+corrupting valid data and for repeating useless actions. It does not use the expert.
+
+GRPO v2 options (see `docs/GPU_RESULTS.md` section 1.1): `reward.kind=lookahead` scores each sampled action by its
+step reward plus the return of the rule-based expert continuing from there, and `data.extra_train` adds prompts from
+the states a trained policy actually visits, collected with `training.collect_onpolicy`:
+
+```bash
+python -m training.collect_onpolicy --adapter training/runs/grpo/grpo1/adapter --task hard-clean --seeds 1100 1150 --out training/runs/onpolicy/hard.jsonl.gz
+python -m training.train_grpo --run-name grpo2 --set reward.kind=lookahead 'data.extra_train=["training/runs/onpolicy/hard.jsonl.gz"]'
 ```
 
 Several GPUs: prefix the training command with `accelerate launch --num_processes <n>` (run `accelerate config`

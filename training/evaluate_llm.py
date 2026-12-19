@@ -100,17 +100,25 @@ def main() -> int:
         cfg.pop("smoke", None)
     seed_everything(cfg.get("seed", 0))
     from agents import LLMAgent, LocalEnv, run_episode
+    from data_cleaning_env.server.datagen import generate
+    from training.guarded_reward import damage
 
     model, tok, base = load_model(cfg)
     client = LocalChatClient(model, tok, cfg.get("max_new_tokens", 128))
     label = cfg.get("label") or (Path(cfg["adapter"]).parent.name if cfg.get("adapter") else base.split("/")[-1])
     out = run_dir("eval_llm_smoke" if args.smoke else "eval_llm", args.run_name)
     env = LocalEnv()
-    rows = []
+    rows, traces = [], []
     for task in cfg["tasks"]:
         for seed in cfg["seeds"]:
             agent = LLMAgent(client=client, model=label, max_retries=cfg.get("max_retries", 2), api_retries=0)
-            res = run_episode(agent, env, task, seed).as_dict()
+            acts: List[Dict[str, Any]] = []
+            res = run_episode(
+                agent, env, task, seed, on_step=lambda _i, a, _o, acc=acts: acc.append(a.to_payload())
+            ).as_dict()
+            dirty, truth = generate(task, seed)
+            res.update(damage(dirty, env._env.df, truth))
+            traces.append({"task_id": task, "seed": seed, "actions": acts})
             rows.append(res)
             logger.info(
                 "%s seed %d: score %.3f improvement %+.3f invalid %d",
@@ -124,6 +132,7 @@ def main() -> int:
 
     df = pd.DataFrame(rows)
     df.to_csv(out / "episodes.csv", index=False)
+    save_json(out / "actions.json", traces)
     lines = [
         f"# LLM agent evaluation: {label}",
         "",
@@ -131,14 +140,15 @@ def main() -> int:
         + (f", adapter `{cfg['adapter']}`" if cfg.get("adapter") else " (no adapter)")
         + f"; seeds {cfg['seeds']}; greedy decoding.",
         "",
-        "| task | score (mean ± std) | improvement | invalid-action rate | fallbacks |",
-        "|---|---|---|---|---|",
+        "| task | score (mean ± std) | improvement | invalid-action rate | fallbacks | correct cells corrupted | correct cells lost |",
+        "|---|---|---|---|---|---|---|",
     ]
     for task, g in df.groupby("task_id", sort=False):
         rate = g["invalid_actions"].sum() / max(1, g["steps"].sum())
         lines.append(
             f"| {task} | {g['final_score'].mean():.3f} ± {g['final_score'].std(ddof=0):.3f} | "
-            f"{g['improvement'].mean():+.3f} | {100 * rate:.1f}% | {int(g['fallbacks'].sum())} |"
+            f"{g['improvement'].mean():+.3f} | {100 * rate:.1f}% | {int(g['fallbacks'].sum())} | "
+            f"{100 * g['corrupted_rate'].mean():.1f}% | {100 * g['lost_rate'].mean():.1f}% |"
         )
     (out / "results.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     save_json(

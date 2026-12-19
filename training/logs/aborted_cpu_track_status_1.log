@@ -1,0 +1,5 @@
+2026-12-01 13:52:03 START 10_tune_ppo: ./.venv/Scripts/python.exe -m training.tune_ppo --run-name search1 --set base_overrides.n_envs=16 base_overrides.device=cpu
+2026-12-01 14:41:39 END   12_train_ppo_default rc=1
+2026-12-01 14:41:39 START 13_eval_ppo_final: ./.venv/Scripts/python.exe -m training.evaluate_ppo --model training/runs/ppo/final/ppo_policy.npz
+2026-12-01 14:41:46 END   13_eval_ppo_final rc=1
+2026-12-01 14:41:46 START 14_eval_ppo_default: ./.venv/Scripts/python.exe -m training.evaluate_ppo --model training/runs/ppo/default/ppo_policy.npz

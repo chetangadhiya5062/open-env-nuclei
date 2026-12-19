@@ -1,0 +1,14 @@
+2026-12-06 22:40:32 CHAIN DAY7 START
+2026-12-06 22:40:32 START q15_70_grpo_ctrl: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-ctrl --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 reward.kind=step data.limit_train=1200
+2026-12-07 01:23:50 END   q15_70_grpo_ctrl rc=0
+2026-12-07 01:23:50 START q15_71_eval_grpo_ctrl: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-ctrl --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-ctrl/adapter label=q15-grpo-ctrl
+2026-12-07 01:37:49 END   q15_71_eval_grpo_ctrl rc=0
+2026-12-07 01:37:49 START q15_72_grpo_la_onpol_s43: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-la-onpol-s43 --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 seed=43 reward.kind=lookahead data.limit_train=600 data.extra_train=["training/runs/onpolicy/g600_hard.jsonl.gz","training/runs/onpolicy/g200_hard.jsonl.gz","training/runs/onpolicy/g200_med.jsonl.gz"]
+2026-12-07 04:57:38 END   q15_72_grpo_la_onpol_s43 rc=0
+2026-12-07 04:57:38 START q15_73_eval_grpo_la_onpol_s43: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-la-onpol-s43 --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-la-onpol-s43/adapter label=q15-grpo-la-onpol-s43
+2026-12-07 05:10:02 END   q15_73_eval_grpo_la_onpol_s43 rc=0
+2026-12-07 05:10:02 START q15_72_grpo_la_onpol_s44: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-la-onpol-s44 --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null train.learning_rate=2.0e-5 train.temperature=1.0 train.beta=0.0 train.epsilon_high=0.28 train.save_steps=100 seed=44 reward.kind=lookahead data.limit_train=600 data.extra_train=["training/runs/onpolicy/g600_hard.jsonl.gz","training/runs/onpolicy/g200_hard.jsonl.gz","training/runs/onpolicy/g200_med.jsonl.gz"]
+2026-12-07 08:07:56 END   q15_72_grpo_la_onpol_s44 rc=0
+2026-12-07 08:07:56 START q15_73_eval_grpo_la_onpol_s44: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-la-onpol-s44 --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-la-onpol-s44/adapter label=q15-grpo-la-onpol-s44
+2026-12-07 08:17:04 END   q15_73_eval_grpo_la_onpol_s44 rc=0
+2026-12-07 08:17:04 CHAIN DAY7 DONE

@@ -1,0 +1,9 @@
+2026-12-02 22:24:15 START q15_30_grpo_from_base: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-base --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=null data.limit_train=800 train.learning_rate=2.0e-5 train.temperature=1.0
+2026-12-03 00:17:22 END   q15_30_grpo_from_base rc=0
+2026-12-03 00:17:22 START q15_31_eval_grpo_from_base: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-base --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-base/adapter label=q15-grpo-base
+2026-12-03 00:27:26 END   q15_31_eval_grpo_from_base rc=0
+2026-12-03 00:27:26 START q15_32_grpo_sft_t13: ./.venv/Scripts/python.exe -m training.train_grpo --run-name q15-grpo-t13 --set model.name=Qwen/Qwen2.5-1.5B-Instruct model.adapter=training/runs/sft/q15-sft/adapter data.limit_train=800 train.temperature=1.3
+2026-12-03 02:25:41 END   q15_32_grpo_sft_t13 rc=0
+2026-12-03 02:25:41 START q15_33_eval_grpo_sft_t13: ./.venv/Scripts/python.exe -m training.evaluate_llm --run-name q15-grpo-t13 --set model.name=Qwen/Qwen2.5-1.5B-Instruct adapter=training/runs/grpo/q15-grpo-t13/adapter label=q15-grpo-t13
+2026-12-03 02:29:01 END   q15_33_eval_grpo_sft_t13 rc=0
+2026-12-03 02:29:01 CHAIN DAY3 DONE
